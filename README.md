@@ -1,5 +1,16 @@
 # HanziTales
 
+**I learned English through stories.** First came interactive story games on my phone,
+then novels on an iPad, with the book on one half of the screen and a translator on the
+other. I looked up the same words again and again until they stuck.
+
+With Mandarin, that is harder. You can't sound out a character you have never seen, and
+the books I want to read are far above my level. So I built the reader I wished I had:
+stories about whatever I choose, with words I can handle, where every word is one click
+away.
+
+## What it is
+
 Adaptive Mandarin stories for beginners. An LLM writes each scene, and plain
 code checks that the learner can actually read it.
 
