@@ -1,0 +1,374 @@
+[
+ {
+  "id": "saiweng",
+  "kind": "lenda",
+  "said": "塞翁失马",
+  "rest": "焉知非福",
+  "pinyin": "sài wēng shī mǎ",
+  "literal": "o velho da fronteira perdeu o cavalo",
+  "meaning": "Um azar pode acabar virando sorte, e o contrário também.",
+  "use": "Para consolar alguém depois de uma perda. Muita gente diz só a primeira parte; a segunda, 焉知非福, quer dizer “como saber se não é sorte?”.",
+  "origin": {
+   "work": "Huainanzi (淮南子), capítulo 人間訓",
+   "date": "cerca de 139 a.C.",
+   "url": "https://zh.wikisource.org/wiki/淮南子/人間訓",
+   "excerpt": "馬無故亡而入胡，人皆弔之。其父曰：「此何遽不為福乎！」",
+   "note": null
+  },
+  "beats": [
+   "O cavalo de uma família da fronteira foge. Todos lamentam, mas o velho pergunta: e se for sorte?",
+   "Meses depois o cavalo volta com um cavalo ótimo. Todos festejam, mas o velho pergunta: e se for azar?",
+   "O filho monta o cavalo, cai e quebra a perna. O velho pergunta de novo: e se for sorte?",
+   "Vem uma guerra e quase todos os jovens que lutam morrem. O filho, por causa da perna, não vai, e pai e filho sobrevivem."
+  ],
+  "premise": "小明 perde o trem para um passeio muito esperado e fica arrasado",
+  "words": [
+   "马",
+   "骑",
+   "腿",
+   "打仗",
+   "老人"
+  ],
+  "quiz": {
+   "right": "Seu amigo não passou numa vaga, e no mês seguinte achou uma bem melhor.",
+   "wrong": [
+    "Seu amigo estudou muito e tirou a nota que esperava.",
+    "Seu amigo prometeu ajudar e não apareceu."
+   ]
+  }
+ },
+ {
+  "id": "huashe",
+  "kind": "lenda",
+  "said": "画蛇添足",
+  "rest": "",
+  "pinyin": "huà shé tiān zú",
+  "literal": "desenhar uma cobra e acrescentar pés",
+  "meaning": "Estragar algo que já estava pronto fazendo mais do que precisava.",
+  "use": "Crítica a um exagero que atrapalha.",
+  "origin": {
+   "work": "Zhanguoce (戰國策), livro de Qi",
+   "date": "compilado no século I a.C.",
+   "url": "https://zh.wikisource.org/wiki/戰國策/卷09",
+   "excerpt": "蛇固無足，子安能為之足。",
+   "note": null
+  },
+  "beats": [
+   "Alguns homens ganham uma só taça de vinho: pouco para todos, muito para um.",
+   "Combinam: quem desenhar uma cobra primeiro bebe.",
+   "Um termina primeiro, pega a taça e, se exibindo, começa a desenhar pés na cobra.",
+   "Outro termina, toma a taça e diz: cobra não tem pés! O primeiro fica sem vinho."
+  ],
+  "premise": "小红 termina um trabalho perfeito para a escola e, na última noite, resolve melhorar ainda mais",
+  "words": [
+   "画",
+   "蛇",
+   "脚",
+   "酒",
+   "先"
+  ],
+  "quiz": {
+   "right": "O bolo estava lindo, e ele pôs tanta decoração que o bolo caiu.",
+   "wrong": [
+    "Ele não terminou o bolo a tempo.",
+    "Ele comprou o bolo pronto e disse que fez."
+   ]
+  }
+ },
+ {
+  "id": "shouzhu",
+  "kind": "lenda",
+  "said": "守株待兔",
+  "rest": "",
+  "pinyin": "shǒu zhū dài tù",
+  "literal": "vigiar o toco esperando o coelho",
+  "meaning": "Esperar que a sorte se repita em vez de se esforçar.",
+  "use": "Crítica a quem fica parado esperando o resultado cair do céu.",
+  "origin": {
+   "work": "Han Feizi (韓非子), capítulo 五蠹",
+   "date": "século III a.C.",
+   "url": "https://zh.wikisource.org/wiki/韓非子/五蠹",
+   "excerpt": "因釋其耒而守株，冀復得兔，兔不可復得，而身爲宋國笑。",
+   "note": null
+  },
+  "beats": [
+   "Um camponês trabalha no campo, onde há um toco de árvore.",
+   "Um coelho corre, bate no toco e morre. O camponês ganha um coelho sem esforço.",
+   "Ele larga o trabalho e passa os dias ao lado do toco, esperando outro coelho.",
+   "Nenhum coelho aparece, e todo o reino ri dele."
+  ],
+  "premise": "小明 acha dinheiro na rua e volta ao mesmo lugar todos os dias",
+  "words": [
+   "兔子",
+   "树",
+   "田"
+  ],
+  "quiz": {
+   "right": "Ele vendeu um desenho por acaso e agora só espera outro comprador aparecer.",
+   "wrong": [
+    "Ele perdeu a chave e a procura pela casa.",
+    "Ele estuda todo dia, mas ainda erra."
+   ]
+  }
+ },
+ {
+  "id": "yaner",
+  "kind": "lenda",
+  "said": "掩耳盗铃",
+  "rest": "",
+  "pinyin": "yǎn ěr dào líng",
+  "literal": "tapar os ouvidos para roubar um sino",
+  "meaning": "Enganar a si mesmo, achando que ninguém percebe o óbvio.",
+  "use": "Para quem finge que um problema não existe.",
+  "origin": {
+   "work": "Lüshi Chunqiu (呂氏春秋), livro 24",
+   "date": "cerca de 239 a.C.",
+   "url": "https://zh.wikisource.org/wiki/呂氏春秋/卷二十四",
+   "excerpt": "恐人聞之而奪己也，遽揜其耳。",
+   "note": "O ditado fala em 铃, um sininho; o texto antigo fala em 鍾, um sino grande."
+  },
+  "beats": [
+   "Um homem acha um sino e quer levá-lo, mas ele é grande demais para carregar.",
+   "Ele decide quebrar o sino em pedaços com um martelo.",
+   "O sino faz um barulho enorme. Com medo de que os outros ouçam, ele tapa os próprios ouvidos.",
+   "Ele acha que, se ele não ouve, ninguém ouve."
+  ],
+  "premise": "小红 quebra o copo preferido da mãe e tenta esconder de um jeito bobo",
+  "words": [
+   "钟",
+   "耳朵",
+   "偷",
+   "响",
+   "锤子",
+   "重"
+  ],
+  "quiz": {
+   "right": "Ele não abre as contas atrasadas e diz que está tudo bem.",
+   "wrong": [
+    "Ele ouve música alta e incomoda o vizinho.",
+    "Ele esqueceu de pagar uma conta e pediu desculpas."
+   ]
+  }
+ },
+ {
+  "id": "hujia",
+  "kind": "lenda",
+  "said": "狐假虎威",
+  "rest": "",
+  "pinyin": "hú jiǎ hǔ wēi",
+  "literal": "a raposa usa a força do tigre",
+  "meaning": "Intimidar os outros usando o poder de outra pessoa.",
+  "use": "Para quem se faz de importante porque conhece alguém poderoso.",
+  "origin": {
+   "work": "Zhanguoce (戰國策), livro de Chu",
+   "date": "compilado no século I a.C.",
+   "url": "https://zh.wikisource.org/wiki/戰國策/卷14",
+   "excerpt": "虎不知獸畏己而走也，以為畏狐也。",
+   "note": null
+  },
+  "beats": [
+   "Um tigre pega uma raposa para comer.",
+   "A raposa diz que o céu a fez chefe dos animais e propõe: ande atrás de mim e veja se eles não fogem.",
+   "O tigre vai atrás dela, e todos os animais fogem.",
+   "O tigre acha que eles têm medo da raposa, sem perceber que o medo é dele."
+  ],
+  "premise": "Um colega novo manda em todos na escola porque diz ser amigo do diretor",
+  "words": [
+   "狐狸",
+   "老虎",
+   "怕",
+   "动物",
+   "大王",
+   "跑"
+  ],
+  "quiz": {
+   "right": "Ele dá ordens a todos só porque o tio dele é o dono.",
+   "wrong": [
+    "Ele virou chefe depois de muitos anos de trabalho.",
+    "Ele tem medo do chefe e não fala nada."
+   ]
+  }
+ },
+ {
+  "id": "jingdi",
+  "kind": "lenda",
+  "said": "井底之蛙",
+  "rest": "",
+  "pinyin": "jǐng dǐ zhī wā",
+  "literal": "o sapo no fundo do poço",
+  "meaning": "Pessoa que conhece pouco e acha que já viu tudo.",
+  "use": "Crítica a quem tem visão limitada. Também serve para falar de si com modéstia.",
+  "origin": {
+   "work": "Zhuangzi (莊子), capítulo 秋水",
+   "date": "séculos IV a III a.C.",
+   "url": "https://zh.wikisource.org/wiki/莊子/秋水",
+   "excerpt": "埳井之蛙聞之，適適然驚，規規然自失也。",
+   "note": null
+  },
+  "beats": [
+   "Um sapo vive num poço e se gaba para uma tartaruga do mar de como o poço é maravilhoso.",
+   "Ele convida a tartaruga a entrar, mas ela é grande demais e fica presa logo no começo.",
+   "A tartaruga conta como é o mar: tão grande e fundo que nem enchentes nem secas o mudam.",
+   "O sapo fica espantado e se sente muito pequeno."
+  ],
+  "premise": "小明 acha que a comida da sua cidade é a melhor do mundo, sem nunca ter saído dela",
+  "words": [
+   "井",
+   "青蛙",
+   "海",
+   "龟",
+   "深"
+  ],
+  "quiz": {
+   "right": "Ela nunca saiu do bairro e diz que nada lá fora presta.",
+   "wrong": [
+    "Ela viajou muito e sente saudade de casa.",
+    "Ela não quis viajar porque estava doente."
+   ]
+  }
+ },
+ {
+  "id": "nipusa",
+  "kind": "duas partes",
+  "said": "泥菩萨过江",
+  "rest": "自身难保",
+  "pinyin": "ní púsà guò jiāng",
+  "literal": "um Buda de barro atravessa o rio",
+  "meaning": "Quem mal consegue se salvar não tem como ajudar os outros.",
+  "use": "Dito de si ou de outra pessoa quando pedem ajuda. A segunda parte, 自身难保 (“nem a si mesmo consegue proteger”), pode ficar só subentendida.",
+  "origin": {
+   "work": "Ditado popular, de autor desconhecido",
+   "date": null,
+   "url": "https://ntireader.org/words/163805.html",
+   "excerpt": null,
+   "note": "O uso escrito mais antigo que encontramos é de um romance de 1948; o ditado pode ser bem mais velho."
+  },
+  "beats": [
+   "A imagem: uma estátua de barro de uma figura sagrada, a quem as pessoas pedem proteção.",
+   "Ela atravessa um rio, e a água desmancha o barro.",
+   "Se ela não consegue salvar a si mesma, como vai salvar os outros?"
+  ],
+  "premise": "小红 pede dinheiro emprestado a 小明, que acabou de perder tudo o que tinha",
+  "words": [
+   "菩萨",
+   "江",
+   "泥",
+   "帮"
+  ],
+  "quiz": {
+   "right": "Pedem ajuda com a prova a quem está quase reprovando.",
+   "wrong": [
+    "Pedem ajuda a quem pode ajudar, mas não quer.",
+    "Pedem ajuda, e a pessoa resolve tudo."
+   ]
+  }
+ },
+ {
+  "id": "roubaozi",
+  "kind": "duas partes",
+  "said": "肉包子打狗",
+  "rest": "有去无回",
+  "pinyin": "ròu bāozi dǎ gǒu",
+  "literal": "jogar um pão de carne para espantar o cachorro",
+  "meaning": "Aquilo que vai e nunca mais volta.",
+  "use": "Com humor, para dinheiro emprestado ou coisas que não voltam. A segunda parte, 有去无回 (“vai e não volta”), pode ficar só subentendida.",
+  "origin": {
+   "work": "Ditado popular, de autor desconhecido",
+   "date": null,
+   "url": "https://folklore.usc.edu/dont-hit-a-dog-with-a-meatbun/",
+   "excerpt": null,
+   "note": "Não encontramos uma origem escrita confiável."
+  },
+  "beats": [
+   "A imagem: alguém quer espantar um cachorro e joga nele a primeira coisa que tem na mão, um pão recheado de carne.",
+   "O cachorro não foge: come o pão, feliz.",
+   "O pão foi e não volta mais."
+  ],
+  "premise": "小明 empresta seu livro favorito a um amigo que nunca devolve nada",
+  "words": [
+   "肉",
+   "借",
+   "扔",
+   "赶走"
+  ],
+  "quiz": {
+   "right": "Ela emprestou dinheiro ao primo que nunca paga ninguém.",
+   "wrong": [
+    "Ela emprestou um livro, e ele voltou no dia seguinte.",
+    "Ela perdeu a carteira no ônibus."
+   ]
+  }
+ },
+ {
+  "id": "chigua",
+  "kind": "gíria",
+  "said": "吃瓜",
+  "rest": "",
+  "pinyin": "chī guā",
+  "literal": "comer melão",
+  "meaning": "Acompanhar a fofoca ou a briga dos outros sem se envolver.",
+  "use": "Gíria de internet. Quem só assiste é 吃瓜群众, “o povo que come melão”. Rir assim de uma tragédia pega mal.",
+  "origin": {
+   "work": "Internet chinesa",
+   "date": "popular desde 2016",
+   "url": "https://chinadigitaltimes.net/space/吃瓜",
+   "excerpt": null,
+   "note": "A origem é disputada: há quem ligue a sementes de melão que se come assistindo a algo, e há outras versões."
+  },
+  "beats": [
+   "A imagem: há uma confusão, e uma multidão em volta só assiste, comendo melão.",
+   "Ninguém ali tem nada a ver com a história, mas todos querem saber o final.",
+   "Por isso, na internet, “comer melão” virou acompanhar a fofoca alheia."
+  ],
+  "premise": "Dois vizinhos discutem na rua, e 小红 não consegue parar de assistir",
+  "words": [
+   "瓜",
+   "吵架",
+   "网上"
+  ],
+  "quiz": {
+   "right": "O casal famoso brigou, e você leu todos os comentários sem escrever nada.",
+   "wrong": [
+    "Você brigou com um amigo.",
+    "Você ajudou dois amigos a fazer as pazes."
+   ]
+  }
+ },
+ {
+  "id": "tangping",
+  "kind": "gíria",
+  "said": "躺平",
+  "rest": "",
+  "pinyin": "tǎng píng",
+  "literal": "deitar reto",
+  "meaning": "Desistir da competição e viver com o mínimo de esforço e de ambição.",
+  "use": "Pode ser desabafo, piada ou protesto contra a pressão no trabalho. Há quem critique a ideia, inclusive a mídia estatal.",
+  "origin": {
+   "work": "Internet chinesa",
+   "date": "popular desde abril de 2021",
+   "url": "https://en.wikipedia.org/wiki/Tang_ping",
+   "excerpt": null,
+   "note": "Ficou conhecida com um texto num fórum do Baidu em que o autor defendia viver com pouco e trabalhar pouco."
+  },
+  "beats": [
+   "A imagem: todos correm sem parar, e uma pessoa simplesmente se deita.",
+   "Em 2021, um texto na internet defende trabalhar pouco e gastar pouco: “deitar é justiça”.",
+   "Muitos jovens cansados se reconhecem na ideia; outros acham irresponsável."
+  ],
+  "premise": "小明 trabalha sem parar, e um colega decide largar a corrida por uma promoção",
+  "words": [
+   "躺",
+   "累",
+   "加班",
+   "网上",
+   "年轻人"
+  ],
+  "quiz": {
+   "right": "Cansado da disputa por promoção, ele faz só o necessário e vai para casa.",
+   "wrong": [
+    "Ele dormiu cedo porque tinha prova.",
+    "Ele está de férias na praia."
+   ]
+  }
+ }
+]

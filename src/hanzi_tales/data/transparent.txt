@@ -1,0 +1,40 @@
+# Words the HSK lists as separate entries, but that a learner who knows the
+# parts can read. Any other HSK word must be known as a whole:
+# 好看 (pretty) is not 好 + 看, and 东西 (thing) is not 东 + 西.
+# Edit freely, one word per line.
+不大
+不太
+没有
+没什么
+这个
+那个
+这些
+那些
+哪些
+这里
+那里
+这时候
+那时候
+能不能
+是不是
+有没有
+有人
+有事
+有些
+有一些
+一些
+一家人
+家里
+在家
+回家
+读书
+吃饭
+唱歌
+请坐
+坐下
+冷水
+热水
+下雪
+上车
+下车
+星期日

@@ -1,0 +1,14 @@
+[
+  {"name": "teacher looks at the cat, then asks where it is", "bad_lines": [2, 3], "sentences": ["小明说：“我们不知道。”", "小红说：“老师，猫很冷。”", "老师看猫。", "老师问：“猫在哪儿？”", "小红说：“猫在桌子下。”", "老师说：“学校不是猫的家。”"], "choices": ["小明请猫到他家。", "老师让猫在学校住。"]},
+  {"name": "drinks tea after saying there is no tea", "bad_lines": [2, 3], "sentences": ["小红回家。", "她很想喝茶。", "家里没有茶。", "小红喝了很多茶。", "茶很好喝。"], "choices": ["小红睡觉。", "小红给朋友打电话。"]},
+  {"name": "it is morning, then the same moment is night", "bad_lines": [0, 1, 2, 3], "sentences": ["现在是早上八点。", "小明去学校。", "他在学校门口看见老师。", "老师说：“现在是晚上，你去睡觉吧。”", "小明去上课。"], "choices": ["小明学习汉语。", "小明问老师。"]},
+  {"name": "unknown person answers", "bad_lines": [2, 3], "sentences": ["小明一个人在家。", "家里没有别的人。", "小明说：“我想吃米饭。”", "小李说：“我给你做。”", "小明很高兴。"], "choices": ["小明吃米饭。", "小明喝水。"]},
+  {"name": "choice ignores the ending", "bad_lines": [4, 5, 6], "sentences": ["小红坐飞机去北京。", "飞机开了。", "小红在飞机上看书。", "她想睡觉。"], "choices": ["小红在飞机上睡觉。", "小红去学校看老师。"]},
+  {"name": "asks the name of a person who just said it", "bad_lines": [1, 2, 3], "sentences": ["小明在商店看见一个女学生。", "她说：“你好，我叫小红。”", "小明说：“你好，小红。”", "小明问：“你叫什么名字？”", "小红说：“我们去喝茶吧。”"], "choices": ["他们去喝茶。", "小明回家。"]},
+  {"name": "clean: buying apples", "bad_lines": [], "sentences": ["今天小红去商店。", "她想买苹果。", "她问：“苹果多少钱？”", "先生说：“五块钱。”", "小红买了三个苹果。", "她很高兴。"], "choices": ["小红回家吃苹果。", "小红去看朋友。"]},
+  {"name": "clean: sick student", "bad_lines": [], "sentences": ["小明今天没有去学校。", "他病了。", "妈妈给他一杯水。", "小明喝了水，睡觉了。", "下午，小红给他打电话。", "小红问：“你好吗？”", "小明说：“好一点儿了，谢谢你。”"], "choices": ["小红去看小明。", "小明再睡觉。"]},
+  {"name": "clean: who is at the door, a deliberate mystery", "bad_lines": [], "sentences": ["晚上十点，小明在家看书。", "他听见有人叫他的名字。", "小明问：“你是谁？”", "没有人说话。", "小明很想知道是谁。"], "choices": ["小明出去看看。", "小明给朋友打电话。"]},
+  {"name": "clean: rain", "bad_lines": [], "sentences": ["下雨了。", "小红在学校，她不能回家。", "小明看见小红。", "小明说：“我爸爸开车来了，你和我们一起坐车吧。”", "小红说：“谢谢你！”"], "choices": ["小红坐小明爸爸的车。", "小红在学校等妈妈。"]},
+  {"name": "clean: new friend", "bad_lines": [], "sentences": ["小明在火车上。", "一个男学生坐在他旁边。", "小明问：“你叫什么名字？”", "他说：“我叫小李，我去北京。”", "小明说：“我也去北京！”"], "choices": ["小明和小李说话。", "小明看书。"]},
+  {"name": "clean: hungry dog", "bad_lines": [], "sentences": ["小红有一只小狗。", "今天小狗不高兴。", "小红给它水，它不喝。", "小红给它米饭，它吃了。", "小红说：“你很想吃东西！”"], "choices": ["小红再给小狗米饭。", "小红和小狗出去玩儿。"]}
+]

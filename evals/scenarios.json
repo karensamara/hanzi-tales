@@ -1,0 +1,22 @@
+[
+  {"premise": "小明 finds a cat at school", "names": ["小明"], "new": ["咖啡"], "review": ["老师", "椅子", "高兴"]},
+  {"premise": "小红 cannot find her phone at home", "names": ["小红"], "new": ["沙发"], "review": ["桌子", "妈妈", "看见"]},
+  {"premise": "Two friends order food in a small restaurant and the bill is wrong", "names": ["小明", "小红"], "new": ["服务员"], "review": ["米饭", "钱", "多少"]},
+  {"premise": "小李 feels sick and goes to the hospital", "names": ["小李"], "new": ["药"], "review": ["医生", "水", "睡觉"]},
+  {"premise": "A stranger leaves a box in front of 小明's door at night", "names": ["小明"], "new": ["门"], "review": ["谁", "东西", "晚上"]},
+  {"premise": "小红 takes the wrong train and arrives in an unknown city", "names": ["小红"], "new": ["票"], "review": ["火车", "哪里", "朋友"]},
+  {"premise": "It rains and 小李 has no umbrella; someone shares one", "names": ["小李"], "new": ["伞"], "review": ["下雨", "谢谢", "认识"]},
+  {"premise": "小明 is nervous before his first day at a new job", "names": ["小明"], "new": ["紧张"], "review": ["工作", "名字", "今天"]},
+  {"premise": "A grandmother teaches 小红 how to cook a dish", "names": ["小红"], "new": ["奶奶"], "review": ["菜", "吃", "学习"]},
+  {"premise": "小李 secretly likes a classmate and wants to speak to them", "names": ["小李", "小雨"], "new": ["一起"], "review": ["喜欢", "同学", "说"]},
+  {"premise": "The shop where 小明 always buys tea is suddenly closed", "names": ["小明"], "new": ["关"], "review": ["茶", "商店", "昨天"]},
+  {"premise": "小红 gets a letter from a person who has the same name as her", "names": ["小红"], "new": ["信"], "review": ["名字", "写", "谁"]},
+  {"premise": "A thief takes something at the market and 小李 sees it", "names": ["小李"], "new": ["跑"], "review": ["看见", "人", "衣服"]},
+  {"premise": "小明's dog runs away and comes home with another dog", "names": ["小明"], "new": ["旁边"], "review": ["狗", "家", "两"]},
+  {"premise": "小红 celebrates her birthday but nobody remembers", "names": ["小红"], "new": ["生日"], "review": ["今天", "电话", "朋友"]},
+  {"premise": "小李 travels to Beijing and it is much colder than expected", "names": ["小李", "北京"], "new": ["帽子"], "review": ["中国", "冷", "衣服"]},
+  {"premise": "The lights go out during a movie and 小雨 hears a sound", "names": ["小雨"], "new": ["灯"], "review": ["电影", "听", "说"]},
+  {"premise": "小明 finds an old photo of his father with an unknown woman", "names": ["小明"], "new": ["照片"], "review": ["爸爸", "谁", "年"]},
+  {"premise": "小红 and her brother argue about who eats the last apple", "names": ["小红", "小龙"], "new": ["最后"], "review": ["苹果", "想", "没有"]},
+  {"premise": "A teacher disappears and leaves a book with a strange word in it", "names": ["小雨"], "new": ["奇怪"], "review": ["老师", "书", "字"]}
+]

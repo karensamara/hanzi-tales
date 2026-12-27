@@ -1,0 +1,2177 @@
+{
+ "model": "deepseek/deepseek-v4.1-flash-1214",
+ "judge": "openai/gpt-6-luna",
+ "stories": {
+  "jingdi": {
+   "today": {
+    "plan": null,
+    "chapters": [
+     {
+      "sentences": [
+       "今天下午，小红来小明家。",
+       "小明很高兴，给小红一些茶。",
+       "小红说：“谢谢。你家的茶很好喝。”",
+       "小明说：“我们这儿的饭非常好吃。”",
+       "小红问：“你喜欢哪儿的饭？”",
+       "小明说：“我只吃我们这儿的饭。”",
+       "小明说：“外边的东西我不吃。”",
+       "小红说：“我去年去了我同学的家。”",
+       "“那儿不在这儿，我坐飞机去的。”",
+       "“那儿的饭也很好吃。”",
+       "小明说：“是吗？”",
+       "小红让小明明天坐火车去她同学家。",
+       "小明想了想，说：“我不知道。”",
+       "小红说：“那儿的东西很好吃。我们去吧？”"
+      ],
+      "choices": [
+       "小明和小红明天坐火车去。",
+       "小明不去，他在家做饭。",
+       "小明请小红去饭店吃晚饭。"
+      ]
+     },
+     {
+      "sentences": [
+       "早上，小明和小红去坐火车。",
+       "小明很高兴。",
+       "小明说：“火车外边很好看。”",
+       "小红说：“你只吃自己家的饭。”",
+       "小明说：“是。我只吃我们这儿的饭。”",
+       "小红说：“今天我们吃这儿的饭吧。”",
+       "火车到了。",
+       "那儿有一个小饭店。",
+       "小红说：“我们在这儿吃午饭吧。”",
+       "小明说：“好。”",
+       "饭店的菜很多。",
+       "小明吃了饺子。",
+       "小明说：“这儿的饺子很好吃。”",
+       "小红问：“怎么样？”"
+      ],
+      "choices": [
+       "小明想再吃一些饺子",
+       "小明想回家了",
+       "小红让小明吃面条儿"
+      ]
+     }
+    ],
+    "passed": [
+     true,
+     true
+    ],
+    "cost": 0.0008421008
+   },
+   "culture": {
+    "plan": {
+     "want": "Xiaoming quer ganhar o festival escolar 一城一味 com o 牛肉面 da sua cidade e provar que a comida de lá é a melhor do mundo; se a panela não esquentar a tempo, sua equipe perde a barraca e ele terá de lavar pratos por um mês.",
+     "secret": "Xiaohong guarda dois bilhetes de trem para o litoral no estojo e já combinou com a mãe levá-los no domingo; ela queria convidar Xiaoming para ver o mar e provar outra comida, mas desistiu porque ele sempre interrompia com “aqui é melhor”.",
+     "chapters": [
+      {
+       "events": "Na manhã do festival 一城一味, Xiaoming levanta a tampa da panela elétrica e encontra o macarrão do seu 牛肉面 ainda cru: a barraca está sem luz e faltam dez minutos para o sino. Ele corre para pegar uma extensão, mas a tomada da sala de ciências solta faísca e o porteiro fecha o depósito. Xiaohong, aluna nova que chegou há pouco do litoral, olha a panela fria e diz apenas 「井底之蛙」, sem explicar. Ela sai empurrando a bicicleta em direção à barraca de frutos do mar da tia; nesse instante a diretora avisa que os juízes chegaram adiantados.",
+       "hook": "Xiaohong acena da rua com um botijão pequeno na garupa e grita uma escolha: Xiaoming fica para consertar a tomada ou corre atrás dela e do botijão?"
+      },
+      {
+       "events": "Perto da barraca ou na volta com o botijão, Xiaoming cobra a explicação, e Xiaohong conta a história do sapo. Um sapo vive num poço e se gaba para uma tartaruga do mar de como o poço é maravilhoso. Ele convida a tartaruga a entrar, mas ela é grande demais e fica presa logo no começo. A tartaruga conta como é o mar: tão grande e fundo que nem enchentes nem secas o mudam. O sapo fica espantado e se sente muito pequeno. Ela não liga a história a Xiaoming; a tia dela aparece com um botijão e um saco de mariscos, mas diz que só empresta se alguém ajudar a carregar as caixas até o estacionamento.",
+       "hook": "A tia segura o botijão, Xiaohong segura o saco de mariscos e o celular de Xiaoming toca com uma chamada de vídeo de um barco; ele só pode apertar um botão: atender a diretora ou ver o mar?"
+      },
+      {
+       "events": "Na tela aparece o mar: um peixe maior que a mochila de Xiaoming é içado, uma onda molha a lente e um navio enorme corta a água ao fundo; Xiaoming ouve o barulho do mar e esquece a diretora por um segundo. Ele olha para a própria barraca, para os pratos todos iguais e para a placa “牛肉面 campeão”, e entende por que Xiaohong o chamou de 井底之蛙: ele só conhecia a comida da sua cidade e já achava que tinha visto tudo. A tia empresta o botijão e joga um punhado de mariscos na panela de Xiaoming; o fogo acende, o caldo ferve e o cheiro de carne e mar invade o pátio. Xiaoming separa um prato pequeno com caldo de carne e mariscos e guarda o resto do 牛肉面 para os juízes.",
+       "hook": "A diretora bate na mesa: os juízes só vão provar um prato por equipe, e o prato pequeno fumega ao lado do prato grande. Qual dos dois Xiaoming entrega?"
+      },
+      {
+       "events": "O juiz prova o prato escolhido, depois aponta para o outro prato na mão de Xiaohong e pede um pouco também; ele limpa a tigela, ri e pergunta quem teve a ideia de juntar carne e marisco. Xiaohong diz que foi ela e puxa do estojo dois bilhetes de trem para o litoral: ela ia convidar Xiaoming para o domingo, mas desistiu porque ele nunca deixava ninguém terminar uma frase sobre comida de outro lugar. Xiaoming olha os bilhetes, coça a nuca e entrega a Xiaohong uma tigela cheia; ele diz, baixinho, que nunca saiu da cidade e que achava que já tinha provado tudo, mas era um 井底之蛙. Xiaohong ri, guarda um bilhete no bolso dele e diz que no domingo ele vai ver o mar; o juiz bate palmas e pede a receita, prometendo não contar que o 牛肉面 campeão levou um pouquinho de marisco.",
+       "hook": "Na porta do pátio, Xiaohong aponta para o relógio e combina: “Domingo, sete da manhã, na estação.” Xiaoming pergunta se lá vende 牛肉面; ela responde que lá tem o mar inteiro para provar primeiro."
+      }
+     ]
+    },
+    "chapters": [
+     {
+      "sentences": [
+       "今天学校要看谁的面条儿好吃。",
+       "小红是新来的学生，她和小明在一个小商店里做鸡蛋面条儿。",
+       "小明没有去外边，他觉得这儿的面条儿好吃。",
+       "上午，做面条儿的大杯子里的水是冷的，面条儿也不热。",
+       "十分钟后老师们来，这里的面条儿还不热。",
+       "小明去中学，在电脑那里找东西。",
+       "那里有很多水，一个老师叫大家不要去。",
+       "那个房间也不可以去了。",
+       "小红看了一下面条儿，只说：“井底之蛙。”",
+       "她没有再说话，去姐姐卖水果和鸡蛋的商店。",
+       "一个老师说：“几个老师早来了。”",
+       "这时候，小红在外边的车里叫小明。",
+       "车里有一个小东西，可以热面条儿，小红叫：“小明，来吗？”"
+      ],
+      "choices": [
+       "小明去小红那里。",
+       "小明叫小红来。",
+       "小明在这里找老师。"
+      ]
+     },
+     {
+      "sentences": [
+       "小明去了小红那里。",
+       "小红说：“有一个青蛙住在井里。”",
+       "它对一个海里的龟说，它那里非常好。",
+       "它叫朋友来，朋友太大了，不能来。",
+       "那个朋友说：“那里非常大，水非常多，看不到边。”",
+       "水多的时候，水少的时候，那里都看不到边。",
+       "它听了，不能说话，觉得它太小了。",
+       "小红没有再说话，也没有说这个和小明的事。",
+       "这时候，小红的姐姐来了。",
+       "姐姐有一个可以热面条儿的大东西，也有很多吃的东西。",
+       "姐姐说：“你们和我到外边很多车的那里，看这些东西，我给你们这个大东西。”",
+       "姐姐看那个大东西，小红看那些吃的东西。",
+       "小明的手机来了电话，手机里是一个在水上的人。",
+       "那个人在叫小明，小明在手机上点一个：和学校的老师说话，看水上的人。"
+      ],
+      "choices": [
+       "和学校的老师说话",
+       "看水上的人"
+      ]
+     }
+    ],
+    "passed": [
+     true,
+     true
+    ],
+    "cost": 0.00818642495
+   },
+   "planner": {
+    "plan": {
+     "want": "小明要在下午六点前凑到三千元，保住老刘牛肉面馆，也要证明自己城市的牛肉面天下第一；凑不到钱，面馆今晚就会被锁门，老刘连锅都搬不出来。",
+     "secret": "小明从小吃到大的老刘牛肉面，汤底其实是老刘年轻时跟小红的外婆在兰州学的；小红床底的红陶罐里装的是外婆每月寄来的老汤料，小红一直知道，只是答应姥姥先不告诉小明。",
+     "chapters": [
+      {
+       "events": "下午三点，小明拿着满分卷子跑到老刘牛肉面馆，想吃一碗免费的牛肉面，却看见卷帘门拉下一半，房东张阿姨正拿尺子量门口，说六点前不交三千元就把店租给奶茶店。老刘蹲在灶边擦锅，手上全是面粉，说今天就得把锅搬走；小明掏出红包，里面只有五百元。小红举着市民广场“面王赛”的红纸跑来：第一名奖金三千元，四点报名截止。",
+       "hook": "报名桌只剩一分钟，小红把两块号码牌拍在桌上：7号本地组要老刘的旧锅盖，9号外地面条组要她家床底下的红陶罐。裁判敲钟喊“最后一位”，小明伸手却还没选。"
+      },
+      {
+       "events": "小明抓起一块号码牌，和小红冲回面馆拿东西：7号就拿老刘的旧锅盖，9号就抱出小红床底的红陶罐。面馆的煤气表亮着红灯，老刘连煤气卡都收进了围裙口袋，他们只好跑到小卖部，王叔叔借给他们一小罐煤气，小红把手机押在柜台上。两人把大锅绑在自行车后座，赶到市民广场，正好看见最后一个空灶台上立着“故障”牌子，一个戴白帽的厨师却占着旁边唯一的火眼。",
+       "hook": "白帽厨师拍着煤气罐笑：“借我一半气，我让你们挤半个灶；不借，就等凉锅。”裁判已经敲锅催人，小明的手还按在阀门上。"
+      },
+      {
+       "events": "借了气，两人就挤半个灶眼；不借，小红抱着锅跑到校门口茶摊，用张奶奶的小炉子煮，再端回来。四点五十，水终于滚了，小明下面，小红数到二十，拿筷子把面挑进大瓷碗，老刘的旧锅盖或红陶罐一直摆在碗边。一阵风掀开棚布，几粒砂子落进碗沿，小红用围裙一挡，手背烫红了也没松手。白帽厨师凑过来舀了一勺汤，含在嘴里停住，回头大喊：“老刘呢？快叫他来！”",
+       "hook": "老刘喘着气跑来，手里攥着一张发黄的照片；裁判尝了第二口，指着锅问：“这汤到底谁教的？”离公布第一名只剩十秒，小明看看小红又看看老刘，嘴张开，不知道该说“我自己想的”还是“你问他”。"
+      },
+      {
+       "events": "不管小明让谁说，老刘都把发黄照片放到桌上：照片里年轻的他和一个系围裙的老太太站在“兰州牛肉面”木牌前，老太太怀里抱着同一个红陶罐。老刘说：“我三十年前来到这城，这锅汤是小红外婆教的，她每月寄一罐料，我才把面馆开到今天。”小红小声笑：“姥姥不让我早说，怕小明知道了就不天天来。”裁判把第一名的红纸牌贴在锅边，又把三千元信封塞给小明；张阿姨挤进来尝了一口面，把三千元收下，又把新锁放回包里，说：“奶茶店不租了，锅留下。”小明端第二碗面给小红，又气又笑：“我天天说咱城的面天下第一，原来汤是兰州来的！”小红把筷子塞给他：“那你明天还来不来吃？”",
+       "hook": "小明端着面坐回小板凳，一边吃一边说：“明天吃完这碗，我们坐火车去兰州，看看外婆的锅到底有多大。”小红从口袋里掏出两张车票：“我早买了。”"
+      }
+     ]
+    },
+    "chapters": [
+     {
+      "sentences": [
+       "下午三点，小明想去开饭店的先生那里吃不要钱的面条儿。",
+       "一个女士在饭店外边看时间。",
+       "她说，先生下午六点前不给她三千元，她明天要卖饭店。",
+       "先生在饭店里做饭，衣服上有水。",
+       "他说，今天他要卖饭店里的东西。",
+       "小明有五百元，他没有三千元。",
+       "这时候小红来了，她有一件事要和小明说。",
+       "她说，会做面条儿的人可以要三千元，四点前要写名字。",
+       "两个人到了那里，在一个写名字的桌子边。",
+       "写名字的桌子。",
+       "小红在桌子上写了两个号，七和九。",
+       "七号要先生的一个杯子，九号要小红家的一个椅子。",
+       "一个先生说，大家请听，现在没有时间了。",
+       "小明看这两个号，还没有说话。"
+      ],
+      "choices": [
+       "要七号，给先生打电话，让先生给小明一个杯子。",
+       "要九号，和小红去她家，要小红家的椅子。",
+       "不写号，让小红去问先生现在可以不可以写名字。"
+      ]
+     },
+     {
+      "sentences": [
+       "小明要七号，给先生打电话。",
+       "先生说：“杯子在饭店，你自己来要。”",
+       "小明和小红坐出租车回饭店。",
+       "先生给小明一个杯子。",
+       "小红说：“九号要我家一个椅子。”",
+       "他们去小红家。",
+       "小红给小明一个椅子。",
+       "现在三点半，四点前要写名字。",
+       "小明和小红坐出租车到写名字的桌子。",
+       "那里有一个会做饭的人。",
+       "他说：“给我一半钱，我让你们在这里做饭。”",
+       "“不给，你们没有时间。”",
+       "写名字的先生看时间。",
+       "小明还没有给钱。"
+      ],
+      "choices": [
+       "给会做饭的人一半钱，在这里做饭。",
+       "不给钱，和小红回饭店做饭。",
+       "给写名字的先生打电话，问还可以去哪里做饭。"
+      ]
+     }
+    ],
+    "passed": [
+     true,
+     true
+    ],
+    "cost": 0.007191184
+   }
+  },
+  "tangping": {
+   "today": {
+    "plan": null,
+    "chapters": [
+     {
+      "sentences": [
+       "小明在一个大公司上班。",
+       "他早上很早去公司，晚上很晚回家。",
+       "中午他也不休息。",
+       "小红是小明的同学。",
+       "她也在那个公司上班。",
+       "小红也很忙。",
+       "她不想太忙。",
+       "一天，小红对小明说：“我不想在这里做了。”",
+       "小明问：“怎么不想做了？”",
+       "小红说：“我想有时间看书，也想和家人吃饭。”",
+       "小明听了，没有说话。",
+       "这件事让小明想了很多。",
+       "下午，小红不在公司。",
+       "小明一个人坐在桌子前工作，觉得公司里有点儿冷。"
+      ],
+      "choices": [
+       "小明给小红打电话。",
+       "小明不想在公司做了。",
+       "小明去小红家找她。"
+      ]
+     },
+     {
+      "sentences": [
+       "小明给小红打电话。",
+       "电话里，小明问：“喂，小红，你在哪儿？”",
+       "小红说：“我在家。我在看书。”",
+       "小明说：“你今天说的事，我想了很多。”",
+       "小红问：“你觉得怎么样？”",
+       "小明说：“我也很想有时间做自己的事。”",
+       "小红说：“那你来我家吃饭吧。”",
+       "小明说：“好，我现在还在上班。”",
+       "小红说：“下班后你来。”",
+       "晚上，小明到了小红家。",
+       "小红的家人也在。",
+       "他们吃饭，说话，很高兴。",
+       "小明觉得，这不是他想要的工作。",
+       "小明想找新的工作吗？"
+      ],
+      "choices": [
+       "小明也找新的工作。",
+       "小明还想在这个公司上班。",
+       "小明想和小红开一个店。"
+      ]
+     }
+    ],
+    "passed": [
+     true,
+     true
+    ],
+    "cost": 0.001116702
+   },
+   "planner": {
+    "plan": {
+     "want": "Plano curto e interativo em 4 capítulos, pronto para virar 10–14 frases simples em chinês por capítulo.",
+     "secret": "O segredo de 小红: ela não desistiu da promoção por causa de 小明; ela alugou uma loja de café da manhã na 老街7号 e quer 小明 como ‘试吃员’, porque ele nunca toma café da manhã. O envelope azul contém a chave da loja e um cupom; o saco de papel contém o cartão ‘试吃员：小明’.",
+     "chapters": [
+      {
+       "events": "",
+       "hook": "小红 entra com dois copos de soja e diz: “我不争了。” Ela põe um envelope azul na gaveta de 小明: “周五前别开。” A porta bate. 小明 vê no envelope: “老街7号”. O chefe grita no corredor: “小明，报表少一页！”"
+      },
+      {
+       "events": "",
+       "hook": "小红 sai. 小明 fica com o envelope azul e o relatório incompleto. O chefe marca reunião para sexta."
+      },
+      {
+       "events": "",
+       "hook": "小红 entrega um saco de papel e diz: “开会再开。” O celular de 小明 toca: o chefe pergunta pelo relatório."
+      },
+      {
+       "events": "",
+       "hook": "O chefe empurra o formulário de promoção: “小红不来，名额就是你的。签。” 小明 abre o saco de papel: há uma chave e um cartão: “试吃员：小明”."
+      }
+     ]
+    },
+    "chapters": [
+     {
+      "sentences": [
+       "下午，小明还在公司。",
+       "他没有休息，也没有吃午饭。",
+       "小红来了。",
+       "她买了两个杯子。",
+       "她给小明一个杯子。",
+       "小红说：“我不去了。”",
+       "小明问：“怎么了？”",
+       "小红不说话。",
+       "小红说：“你的桌子里有一本书，星期天前不要看。”",
+       "小明听了，想了很多。",
+       "小红回家了。",
+       "小明看桌子，看见一本书。",
+       "书上有字：书店七号。",
+       "这个时候，一个先生在外边叫：“小明，书少了一本！”"
+      ],
+      "choices": [
+       "小明去外边见那个先生。",
+       "小明看那本书。",
+       "小明去找小红。"
+      ]
+     },
+     {
+      "sentences": [
+       "小明去外边。",
+       "外边有一个先生。",
+       "先生有一本书。",
+       "先生说：“小明，公司的书少了一本。”",
+       "小明问：“是这一本吗？”",
+       "先生说：“不是。这本书是你自己买的吗？”",
+       "小明说：“不是。书在桌子里，是小红给的。”",
+       "先生问：“小红呢？”",
+       "小明说：“她回家了。她不去了。”",
+       "先生想了很多。",
+       "先生说：“明天上午，大家在公司学习。”",
+       "先生说：“你也要来。不要看书。”",
+       "小明说：“好。”",
+       "小明回家，看那本书上的字。"
+      ],
+      "choices": [
+       "小明明天去公司，不看书。",
+       "小明明天在家看书，不去公司。",
+       "小明现在给小红打电话。"
+      ]
+     }
+    ],
+    "passed": [
+     true,
+     true
+    ],
+    "cost": 0.0025199632
+   },
+   "culture": {
+    "plan": {
+     "want": "Plano de história interativa em 4 capítulos, em português, com frases-chave em chinês simples.",
+     "secret": "O segredo final é que 躺平 não é “não fazer nada”: é sair da corrida por promoção e viver com menos esforço e ambição. 小明 só entende isso no capítulo 3 e usa a expressão com 小红 no capítulo 4.",
+     "chapters": [
+      {
+       "events": "Abrir já com problema: 20h50 de sexta. 小明 está no escritório; o chefe liga e exige o relatório do cliente até 9h da manhã. Falta a planilha de vendas da 小红. 小明 corre até a mesa dela. 小红 está de casaco, bolsa no ombro, celular na mão. 小明 pede os números. 小红 diz só: 「我决定躺平了。」 小明 pergunta: 「什么意思？」 小红 entra no elevador e não responde. Na mesa dela fica um Post-it com 「躺平」. 小明 volta correndo; a pasta compartilhada pede senha. O chefe liga de novo: 「九点前没有数字，项目换人。」",
+       "hook": "O relatório pode ir para outra pessoa; 小明 não sabe o que 小红 quis dizer; a senha da pasta está com ela."
+      },
+      {
+       "events": "A abertura muda conforme a escolha anterior: (A) 小明 corre atrás da 小红, perde o elevador e volta; (B) fica procurando a senha; (C) liga para 小红 e cai na caixa postal. Nos três casos, 老王, o segurança/ faxineiro do prédio, vê o Post-it 「躺平」 e diz que já ouviu essa palavra. 老王 conta a origem exatamente nesta ordem, sem acrescentar nada: 1) 「画面是：所有人一直跑，一个人干脆躺下。」 2) 「2021年，网上有一篇文章，说少干活、少花钱：‘躺平即正义’。」 3) 「很多累了的年轻人觉得像自己；也有人觉得不负责任。」 老王 para aí. 小明 ainda não entende totalmente. Nesse momento, o celular de 小明 vibra: 小红 mandou um arquivo chamado 「躺平计划」. O chefe manda mensagem no grupo: 「明早九点开会。小红退出主管竞选。小明，你准备发言。」",
+       "hook": "Por que 小红 desistiu da promoção? O que tem no arquivo 「躺平计划」? O chefe vai escolher quem?"
+      },
+      {
+       "events": "A cena seguinte depende da escolha: (A) 小明 abre 「躺平计划」 e vê uma lista: 小红 terminou o trabalho, deixou os números completos, colocou resposta automática 「我下班了。急事请找小明。」 e escreveu 「我不抢主管了，我要睡觉。」; (B) 小明 liga para 小红; ela está em casa comendo macarrão instantâneo, calma, e diz que os números estão na pasta; (C) 小明 vai ao chefe; o chefe mostra as regras da promoção: 「九点后下班，周末随叫随到，连续一周。」 小明 tenta fazer o relatório sozinho. Às 23h30, derruba chá no teclado e entra em pânico. Acha o backup da 小红 e um bilhete: 「数字在第二页。别熬夜。」 Os números estão certos. 小明 vê o e-mail da promoção: o teste é uma semana inteira sem fim. Ele entende: 小红 não fugiu do trabalho; ela saiu da corrida. 躺平 começa a fazer sentido.",
+       "hook": "Às 9h, na sala de reunião, o chefe pergunta: 「小红退出。小明，你上不上？」 Todos olham para 小明."
+      },
+      {
+       "events": "A abertura muda pela escolha: (A) 小明 diz 「我退出」 e o chefe fica bravo, mas ele entrega o relatório no prazo; (B) 小明 pede um dia para pensar; (C) 小明 vai atrás da 小红. Nos três caminhos, 小明 encontra 小红 perto da copa ou do elevador. Ela está comendo pão ou macarrão. Ela diz: 「我不是不干活。我是不抢了。」 小明 finalmente usa a expressão corretamente, para a pessoa certa: 「小红，我懂了。你躺平不是不干活，是不抢了。今晚我也躺平，不加班，一起吃面。」 小红 ri: 「你终于明白了。面钱你付。」 O chefe liga; 小明 responde: 「报告我发你了。现在下班。」 小红 empurra um pão para ele: 「那明天呢？」 小明: 「明天再说。今天先躺平。」 Fim com calor e humor.",
+       "hook": "Fim. O segredo foi pago: 躺平 = desistir da competição, viver com o mínimo de esforço e ambição; pode ser desabafo, piada ou protesto contra pressão no trabalho."
+      }
+     ]
+    },
+    "chapters": [
+     {
+      "sentences": [
+       "今天星期五，晚上八点多了，小明还在公司。",
+       "公司里的一个先生打电话给小明。",
+       "他说：“明天上午九点前，我要看见你的工作。”",
+       "小明还没有小红电脑里的东西。",
+       "小明到小红的桌子那儿。",
+       "小红穿好衣服，手机在桌子上。",
+       "小明说：“小红，给我你电脑里的东西吧。”",
+       "小红说：“我不工作了，我躺平了。”",
+       "小明问：“什么？”",
+       "小红不说话，去了外边。",
+       "小明没有听见她再说话。",
+       "小明回他的桌子，开电脑。",
+       "电脑上有一个问题，这件事小红知道。",
+       "那个先生再打电话来，说：“九点前没有你的工作，这个工作不是你的了。”"
+      ],
+      "choices": [
+       "小明再给小红打电话。",
+       "小明去外边找小红。",
+       "小明做他的工作。"
+      ]
+     },
+     {
+      "sentences": [
+       "小明再给小红打电话。",
+       "电话里没有人说话。",
+       "电话里说：“请说话。”",
+       "小明说：“小红，你在哪儿？”小红没有说话。",
+       "小明很忙，今天加班。",
+       "一个先生看见小明桌子上的字：躺平。",
+       "先生说：“这个，我也听见。”",
+       "先生说：“大家还在工作，一个人不做了，他躺下。”",
+       "先生说：“二零二一年，有一本书说：少工作，少买东西，躺平是对的。”",
+       "先生说：“一些人很累，觉得这个好；也有些人不喜欢。”",
+       "先生不说了。小明还不知道。",
+       "小明的手机上有小红的东西，名字是“躺平”。",
+       "先生在手机上说：“明天上午九点，我要见大家。小红的工作没有了。小明，你来说。”",
+       "小明看小红的东西，也看手机上的字。"
+      ],
+      "choices": [
+       "小明给先生打电话。",
+       "小明看小红的东西。",
+       "小明去外边找小红。"
+      ]
+     }
+    ],
+    "passed": [
+     true,
+     true
+    ],
+    "cost": 0.0084224457
+   }
+  },
+  "yaner": {
+   "today": {
+    "plan": null,
+    "chapters": [
+     {
+      "sentences": [
+       "今天上午，小红一个人在家。",
+       "桌子上有妈妈很喜欢的杯子。",
+       "小红喝水的时候，杯子一半在这儿，一半在那儿。",
+       "小红想：妈妈下班会看见。",
+       "小红不想让妈妈看见。",
+       "小红说：杯子的一半去桌子下，杯子的一半去椅子下。",
+       "妈妈下班了，问：我的杯子呢？",
+       "小红说：杯子在外边。",
+       "妈妈去外边看，没有杯子。",
+       "妈妈再问小红。",
+       "小红说：杯子在椅子下。",
+       "妈妈看见椅子下的杯子，一半在这儿，一半在那儿。",
+       "小红很不高兴。"
+      ],
+      "choices": [
+       "小红说：妈妈，对不起。",
+       "小红去超市买一个新杯子。",
+       "小红给妈妈做饭。"
+      ]
+     },
+     {
+      "sentences": [
+       "小红说：妈妈，对不起。",
+       "妈妈说：没关系。",
+       "妈妈看杯子，说：杯子不好看了。",
+       "小红很不高兴。",
+       "小红想：自己做的事不好。",
+       "妈妈问：你怎么了？",
+       "小红说：我让杯子去桌子下，杯子不去。",
+       "小红说：杯子一半在这儿，一半在那儿。",
+       "妈妈说：我们再买一个杯子吧。",
+       "小红说：好。",
+       "小红和妈妈去商店。",
+       "商店里有些杯子很便宜。",
+       "小红看见一个杯子，它很好看。"
+      ],
+      "choices": [
+       "小红说：妈妈，这个杯子我喜欢。",
+       "妈妈问小红：你要哪一个？",
+       "小红说：我们回家吧。"
+      ]
+     }
+    ],
+    "passed": [
+     true,
+     true
+    ],
+    "cost": 0.001438075
+   },
+   "planner": {
+    "plan": {
+     "want": "小红 wants to hide the broken pieces of her mother's favorite cup before her mother comes home from work at six o'clock, because the cup was a gift from her grandmother and her mother uses it every morning; if she is caught, she loses her weekend trip to the zoo and must admit she broke it.",
+     "secret": "The mother already knows the cup is broken. She saw it before leaving for work (or the neighbor told her / she found the pieces) — better: the cup was already cracked, and the mother had planned to replace it. Actually a good secret: 妈妈 already knew because she herself had dropped it earlier that morning and glued it badly; she was going to tell 小红 at dinner, and she had already ordered a new one online, which arrives that evening. The humor: 小红's silly hiding (burying pieces in rice bucket, gluing with toothpaste, hiding behind the fish tank) — and 妈妈 plays along then reveals. Plus grandmother's cup wasn't actually the original — 妈妈 keeps the real one in the cupboard and uses a copy. Hmm, pick one secret, keep it clean: the cup was already broken by Mom that morning; Mom had glued it and was going to confess at dinner; she also already bought a new one delivered at 6:30.",
+     "chapters": [
+      {
+       "events": "小红 is home alone after school; she reaches for the top shelf for a biscuit and knocks her mother's favorite blue cup to the floor. It breaks into five pieces. She sweeps them up, hears the neighbor's door, and panics. She stuffs the pieces into a plastic bag and hides it in the rice bucket. 小明 arrives to borrow her math notebook and sees rice on the floor.",
+       "hook": "At 5:40 the front door key turns — Mom is home early — and 小明 points at the rice bucket, which is rattling."
+      },
+      {
+       "events": "小红 blocks the kitchen door and offers Mom tea, then insists Mom sit down. 小明 keeps making faces behind Mom. Mom asks why there's only one cup on the shelf. 小红 says the cup is 'at the repair shop' — a cup repair shop. Mom says okay, let's go get it right now.",
+       "hook": "Mom picks up her bag and says 'Put on your shoes, we'll go to this repair shop together' — and the plastic bag in the rice bucket makes a loud crack."
+      },
+      {
+       "events": "Depending on the reader's choice: 小红 confesses, or 小明 distracts Mom with a fake phone call, or 小红 tries to glue the pieces with toothpaste on the balcony. If the gluing path: the pieces stick badly, the cup looks like a monster, and Mom walks out to the balcony holding the delivery box. Neighbor Auntie Li knocks and says she saw 小红 sweeping something blue this afternoon.",
+       "hook": "Mom opens the box: it's a new blue cup, exactly the same. She says 'Sit down, I have something to tell you' — and 小红 is still holding the toothpasted cup behind her back."
+      },
+      {
+       "events": "Mom confesses she dropped the cup herself that morning while rushing to work, glued it, and it was her fault; she had already ordered a new one. 小红 bursts out and shows the pieces (or the monster cup). They laugh; 小红 cries a little. They eat noodles together, and Mom uses the new blue cup for the first time. 小红 is not punished and the zoo trip is still on — 小明 gets to come too, but he has to carry the bag.",
+       "hook": "Last line: 小明 sits on the sofa and quietly says 'Actually, the cup was already broken when I got here' — or better, warm closing: Mom puts the broken pieces in a small box and says 'We'll keep them, and at dinner you'll tell Grandma together.' End."
+      }
+     ]
+    },
+    "chapters": [
+     {
+      "sentences": [
+       "今天下午，小红一个人在家。",
+       "她看见桌子上有一个杯子。",
+       "那是妈妈非常爱的杯子。",
+       "小红上桌子，杯子到了桌子下。",
+       "杯子不是杯子了，是五块。",
+       "小红看见五块杯子，非常不高兴。",
+       "她听见外边有人，不知道怎么样。",
+       "小红不想让妈妈看见五块杯子。",
+       "五块杯子在一个东西里。",
+       "那个东西在米饭里。",
+       "小明来了，他要小红的书。",
+       "小明看见一些米饭。",
+       "六点前，妈妈下班早，她到家了。",
+       "小明看米饭里，米饭里有杯子。"
+      ],
+      "choices": [
+       "小红说：“妈妈，对不起，杯子不是杯子了。”",
+       "小红不说话，看小明。",
+       "小红叫小明去外边，她和妈妈说。"
+      ]
+     },
+     {
+      "sentences": [
+       "妈妈看小红，没有说话。",
+       "小红自己给妈妈一个杯子，杯子里有茶。",
+       "小红说：“妈妈，您坐，您坐这儿。”",
+       "妈妈看小红，坐在椅子上。",
+       "小明不说话，他看米饭，看小红。",
+       "小红非常不高兴。",
+       "妈妈看桌子上，一个杯子，不是两个杯子。",
+       "妈妈问：“怎么是一个杯子？那个杯子呢？”",
+       "小红说：“杯子在商店。”",
+       "妈妈问：“杯子在商店做什么？”",
+       "小红说：“商店的人在看它。”",
+       "妈妈说：“好，我们去商店，现在去。”",
+       "妈妈去房间，说：“小红，穿衣服，我们去商店。”",
+       "大家听见米饭里的东西开了一个大口，都看米饭。"
+      ],
+      "choices": [
+       "小红说：“妈妈，杯子在米饭里。”",
+       "小红说：“妈妈，我不去商店。”",
+       "小红说：“妈妈，商店的人不在。”"
+      ]
+     }
+    ],
+    "passed": [
+     true,
+     true
+    ],
+    "cost": 0.004892908
+   },
+   "culture": {
+    "plan": {
+     "want": "Plan only. Avoid stating the meaning or any part of the meaning in Chapter 1 or Chapter 2. Do not let the phrase act as a literal example before the origin story in Chapter 2; Chapter 1's covering of the ears must not be confirmed or explained until Chapter 2's origin story and Chapter 4's correct use.",
+     "secret": "Chapter 2 must add nothing to the four origin facts: only the bell, hammer, noise/covering own ears, and 'I don't hear, so nobody hears'. Do not add secrecy, stealing intention, police, neighbours, crowd, or other details.",
+     "chapters": [
+      {
+       "events": "Open with 小红 washing 妈妈's favourite blue cup in the kitchen and dropping it. The handle snaps off. 小红 freezes. She remembers 妈妈 will be home soon. She puts the cup back on the shelf with the crack facing the wall. She holds the broken handle and covers her ears, saying 「妈妈看不见。」 小明 arrives to return a library book. He sees the cup and the handle. 小明 says only 「掩耳盗铃。」 and nothing else. 小红 asks 「什么？」 小明 says 「没什么。」 A key turns in the door. 妈妈 calls 「小红，我回来了！」",
+       "hook": "Mum is already at the door while 小红 is still holding the broken handle. 小明 has said the expression but refused to explain it. Reader does not know what it means yet."
+      },
+      {
+       "events": "妈妈 comes in with a bag of apples and asks about her cup. 小红 says 「在架子上。」 妈妈 walks to the shelf. 小红 pulls 小明 to the balcony and asks what 「掩耳盗铃」 means. 小明 tells the origin with exactly these facts, in this order: A man finds a bell and wants to take it, but it is too big to carry. He decides to break it into pieces with a hammer. The bell makes a huge noise. Afraid others will hear, he covers his own ears. He thinks: if I don't hear, nobody hears. 妈妈 calls from the shelf: 「小红，这个杯子怎么裂了？」",
+       "hook": "Mum has found the crack and asks who did it. Reader still has not been told the expression's meaning beyond the bare origin story."
+      },
+      {
+       "events": "Back in the living room. 妈妈 holds the cracked cup and asks again. 小红 either lies about the cat or admits it, depending on the reader's choice; either way 妈妈 says the broken handle cannot be hidden. 妈妈 finds the handle where 小红 put it in Chapter 1. 小红 covers her ears and says 「我听不见，妈妈就不知道。」 妈妈 holds the handle up in front of 小红's eyes and says 「我看见了。」 小红 remembers the man with the bell and understands the situation. Then 小明's backpack drips water onto the floor; rain is coming in from the open window. 小明 covers his ears and says 「我听不见。」 小红 sees the wet corner of her library book in his bag.",
+       "hook": "小明 is hiding a wet library book and covering his ears. 小红 has just understood why covering one's ears does not hide a real problem."
+      },
+      {
+       "events": "小红 points at 小明's bag and says 「小明，你这是在掩耳盗铃。」 小明 lowers his hands and takes out the wet library book. He says 「对不起，我的水杯漏了，书湿了。」 小红 says 「你捂耳朵，书也不会干。」 They spread the book pages on the windowsill to dry. 小红 turns to 妈妈 and confesses: 「妈妈，杯子是我弄坏的。对不起。」 妈妈 says 「杯子坏了可以粘。你藏杯把，我也看见了。」 She takes glue and fixes the cup. The handle is a little crooked. 小明 says 「我下次不捂耳朵了。」 小红 and 小明 laugh.",
+       "hook": ""
+      }
+     ]
+    },
+    "chapters": [
+     {
+      "sentences": [
+       "今天下午，小红一个人在家里。",
+       "桌子上有妈妈非常喜欢的一个杯子。",
+       "小红做了一件事：这个杯子少了一块。",
+       "那一块在桌子上。",
+       "现在到了妈妈下班的时间，小红很忙。",
+       "小红的一本书现在在杯子上。",
+       "小红说：「妈妈不会知道的。」",
+       "这时候，小明来了。",
+       "小明来还小红的一本书。",
+       "小明看见了杯子，也看见了桌子上那一块。",
+       "小明说：「掩耳盗铃。」",
+       "小红问：「什么？」",
+       "小明说：「没有事。」",
+       "小红听见外边妈妈叫：「小红，我来了！」"
+      ],
+      "choices": [
+       "小红对妈妈说：「妈妈，对不起。」",
+       "小红不说话，坐在椅子上。",
+       "小红问小明：「『掩耳盗铃』是什么？」"
+      ]
+     },
+     {
+      "sentences": [
+       "小红说：「妈妈，对不起。」",
+       "妈妈下班了，买了一些苹果。",
+       "妈妈问：「我的杯子呢？」",
+       "小红看桌子上的书，说：「杯子在桌子上。」",
+       "妈妈去桌子那边。",
+       "小红叫小明去外边。",
+       "小红问：「掩耳盗铃是什么？」",
+       "小明说：「一个人看见一个大钟，想偷它，它太大了，不能去他家。",
+       "他想分它，一块一块。",
+       "他有一个大东西，可以分它。",
+       "它非常响。",
+       "他不想大家听见，穿一件大衣服，他的耳朵在衣服里。",
+       "他想：我听不到，大家也听不到。」",
+       "妈妈在桌子那边叫：「小红，这个杯子怎么少了一块？谁做的？」"
+      ],
+      "choices": [
+       "小红说：「妈妈，是我做的。」",
+       "小红说：「妈妈，是小明做的。」",
+       "小红不说话，看小明。"
+      ]
+     }
+    ],
+    "passed": [
+     true,
+     true
+    ],
+    "cost": 0.01023519723
+   }
+  },
+  "nipusa": {
+   "today": {
+    "plan": null,
+    "chapters": [
+     {
+      "sentences": [
+       "今天下午，小红去找小明。",
+       "小明在他的房间里。",
+       "小明今天非常不高兴。",
+       "他的钱都没有了，他的东西也没有了。",
+       "小红不知道小明的事。",
+       "小红说：“小明，我想买一个手机，你可以给我一些钱吗？”",
+       "小明说：“我没有钱。”",
+       "小红说：“我不要很多，一百元可以吗？”",
+       "小明说：“我的钱都没有了，一半也没有。”",
+       "小红说：“对不起，我不知道。”",
+       "小明说：“没关系。”",
+       "小明不想让小红看见他的房间。",
+       "小红说：“你明天可以来我家吃饭。”",
+       "小明说：“谢谢，我明天去。”"
+      ],
+      "choices": [
+       "小明明天去小红家吃饭。",
+       "小红明天去小明家吃饭。",
+       "小红给小明一百元。"
+      ]
+     },
+     {
+      "sentences": [
+       "明天中午，小明去小红家。",
+       "小红说：“请坐。”",
+       "小红的妈妈在做饭。",
+       "桌子上有米饭、菜和鸡蛋。",
+       "小红说：“你吃吧。”",
+       "小明说：“谢谢，很好吃。”",
+       "小红问：“你的钱怎么了？”",
+       "小明说：“我不知道。”",
+       "小红说：“我可以给你一些钱。”",
+       "小明说：“我不要钱。”",
+       "小明说：“我可以自己找工作。”",
+       "小红说：“好。”",
+       "小明吃了午饭。"
+      ],
+      "choices": [
+       "小明在小红家吃午饭。",
+       "小红给小明钱。",
+       "小明去找工作。"
+      ]
+     }
+    ],
+    "passed": [
+     true,
+     true
+    ],
+    "cost": 0.000945048
+   },
+   "culture": {
+    "plan": {
+     "want": "小红 precisa de 2000 yuans para pagar o depósito (押金) do quarto que vem com o novo emprego. Se não pagar amanhã às oito da manhã, perde o emprego e tem que voltar para a casa dos pais. Ela liga para 小明 pedindo o dinheiro emprestado.",
+     "secret": "小明 já tinha gastado todas as suas economias: no mês passado ele pagou escondido os 3000 yuans da conta do hospital da 奶奶 de 小红, sem contar a ninguém. Depois a chuva forte alagou o carrinho de macarrão dele, e ele ficou sem nada.",
+     "chapters": [
+      {
+       "events": "小红 recebe o aviso do novo emprego: amanhã às oito da manhã tem que pagar 2000 yuans de depósito. Ela conta o dinheiro na cama, faltam 2000, e liga para 小明. Do outro lado da linha há um barulho estranho, como de água correndo. 小明 só diz 「泥菩萨过江」 e desliga. 小红 liga de novo e o telefone está desligado.",
+       "hook": "小红 corre até a barraca de macarrão do 小明: a porta de ferro está fechada e tem uma marca de água na altura do joelho. São sete e meia da manhã, falta meia hora para o depósito, e o telefone dela toca: é o 小明."
+      },
+      {
+       "events": "小红 passa no mercadinho da 奶奶 e pergunta o que quer dizer 「泥菩萨过江」. 奶奶 tira uma pequena estátua de barro de uma prateleira e conta: é a imagem de uma figura sagrada feita de barro, e as pessoas pedem proteção a ela. Ela atravessa um rio, e a água desmancha o barro. Se ela não consegue salvar a si mesma, como vai salvar os outros? 小红 não entende por que o 小明 disse aquilo, e 奶奶 diz que ele deve estar com problema.",
+       "hook": "小红 vai até a rua do 小明 e vê de longe ele entregando o carrinho de macarrão para um homem de caminhão. O homem conta as notas uma por uma e põe o dinheiro na mão do 小明. 小明 levanta a cabeça, vê a 小红 e fica parado, com o dinheiro ainda na mão."
+      },
+      {
+       "events": "小红 entra na barraca: tem lama no chão, a panela está suja e o 小明 come macarrão instantâneo com um celular de tela rachada. 小明 abre uma sacola plástica e mostra tudo o que tem: 87 yuans e 60 centavos em notas pequenas e moedas, e empurra para ela. 小红 devolve a sacola, liga para o chefe, pede turno da noite e adiantamento do salário, e o chefe aceita. Ela abre a gaveta para guardar a sacola e vê uma nota vermelha de hospital com o nome da 奶奶.",
+       "hook": "小红 estica a mão para pegar a nota, e 小明 bate a gaveta com a mão e diz: 「这个不能给你看！」 O celular dele começa a tocar: é o 小刚, e não para de tocar."
+      },
+      {
+       "events": "Na disputa a nota cai no chão: é um recibo do hospital da cidade, 3000 yuans, do mês passado, no nome da 奶奶, e quem pagou foi o 小明. 小明 abaixa a cabeça e diz que não contou para ninguém. 小红 bate no ombro dele, com os olhos vermelhos, e o celular toca de novo: 小刚 quer mais 1000 yuans emprestados. 小红 pega o telefone e diz: 「小刚，泥菩萨过江——自身难保！自己都保不住，怎么帮别人？」 e explica que é isso que a frase quer dizer.",
+       "hook": "De noite os dois comem macarrão na barraca limpa. A 奶奶 manda uma foto: a estátua de barro que ficava ao lado do balde perdeu uma das mãos na água. 小明 ri e diz que ela não pode ir para o rio, e 小红 guarda o recibo do hospital e o recibo do depósito juntos no fundo da gaveta."
+      }
+     ]
+    },
+    "chapters": [
+     {
+      "sentences": [
+       "小红在公司上班。",
+       "公司说，明天小红可以去新的工作。",
+       "明天早上八点，她要给公司两千块。",
+       "没有这两千块，她不能去工作。",
+       "晚上，她在房间里看桌子上的钱。",
+       "桌子上有很多钱，还少两千块。",
+       "她给小明打电话。",
+       "她听见电话那边有很多水。",
+       "小明只说：“泥菩萨过江。”",
+       "小红问：“什么？”小明不说话了。",
+       "小红再打电话，那边没有人说话，都是水。",
+       "小红去小明卖面条儿的店。",
+       "店没有开，外边有很多水，水到桌子的一半。",
+       "现在是早上七点半。三十分钟后是八点。",
+       "有人给小红打电话，是小明。"
+      ],
+      "choices": [
+       "小红和小明说话，问他在哪儿。",
+       "小红坐出租车去小明家。",
+       "小红给公司打电话，说今天不能去。"
+      ]
+     },
+     {
+      "sentences": [
+       "小红去妈妈的商店。",
+       "妈妈说：“你今天怎么来这里？”",
+       "小红说：“小明说了一些字，我不知道。”",
+       "妈妈问：“哪些字？”",
+       "小红说：“他说：‘泥菩萨过江。’”",
+       "妈妈在桌子上看，看见一个小东西。",
+       "“这个是菩萨。它是泥做的。”",
+       "“它去江里。那里水很多。”",
+       "“水来了，它没有了。”",
+       "“它有问题。它能帮人吗？”",
+       "小红说：“小明说这个做什么？”",
+       "妈妈说：“小明现在有问题。”",
+       "小红去找小明。她看见一个人给小明很多钱。",
+       "那些钱在小明那里。他看见小红，不说话。"
+      ],
+      "choices": [
+       "小红叫他，问他要去哪里。",
+       "小红不说话，看小明做什么。",
+       "小红给妈妈打电话，说小明的事。"
+      ]
+     }
+    ],
+    "passed": [
+     true,
+     true
+    ],
+    "cost": 0.005534468
+   },
+   "planner": {
+    "plan": {
+     "want": "小明 wants to put 500 yuan into 小红's hand by Friday at 6 p.m. at 陈阿姨's noodle shop. He has just lost his backpack on the bus — no phone, no wallet, 3,000 yuan of rent money gone — and only 8 yuan in his pocket. What is at stake is his word and his pride: he cannot walk into the shop empty-handed and hear her say she will ask someone else instead.",
+     "secret": "小红 never needed 500 yuan. On Wednesday night the man in the yellow jacket pushed 小明 on the bus, and 陈阿姨 chased him into the alley behind the noodle shop and grabbed the dropped backpack — the cash and phone were already gone, but the ID, keys, his mother's letter and his father's watch were still inside. 小红 has had the bag since Wednesday. Because 小明's phone is gone and he would be too ashamed to come for a bag, she sent the one message he would never refuse: 'I need to borrow 500 yuan.' And in the bag's front pocket, forgotten since Spring Festival, is a red envelope from his mother with 600 yuan inside.",
+     "chapters": [
+      {
+       "events": "Wednesday evening, rain: 小明 gets off the crowded 34 bus at the market and finds his backpack's zipper open — wallet, phone, and the 3,000 yuan he just drew out for rent are gone. He runs to 陈阿姨's noodle shop and uses the wall phone to call his roommate, who says 小红 has called three times: she needs to borrow 500 yuan, Friday, 6 p.m., at the noodle shop. 小明 looks at the 8 yuan in his pocket and says into the phone, 'Tell her yes. Friday, six o'clock.'",
+       "hook": "Wednesday night, wet coat, 8 yuan left, rent due in five days. The second-hand shop across the street is still open, and 陈阿姨 has a sign in the noodle shop window: '洗碗工，一晚一百.'"
+      },
+      {
+       "events": "Thursday, 小明 tries everything: he sells his headphones at the second-hand shop (haggling from 120 up to 150), hauls vegetable crates for the market uncle for 80, then washes bowls at 陈阿姨's until 2 a.m. for 100. Friday morning he is still 170 short; 陈阿姨 hears this and counts 200 out of the till as an advance on his pay — whether he refuses or not, she shoves it into his jacket pocket. At 5:40 p.m. he stands at the shop door with 500 yuan in a snack-shop envelope, soaked and shaking.",
+       "hook": "陈阿姨 tips her chin at the corner table: a girl with a black backpack has been sitting there for an hour. 小明 sees the strap — his own name written on it in black marker, in his mother's handwriting."
+      },
+      {
+       "events": "Whether he sits down or turns for the door, 小红 catches his sleeve and pulls the backpack onto the table: his ID, his keys, a letter from his mother, his father's old watch wrapped in a plastic bag — no phone, no cash. She tells him what she knows: on Wednesday night the yellow-jacket man pushed him on the bus, and 陈阿姨 chased the man into the alley behind the shop and grabbed the bag; the money was already gone. 小明 pushes the 500 yuan envelope across the table and asks why she didn't just say 'I have your bag.'",
+       "hook": "小红 pushes the envelope back and says, 'Open the front pocket. I didn't open it.' Inside is a red envelope with 小明's name on it, in his mother's handwriting — the one she pressed into his hand at Spring Festival."
+      },
+      {
+       "events": "小明 opens the red envelope in the middle of the noodle shop: 600 yuan and his mother's note, '给小明，下雨天用.' He laughs until his eyes are wet — he washed bowls all night for a red envelope that was in his bag the whole time. 小红 finally answers his question: 'If I said \"I have your bag,\" you'd have told me to leave it at 陈阿姨's and never come. If I said \"I need 500 yuan,\" you came in the rain.' She peels 20 yuan off his 600 and pushes the rest back: 'I'm borrowing 20. Two bowls of beef noodles. I'll pay you back Friday.'",
+       "hook": "The rain stops, 陈阿姨's CCTV of the yellow jacket goes to the police, and Friday night 小明 walks 小红 to her gate: 'Next time you need 500 yuan, just ask me straight.' 小红 grins: 'Next time you lose your bag, just tell me.'"
+      }
+     ]
+    },
+    "chapters": [
+     {
+      "sentences": [
+       "星期三晚上，下雨了。",
+       "小明下车的时候，天很冷。",
+       "二、他的东西没有了。",
+       "手机没有了，三千元也没有了。",
+       "四、他有八元。",
+       "他去饭店，给同学打电话。",
+       "六、同学说：“小红来了三个电话。”",
+       "“她要五百元，星期五下午六点要。”",
+       "小明看那八元，说：“星期五六点，我在饭店。你让她来。”",
+       "小明回房间的时候，衣服上有水。",
+       "十、那边的一个店还在开。",
+       "饭店的女士也说：“晚上请人，一晚一百元。”"
+      ],
+      "choices": [
+       "去饭店，晚上做一百元的工作。",
+       "去那边的店，问他们要人吗。",
+       "坐车去小红家，和她说这件事。"
+      ]
+     },
+     {
+      "sentences": [
+       "星期四早上，小明去书店，卖自己的书。",
+       "书店的人给一百二十元，小明要一百五十元。",
+       "书店的人给了一百五十元。",
+       "中午，他给一个卖菜的人工作。",
+       "到晚上六点，他有了八十元。",
+       "晚上，他在饭店做晚饭的工作。",
+       "到晚上两点，他有一百元。",
+       "星期五上午，他有三百三十元，还少一百七十元。",
+       "饭店的女士给他二百元，他不要；女士给他，说：“明天再来工作。”",
+       "9. 他买三十元的水果，现在有五百元。",
+       "10. 下午五点四十，他在饭店外边。",
+       "天在下雨，他有点儿冷，衣服上有水。",
+       "饭店的女士看饭店里的一个桌子：一个学生在那儿坐了一个小时。",
+       "小明看学生的一个东西，看见他的名字在东西上，是妈妈写的字。"
+      ],
+      "choices": [
+       "他给学生五百元。",
+       "他问学生：“这是你的东西吗？”",
+       "他去学生那儿，不说话。"
+      ]
+     }
+    ],
+    "passed": [
+     true,
+     true
+    ],
+    "cost": 0.005204968
+   }
+  },
+  "saiweng": {
+   "today": {
+    "plan": null,
+    "chapters": [
+     {
+      "sentences": [
+       "今天早上，小明非常高兴。",
+       "他要坐火车去玩。",
+       "他很想去玩。",
+       "妈妈让他早一点儿起床。",
+       "小明吃了早饭，喝了牛奶。",
+       "他坐出租车去坐火车。",
+       "到了那儿，他看见火车开了。",
+       "小明不能去玩了。",
+       "他很不高兴。",
+       "他不说话，也不吃饭。",
+       "小红打电话找他。",
+       "小明说：“我没有坐上车。”",
+       "小红说：“你不要不高兴。明天我们再坐火车去玩。”",
+       "小明听了，好了一点儿。"
+      ],
+      "choices": [
+       "小明坐出租车回家。",
+       "小明去小红家。",
+       "小明买一些吃的。"
+      ]
+     },
+     {
+      "sentences": [
+       "小明坐出租车回家。",
+       "他到了家，很不高兴。",
+       "妈妈看见小明，问他：“你怎么了？”",
+       "小明说：“我没有坐上车。”",
+       "妈妈说：“你不要太不高兴。”",
+       "小明不说话，回自己的房间。",
+       "他坐在椅子上，不看书。",
+       "下午，小红来小明家。",
+       "小红说：“明天我们早一点儿去。”",
+       "小明说：“好，明天我早一点儿起床。”",
+       "小红说：“我们坐火车去玩。”",
+       "小明听了，高兴了一些。"
+      ],
+      "choices": [
+       "小明和小红坐火车去玩。",
+       "小明在家休息。",
+       "小明坐出租车去玩。"
+      ]
+     }
+    ],
+    "passed": [
+     true,
+     true
+    ],
+    "cost": 0.0013633508
+   },
+   "planner": {
+    "plan": {
+     "want": "Xiao Ming wants to take Xiao Hong on the 8:10 train to Green Hill Lake for a picnic and a boat ride. He packed the food basket himself and spent two months of pocket money on the two tickets. If he misses the train, the money is gone, the boat booking is gone, and the day he has been talking about for weeks is ruined.",
+     "secret": "Two days earlier, Xiao Hong traded the 8:10 express tickets at the refund window for two tickets on the 9:40 slow green train. She did not do it to see the scenery. Her grandmother Wang Nainai lives beside the tracks at Xikou, where the slow train stops for only two minutes, and the old woman cannot walk far. Xiao Hong called her last week: she would bring a boy to taste her meat zongzi. Grandma promised to stand by the rails at 9:50 with a green umbrella and a bamboo basket. Xiao Hong kept it hidden in a folded note in her pocket so it would be a surprise.",
+     "chapters": [
+      {
+       "events": "Xiao Ming wakes up at 8:03. His phone is dead because he unplugged the charger to move the rice cooker, and the 8:10 train leaves in seven minutes. He grabs the picnic basket, wears one sneaker and one slipper, runs 800 meters to Chengnan Station, slips past the ticket gate, and watches the red tail lights of the 8:10 disappear down the rails. He sits down beside his basket with the two tickets in his hand, and his eyes sting. His phone rings: Xiao Hong says, “别动，站在原地，什么都别买，等我!” and hangs up.",
+       "hook": "A bicycle bell rings behind him, and a familiar voice shouts his name across the empty station square. The reader does not yet know why she is not upset."
+      },
+      {
+       "events": "Xiao Hong arrives on her dad's old bike, panting, her hair damp with sweat. She has a paper bag and a plastic bag of tea eggs, and she refuses to explain anything. She just says “跟我来” and leads him around the big station, past the tofu pudding stall with the shouting auntie, to the small old wooden platform behind the building. A man in a blue cap is sweeping leaves with a bamboo broom. Xiao Hong asks him whether the 9:40 green train runs today, and he says, “今儿个检修，不开了,” and points at the empty rails. Xiao Hong's eyes turn red; she pulls a folded piece of paper from her pocket and squeezes it without opening it.",
+       "hook": "The folded note stays in her fist, unopened. She does not say what is inside it or why she is crying."
+      },
+      {
+       "events": "Xiao Ming finally gets it out of her: yesterday she swapped the 8:10 tickets at the refund window for 9:40 slow-train tickets, and she gave the 8:10 tickets to a young father and his little boy who came running in at the last minute. She only says she wanted the slow train with the open windows that stop at every village; she still will not explain the note. Xiao Ming sulks for three seconds, then laughs and says “你早说呀.” The man in the blue cap comes running: “绿皮车挪到三号站台了，九点四十五开，快跑!” They sprint through the underpass; Xiao Ming's slipper flies off on the stairs; someone behind them shouts “喂——你的鞋!” They jump onto the train as the doors close, and it starts to move. Xiao Hong takes out the folded paper and says “现在可以看了,” but the train enters a tunnel and the lights go out.",
+       "hook": "The note is in her hand in total darkness, and the reader still has not seen what is written on it."
+      },
+      {
+       "events": "The lights come back. It is a note in shaky handwriting: “九点五十，溪口，绿伞，粽子六个.” Xiao Hong explains that her grandmother lives beside the tracks at Xikou, that the slow train stops there for only two minutes, and that she called her grandmother last week. At 9:50 the train stops, and on the grass by the rails, an old woman in a blue cotton jacket holds a green umbrella and a bamboo basket. She pushes hot zongzi through the window; the conductor Lao Li laughs and says “王奶奶，又来了.” Grandma looks at Xiao Ming: “你就是小明啊？小红说你爱吃肉粽，我包了六个，趁热.” Xiao Ming bites into one; his eyes water; he can only say “好吃.” Grandma fills his backpack with salted duck eggs and osmanthus cake, waves with a palm-leaf fan as the train pulls away, and Xiao Hong shouts, “外婆，下周见!” It turns out Xiao Hong had also packed her dad's cloth shoes for him; he puts them on and feels warm. They reach Green Hill Lake at 11:40, and boatman Lao Zhou says the boat is still there, with the last ride at three. They paddle out; Xiao Hong says, “下次别定闹钟了，我带你坐慢车”; Xiao Ming says, “下次我定三个闹钟”; she says, “没用.”",
+       "hook": "No cliffhanger — the ending is warm and funny: on the boat, Xiao Ming still holds the last zongzi, and Xiao Hong's green umbrella is tied to the front of the boat with a piece of string."
+      }
+     ]
+    },
+    "chapters": [
+     {
+      "sentences": [
+       "今天早上，他的手机在椅子上，他没有听见电话。",
+       "小明八点零三分起床。",
+       "火车八点后开，时间不多了。",
+       "他穿好衣服，和吃的东西坐出租车去坐火车。",
+       "到了那儿，火车开了。",
+       "他看见了火车，火车没有了。",
+       "他坐在那儿，非常不高兴，不能说话。",
+       "他两个月的钱都没有了。",
+       "有人给他打电话，电话里是小红。",
+       "小红让他什么都不要买，她来。",
+       "他听见小红说话。",
+       "有车来了，有人叫他的名字。",
+       "那是小红。"
+      ],
+      "choices": [
+       "小明叫小红的名字。",
+       "小明不说话，看小红做什么。",
+       "小明给小红看吃的东西。"
+      ]
+     },
+     {
+      "sentences": [
+       "小明叫小红的名字。",
+       "小红听见了，去小明那儿了。",
+       "她有一些鸡蛋，也有一些吃的东西。",
+       "她自己是坐她爸爸的车来的。",
+       "“你和我来。”小红说。",
+       "小明不高兴，他和小红去了。",
+       "他们到了一个卖包子的小店。",
+       "小店外边有一个女士在那儿叫。",
+       "小红和小明到了商店外边。",
+       "那儿有很多车，一个人在那儿。",
+       "“九点四十的火车今天开吗？”小红问那个人。",
+       "那个人说：“今天不开。”他看那边，那儿没有火车。",
+       "小红非常不高兴，什么也不说。",
+       "小红有一件东西，她不给他看，也不说是什么。"
+      ],
+      "choices": [
+       "小明问小红那件东西是什么。",
+       "小明和小红坐在那儿，不说话。",
+       "小明去问那个女士，今天有没有火车。"
+      ]
+     }
+    ],
+    "passed": [
+     true,
+     true
+    ],
+    "cost": 0.0070357824
+   },
+   "culture": {
+    "plan": {
+     "want": "小明 wants to ride the 7:30 train to 杭州 to photograph a panda at the zoo for his school photo contest before the 5 p.m. deadline; his one nonrefundable ticket and only free morning are at stake.",
+     "secret": "小红's Aunt Mei secretly photographed 小红's finished panda drawing last night and entered it in the contest herself; the special prize is two 杭州 train tickets for tomorrow and a panda-house visit.",
+     "chapters": [
+      {
+       "events": "At 7:31 on a rainy morning, 小明 runs to Gate 3 of the station, but the 7:30 train to 杭州 is already moving away. He has one nonrefundable ticket, his camera bag, and a school photo-contest deadline at 5 p.m.; he sits on his suitcase and cries. 小红 arrives with a big yellow envelope, sees the train, and says only 「塞翁失马」 before her phone rings and she hurries toward her aunt's bakery across the square. By the station clock, a little girl in a panda hat is crying with a sticky bun and no adult in sight.",
+       "hook": "小明 does not know what 小红 meant; he can chase 小红 to the bakery to ask, or stay and help the little girl."
+      },
+      {
+       "events": "Whether 小明 follows 小红 or calls her from the station, he gets to her aunt's bakery and asks what 「塞翁失马」 means. 小红 tells him exactly these facts, in this order: 1) A frontier family's horse runs away; everyone laments, but the old man asks: what if it is luck? 2) Months later the horse returns with a fine horse; everyone celebrates, but the old man asks: what if it is bad luck? 3) The son rides the horse, falls, and breaks his leg; the old man asks again: what if it is luck? 4) A war comes and almost all the young men who fight die; the son cannot go because of his leg, and father and son survive. Then 小红's phone rings; her aunt says the little girl in the panda hat, her cousin 豆豆, has slipped out and is missing. 小红 grabs her apron and looks at 小明.",
+       "hook": "They have one hour before the bakery's lunch rush; 小明 must choose whether to search the station square or the back alleys around the bakery."
+      },
+      {
+       "events": "No matter which way they search, they find 豆豆 at the station square, sitting beside a woman with a camera who is photographing her panda hat; the woman is 小红's Aunt Mei, a photographer at the city zoo. Aunt Mei says a new panda cub will be shown at the zoo at 2 p.m. and takes 小明 along to shoot it; the contest accepts same-day local photos, so 小明 gets his panda picture at last. When 豆豆 bumps a cup, water floods 小红's yellow envelope and turns her finished panda drawing into wet blue paper; 小红 stares at it and her eyes fill with tears.",
+       "hook": "The contest desk closes in ten minutes, and 小明 has his camera and the wet drawing in his hands; he must choose whether to run in and submit his photo or stay and help 小红 try to fix the drawing."
+      },
+      {
+       "events": "At the contest desk, 小红 says the drawing was for her own entry and that she worked all night on it; 小明 puts his camera down, looks at her, and says: 别哭。塞翁失马，焉知非福。 Aunt Mei then opens her phone and reveals the secret: she had photographed 小红's finished drawing last night and sent it in herself, because 小红 was too shy to submit it. A message arrives: 小红's panda drawing has won the special prize—two 杭州 train tickets for tomorrow and a panda-house visit—and 豆豆's sticky fingerprint on the envelope makes everyone laugh. 小红 wipes her face, hugs the wet paper, and tells 小明 they will ride the 7:30 train together after all.",
+       "hook": "Closing beat: 小明's local panda photo is also accepted, and the two friends share a sticky bun under the station clock with two fresh tickets for tomorrow in 小红's dry hand."
+      }
+     ]
+    },
+    "chapters": [
+     {
+      "sentences": [
+       "今天早上下雨了，七点半的火车开了。",
+       "小明到那儿，只看见火车。",
+       "他今天不能去那儿了，今年的钱都在这儿了。",
+       "他想去那儿看一个好玩儿的东西，在学校给老师看。",
+       "他要在下午五点前到学校，他上午有时间。",
+       "他坐在椅子上，很不高兴。",
+       "小红来了。她有一个很大的东西。",
+       "她看见火车，说：塞翁失马。",
+       "她的手机来了电话。她去了她家的饭店。",
+       "小明不知道她说什么。",
+       "现在七点四十了。",
+       "一个很小的小女孩子在那儿，很不高兴。",
+       "她有一个小包子，她不知道妈妈在哪儿。",
+       "小明看看那边的饭店，看看那个小女孩子。"
+      ],
+      "choices": [
+       "去饭店找小红，问她说什么。",
+       "在这儿，和小女孩子找她的妈妈。"
+      ]
+     },
+     {
+      "sentences": [
+       "小明去饭店找小红。",
+       "他问小红：“你说什么？”",
+       "小红说：“我说塞翁失马。”",
+       "她给小明说一个事。",
+       "一家人的马不在了。",
+       "大家都很不高兴，一个先生问：“这也可以是好的吗？”",
+       "几个月后，它回了家，还来了一个好的。",
+       "大家都很高兴，那个先生问：“这也可以是不好的吗？”",
+       "他的儿子骑它，腿不好了。",
+       "那个先生问：“这也可以是好的吗？”",
+       "一年后打仗了，去的男的很多都不在了。",
+       "儿子没有去，他和爸爸都还在。",
+       "小红的手机来电话了，她家的店说那个小女孩子不在店里了，现在找不到。",
+       "小红穿好衣服，看小明，午饭前有一个小时。"
+      ],
+      "choices": [
+       "去火车那儿找那个小女孩子。",
+       "去饭店后找那个小女孩子。"
+      ]
+     }
+    ],
+    "passed": [
+     true,
+     true
+    ],
+    "cost": 0.0078964432
+   }
+  },
+  "roubaozi": {
+   "today": {
+    "plan": null,
+    "chapters": [
+     {
+      "sentences": [
+       "小明有一本好看的书，他非常喜欢这本书。",
+       "小红是小明的朋友。",
+       "一天，小红说：“小明，你可以让我看这本书吗？”",
+       "小明说：“可以。”",
+       "小明给小红那本书。",
+       "小红看了一个星期。",
+       "小明说：“请还我的书。”",
+       "小红说：“明天还。”",
+       "一天后，小红没有来学校。",
+       "小明给小红打电话，问：“书呢？”",
+       "小红说：“我还没有看，明天还。”",
+       "一个星期后，小红还没有还书。",
+       "小明有点儿不高兴。",
+       "小明想：“书什么时候能还给我呢？”"
+      ],
+      "choices": [
+       "小明一个星期后再问小红。",
+       "小明去小红家要书。",
+       "小明给小红打电话，说：“请还我的书。”"
+      ]
+     },
+     {
+      "sentences": [
+       "一个星期后，小明再去找小红。",
+       "小红在学校。",
+       "小明说：“小红，我的书呢？”",
+       "小红说：“书在我家。”",
+       "小明说：“你什么时候还我？”",
+       "小红说：“明天还。”",
+       "小明说：“你明天还我，好吗？”",
+       "小红说：“好。”",
+       "一天后，小明去小红家。",
+       "小红的妈妈在家。",
+       "她说：“小红不在家。”",
+       "小明不高兴。",
+       "小明想：“我自己的书，什么时候能给我呢？”"
+      ],
+      "choices": [
+       "小明再给小红打电话。",
+       "小明去学校找小红。",
+       "小明去小红的家找小红。"
+      ]
+     }
+    ],
+    "passed": [
+     true,
+     true
+    ],
+    "cost": 0.001598993
+   },
+   "culture": {
+    "plan": {
+     "want": "Plano de 4 capítulos — «肉包子打狗»",
+     "secret": "Payoff do segredo: o leitor entende o sentido só no cap. 4, quando 小明 usa a expressão com 小李; o caderninho de 小李 também explica comicamente por que as coisas “nunca voltam”.",
+     "chapters": [
+      {
+       "events": ": [Xiaoming opens backpack before reading class; favorite blue comic book is missing. He needs it for today's reading notes. He calls 小李: “我的书呢？” 小李: “忘了。明天还。” 小明: “今天要交作业。” 小李: “我在忙。” Hangs up. 小红 hears and says: “他上次借我的伞也没还。” Then only: “肉包子打狗。” 小明: “什么意思？” 小红: “你自己想。” Bell rings. Cliffhanger: phone buzzes; 小李 texts: “书不在我这儿。”]",
+       "hook": "Escolhas: A) 马上去小李家楼下等. B) 先打电话问小红那句话是什么意思. Both lead to cap. 2: in A, 小明 calls 小红 while waiting; in B, he asks her face to face. Note: 小红 must not explain yet."
+      },
+      {
+       "events": "小明 asks 小红 where the phrase comes from. She tells only the three facts, in order, adding no meaning/usage/culture: “一个人想赶走狗。他手里有肉包子，就把肉包子扔向狗。狗不跑。狗高兴地吃包子。包子去了，再也没回来。” 小明: “然后呢？” 小红: “没了。” 小明: “所以呢？” 小红: “你自己想。” Cliffhanger: 小李 calls: “书在我表哥那儿。他明天去外地。”",
+       "hook": "Escolhas: A) 去小李家楼下等. B) 去学校食堂找小李. Both lead to cap. 3: 小明 finds 小李 at the bun shop near school."
+      },
+      {
+       "events": "小明 finds 小李 at the bun shop. 小明 buys one meat bun, gives it to 小李, and asks for the book. 小李 eats happily and says: “书在表哥那儿。表哥明早七点火车去外地。” 小明 looks at the empty bun bag, then at 小李: the bun is gone, the book is gone. Expression starts to make sense. Cliffhanger: 小红 calls: “老师说明天要收读书笔记。你的书呢？” 小明 sees 小李 running off with the bun bag.",
+       "hook": "Escolhas: A) 明早七点去火车站追表哥. B) 再买一个肉包子，让小李去要书. Both lead to cap. 4."
+      },
+      {
+       "events": "Branch A: 小明 at station; 小李 is waving goodbye to cousin and holds the book. Branch B: 小明 at school gate with second bun; 小李 runs up with the book. Common: 小李 returns the blue book with a new cover and opens a small notebook “借东西本”: eraser, umbrella, etc. He returns the eraser now; umbrella tomorrow. 小明 says directly to 小李: “我的书真是肉包子打狗——有去无回！” 小李 laughs: “包子回来了！” 小红: “我的伞呢？” 小李: “明天！” 小红 laughs: “又是肉包子打狗！” 小明: “这次我懂了。” End warm/humorous.",
+       "hook": "No choice. Payoff: 小明 uses the expression correctly to the right person (小李, the borrower). The reader now understands the secret meaning; 小李’s notebook makes the “never returns” habit funny and warm."
+      }
+     ]
+    },
+    "chapters": [
+     {
+      "sentences": [
+       "今天上午上课前，小明看书。",
+       "他的书没有了。",
+       "那是他喜欢的书。",
+       "今天上课要看这本书。",
+       "他给朋友打电话。",
+       "喂，我的书呢？",
+       "朋友说：我不知道，明天还。",
+       "小明说：今天上课要看。",
+       "朋友说他在忙，不说了。",
+       "小红听见了，说：他前些天说还我的东西，也没有还。",
+       "小红说：肉包子打狗。",
+       "小明问：你说什么？",
+       "小红说：你想吧。",
+       "上课了，手机上有字：书不在我这儿。"
+      ],
+      "choices": [
+       "一：现在去朋友家外边找他。",
+       "二：打电话问小红，她说的是什么。"
+      ]
+     },
+     {
+      "sentences": [
+       "小明现在去朋友家外边。",
+       "他到了那儿，朋友不在家。",
+       "他给小红打电话，问：小红，你说的那个，是哪儿的？",
+       "小红说：有一个人不喜欢狗，要狗去。",
+       "他有肉包子，他扔给狗一个肉包子。",
+       "狗不去。",
+       "狗很高兴，吃包子。",
+       "包子去了，没有回。",
+       "小明问：那包子呢？",
+       "小红说：没有了。",
+       "小明问：那怎么样？",
+       "小红说：你想。",
+       "小明说：我借给他的书，他还不还？",
+       "朋友打电话说：书在我哥哥那儿。他明天去外边。"
+      ],
+      "choices": [
+       "一：去朋友家那边找他。",
+       "二：去学校那边的包子店找他。"
+      ]
+     }
+    ],
+    "passed": [
+     true,
+     true
+    ],
+    "cost": 0.005174226969999999
+   },
+   "planner": {
+    "plan": {
+     "want": "最终呈现故事方案，不写正文。",
+     "secret": "小红不是故意不还，她总想把借来的东西修好再还；这次书被弟弟弄湿，她在偷偷晾干、补页、画最后一页。",
+     "chapters": [
+      {
+       "events": "周五早上，小明打开书包找《星星邮局》，书不在。他下午三点要在班里做“好书分享”。他打电话给小红：“书在你那儿吗？”小红说：“在，下午还你。”电话里传来弟弟哭声和水声，小红很快挂断。到学校，小红书包湿了，她低头绕开小明。小明看见她手里有一张印着星星的书页，她马上攥紧。上课铃响，小红小声说：“你的书不在我书包里了。”",
+       "hook": "小明站在教室门口，不知道该往哪走。读者选：A 中午去小红家拿书；B 马上告诉老师；C 放学悄悄跟着小红。第1章到此停。"
+      },
+      {
+       "events": "按选择写开头：A 小明去小红家，邻居说小红去了复印店；B 老师打电话给小红妈妈，妈妈说小红拿了书去复印店；C 小明跟着小红，她进了“晨光复印店”。三条路都到复印店。外面下雨，店里很亮。店主说小红刚复印了第37页，还付了一把硬币。小明看见复印件上有一颗星星。他问小红：“为什么复印我的书？”小红说：“明天还你。”她抓起雨伞就跑。公交站旁，小红弟弟举着一只纸船，纸船上印着“星星邮局”。小明喊：“那是我的书！”",
+       "hook": "纸船在雨里晃。读者选：A 先抢纸船；B 问弟弟书在哪里；C 给小红妈妈打电话。第2章到此停。"
+      },
+      {
+       "events": "按选择写开头：A 小明抢纸船，纸页撕开一点，弟弟哭了；B 弟弟拉着小明回家，说书在衣架上；C 小红妈妈赶来，带他们回小红家。三条路都到小红家。屋里下着雨声，桌上有热姜茶。阳台上，书页一张张夹在衣架上，旁边有吹风机、胶水和一本大字典。小明还看见自己的蓝雨伞换了新伞柄，红笔缠了胶带，饭盒装了新扣子。小明问：“你为什么不早说？”小红说：“我怕你生气。”弟弟插嘴：“姐姐还给你画了一张卡！”小红捂住弟弟的嘴。她翻开书，第37页还是空白：“还差最后一步，明天早上才能好。”",
+       "hook": "小明看看钟，又看看湿书页。读者选：A 留下帮小红一起吹干；B 先拿书去学校分享；C 让小红明早带书到校门口。第3章到此停。"
+      },
+      {
+       "events": "按选择写开头，但都汇到第二天早上：A 两人一起吹干书页，小明回家很晚；B 小明先拿书，小红追出来递给他一张画好的星星页；C 小红天没亮就在校门口等，手里抱着书和布包。早上下小雨，小红撑着修好的蓝雨伞。她把布包打开：蓝雨伞、红笔、饭盒、书《星星邮局》都在。书第37页补好了，上面画着一颗大星星，旁边写着：“下次借东西，我先写借条。”小红说：“我不是不还，我想修好再还。伞柄、笔帽、饭盒扣，我都修了。”小明笑了：“那你早点说啊。”弟弟在旁边说：“姐姐说书页像小鱼干，要晾一晾。”下午分享时，小明翻开书，给大家看那颗星星。老师说：“借书要还，借伞也要还。”小红把一张借条贴在书后面，上面写：“借一天，还一天，不赖账。”大家笑了。",
+       "hook": "温暖收尾，不用选择。"
+      }
+     ]
+    },
+    "chapters": [
+     {
+      "sentences": [
+       "星期五早上，小明找他的书，书不在。",
+       "老师让小明下午三点上课的时候说他喜欢的一本书。",
+       "他打电话给小红：“书在你那儿吗？”",
+       "小红说：“在，下午还你。”",
+       "电话里，弟弟在叫，小红那边有水。",
+       "小红说：“再见。”",
+       "到学校，小红的东西上有水，她看外边，不看小明。",
+       "小明看见她那儿有他的书，她说：“不要看。”",
+       "上课了，小红说：“你的书不在我这儿了。”",
+       "小明在外边，不知道去哪儿。"
+      ],
+      "choices": [
+       "中午去小红家要书。",
+       "现在和老师说。",
+       "下课了，不和小红说，看小红去哪儿。"
+      ]
+     },
+     {
+      "sentences": [
+       "中午，小明去小红家。",
+       "小红家的女士说：“小红去商店了。”",
+       "小明说：“我自己去。”",
+       "小明坐车到商店。",
+       "店里人很多。",
+       "店里的女士说：“小红上午来卖了一本书。”",
+       "小红在外边。",
+       "小明看见她有一本书，书上有他的名字。",
+       "他问：“小红，你卖了我的书？”",
+       "小红说：“明天还你。”",
+       "她上车了。",
+       "车边，小红的弟弟有一本书。",
+       "书上有一只猫。",
+       "小明叫：“那是我的书！”"
+      ],
+      "choices": [
+       "要弟弟的书",
+       "问弟弟书在哪里",
+       "给小红妈妈打电话"
+      ]
+     }
+    ],
+    "passed": [
+     true,
+     true
+    ],
+    "cost": 0.00467562661
+   }
+  },
+  "hujia": {
+   "today": {
+    "plan": null,
+    "chapters": [
+     {
+      "sentences": [
+       "今年九月，我们学校来了一个新老师。",
+       "他来的那天，让大家叫他“老师”。",
+       "他不上课，也不看书。",
+       "他在房间里喝茶，睡到上午十点。",
+       "他对大家说：“学校的人都认识我。你们要听我的。”",
+       "他让小明给他买午饭，还让小明给他买水果。",
+       "小红问他：“老师，您什么时候上课？”",
+       "他说：“我很忙。你们去读书吧。”",
+       "小红觉得很不对，她去问学校的老师。",
+       "老师说：“我不认识这个人。”",
+       "那天早上，大家都不听他的了。",
+       "他一个人坐在房间里，没有人给他买茶。",
+       "那天下午，他坐车回家了。"
+      ],
+      "choices": [
+       "小明去问他叫什么名字",
+       "大家请他去饭店吃饭",
+       "他明天还来学校。"
+      ]
+     },
+     {
+      "sentences": [
+       "那天下午，他坐车回家了。",
+       "小明去他的房间。",
+       "房间里没有人。",
+       "小明想问他叫什么名字。",
+       "他不在。",
+       "小明看见桌子上有一本书。",
+       "书上有两个字。",
+       "小明不知道那是不是他的名字。",
+       "小明自己去问学校的老师。",
+       "老师看了书，说：“这是他的名字。”",
+       "小明问：“他认识学校的人吗？”",
+       "老师说：“不认识。”",
+       "小明回家说：“学校的人不认识他。”",
+       "妈妈问：“明天他还来吗？”"
+      ],
+      "choices": [
+       "小明明天去他家。",
+       "小红去学校问老师。",
+       "大家去他的房间。"
+      ]
+     }
+    ],
+    "passed": [
+     true,
+     true
+    ],
+    "cost": 0.00168071
+   },
+   "planner": {
+    "plan": {
+     "want": "Plano de 4 capítulos interativos em português, com ações concretas e diálogos, pronto para outro escritor transformar em 10–14 frases simples em chinês por capítulo.",
+     "secret": "小刚 é sobrinho do diretor. Ele disse 'sou amigo do diretor' porque tinha medo de ser rejeitado como aluno novo. O diretor não autorizou 小刚 a mandar nos colegas. A chave vermelha é para alimentar os peixes da sala do diretor; o cartão de almoço foi pego para comprar pão de carne e pedir desculpas, mas 小刚 não soube falar.",
+     "chapters": [
+      {
+       "events": "Chuva forte. 小明 abre a porta da sala e vê 小刚 sentado na cadeira dele. O guarda-chuva molhado de 小刚 está em cima dos livros de 小明. 小明: 'Essa cadeira é minha.' 小刚: 'O diretor disse que eu posso sentar onde quiser. Sou amigo dele.' 小红 chega e diz: 'Então mostra uma prova.' 小刚: 'É segredo.' 小刚 manda 小明 buscar água quente na sala dos professores. Depois pega o cartão de almoço de 小明 e diz: 'Fica comigo. Ao meio-dia, compra um pão de carne para mim.' A professora entra. 小刚 fala rápido: 'Professora, 小明 não apagou o quadro.' A professora manda 小明 ficar depois da aula. 小明 vê 小刚 guardar o cartão no bolso. No fim da aula, 小刚 sussurra: 'Meio-dia, sala do diretor. Traz o cartão. Se não, eu digo que você quebrou o vidro da janela do corredor.'",
+       "hook": "小明 não quebrou nada. O cartão de almoço está no bolso de 小刚. O sino do meio-dia vai tocar."
+      },
+      {
+       "events": "Meio-dia. A chuva para. 小明 e 小红 chegam à porta da sala do diretor. A porta está trancada. Pelo vidro, veem 小刚 com uma chave vermelha. Ele abre uma gaveta, mexe numa marmita e dá comida para um peixinho dourado. 小红 bate no vidro. 小刚 se assusta. 小明: 'Devolve meu cartão.' 小刚: 'O diretor me deu a chave. Vocês não podem entrar.' Ele tenta arrancar o cartão da mão de 小明. 小红 puxa o braço de 小明. O cotovelo de 小刚 bate no aquário. A água cai na mesa. O peixinho dourado pula e fica batendo na mesa. Passos vêm no corredor. Alguém mexe na maçaneta. 小刚 fica branco: 'Não contem! Eu devolvo!'",
+       "hook": "O peixinho está fora da água. A maçaneta gira. O diretor está do outro lado da porta."
+      },
+      {
+       "events": "O diretor entra. Vê água no chão, o peixinho na mesa e a chave vermelha na mão de 小刚. 小刚 aponta para 小明: 'Eles quebraram o aquário.' 小红: 'Mentira. Ele pegou o cartão de 小明 e disse que é seu amigo.' O diretor olha para 小刚: 'É verdade?' O telefone de 小刚 toca. Na tela aparece '舅舅'. 小刚 desliga rápido. O diretor: 'Por que está escrito 舅舅?' 小刚: 'É apelido de um amigo.' O telefone toca de novo. O diretor atende: 'Estou na minha sala. Venha aqui.' O diretor fala para 小明 e 小红: 'Esperem no refeitório. Eu levo 小刚. Não contem para ninguém.' 小刚 sussurra para 小明: 'Se você contar, eu fujo.' Depois corre para fora com a mochila. A chuva começa de novo. Pelo corredor, 小明 e 小红 veem 小刚 correndo para o portão.",
+       "hook": "小刚 está correndo na chuva com a mochila. O diretor ainda está na sala. O refeitório está cheio."
+      },
+      {
+       "events": "小明 e 小红 encontram 小刚 debaixo do toldo do portão. Ele segura dois pães de carne num saco plástico. Um pão está amassado. 小刚: 'Um é para 小明. Comprei com meu dinheiro. Desculpa.' O diretor chega com um guarda-chuva. Ele fala devagar: '小刚 é meu sobrinho. Ele mudou de escola esta semana e mora comigo. Ele disse que é meu amigo porque tinha medo de vocês não gostarem dele. Eu não deixei ele mandar em ninguém. A chave vermelha é para alimentar os peixes.' 小刚 devolve o cartão de almoço de 小明: 'Desculpa por pegar seu cartão e por mandar em você.' 小红 ri: 'Então o mandão tinha medo da gente?' 小明 pega o pão amassado: 'Da próxima vez, só diga: sou novo. Agora senta na sua cadeira.' O diretor: 'E você vai alimentar os peixes por uma semana. Sem mandar em ninguém.' 小刚: '小明 e 小红 podem ajudar?' Todos riem. Eles dividem os pães debaixo do toldo. A chuva para.",
+       "hook": "Final quente e engraçado. Sem gancho para o próximo capítulo."
+      }
+     ]
+    },
+    "chapters": [
+     {
+      "sentences": [
+       "外边在下雨。",
+       "小明到学校，看见那个新同学坐在他的椅子上，那个新同学的东西在小明的书上，有水。",
+       "小明说：“这是我的椅子。”",
+       "那个新同学说：“我认识学校的老师，我可以坐这儿。”",
+       "小红来了，说：“你有什么可以给大家看的东西吗？”",
+       "那个新同学说：“不可以看。”",
+       "那个新同学让小明去老师那儿要热的水。",
+       "那个新同学的衣服里有小明的钱，他说：“这个在我这儿。中午，你去给我买包子。”",
+       "老师来了，那个新同学说：“老师，小明没有读书。”",
+       "老师说：“小明，下课后你到我这儿来。”",
+       "小明看见钱在那个新同学的衣服里。",
+       "下课后，那个新同学说：“中午，老师的房间。我要看见我的钱。不，我说，你吃了老师的午饭。”",
+       "小明什么也没有做。",
+       "中午的时间要到了。"
+      ],
+      "choices": [
+       "小明去老师的房间，说：“老师，我有事要说。”",
+       "小明不去老师的房间，他去小红那儿。",
+       "小明去老师的房间，他没有钱。他去找那个新同学。"
+      ]
+     },
+     {
+      "sentences": [
+       "中午到了，雨不下了。",
+       "小明和小红去老师的房间。",
+       "小明在房间的小口那儿看，看见那个新同学在那儿。",
+       "那个新同学在吃老师的饭，他还给水里的一个小东西吃的。",
+       "小红在小口那儿叫那个新同学。",
+       "那个新同学听见了，很不高兴。",
+       "小明说：“我的钱，还给我。”",
+       "那个新同学说：“老师让我自己在这儿。你们不可以到这儿来。”",
+       "那个新同学来要小明的钱，小红让小明去她那儿。",
+       "那个新同学也去那边，小桌子上的水都到外边了。",
+       "那个小东西不在水里了，在小桌子上。",
+       "这个时候，外边有一个人到房间这儿来了。",
+       "那个新同学说：“不要对老师说！我给你们钱！”"
+      ],
+      "choices": [
+       "小明说：“给小东西一些水。钱的事，现在不说。”",
+       "小红去叫老师来。",
+       "小明和小红不说话，老师来了，他们对老师说。"
+      ]
+     }
+    ],
+    "passed": [
+     true,
+     true
+    ],
+    "cost": 0.005258989
+   },
+   "culture": {
+    "plan": {
+     "want": "小明 quer terminar o pôster da turma para o festival e entregá-lo ao diretor até sexta ao meio-dia; se o pôster não chegar, a turma perde a vaga na abertura do festival. Ele também quer a chave da sala de arte de volta e um tratamento justo.",
+     "secret": "小刚 não é amigo do diretor: ele só ajudou o diretor uma vez a carregar uma caixa de livros na segunda-feira, e o diretor nem sabe o nome dele; a chave da sala de arte é a chave reserva da professora de arte, que 小刚 pegou da mesa dela.",
+     "chapters": [
+      {
+       "events": "Chove forte na quinta-feira; na sala de arte, 小明 está pintando o último canto do pôster da turma para o festival, que precisa estar na mesa do diretor até sexta ao meio-dia. 小刚 entra, joga a mochila na mesa grande e diz: 'Eu sou amigo do diretor; esta mesa agora é minha, tira esse pôster do chão.' 小明 diz que a tinta ainda está molhada; na briga, o copo de água cai e borra um canto do pôster. 小刚 pega a chave, tranca a sala e sai com ela.",
+       "hook": "小刚 balança a chave e diz: 'Amanhã de manhã, me pede com jeitinho.' No corredor, 小红 olha o pôster borrado e diz só: '狐假虎威.' 小明 pergunta o que é; ela responde 'Depois' e sai correndo. 小明 fica sem entender, sem a chave e com o pôster para entregar até sexta."
+      },
+      {
+       "events": "小明 conta tudo para 小红; ela diz que 狐假虎威 vem de uma história e conta exatamente assim: um tigre pega uma raposa para comer; a raposa diz que o céu a fez chefe dos animais e propõe que ele ande atrás dela e veja se eles não fogem; o tigre vai atrás dela e todos os animais fogem; o tigre acha que eles têm medo da raposa, sem perceber que o medo é dele. 小明 coça a cabeça e ainda não vê o que isso tem a ver com 小刚.",
+       "hook": "O sino toca e 小刚 aparece no corredor com o chaveiro na mão; atrás dele, o diretor sobe a escada com uma caixa de livros. 小刚 bate na porta da sala de arte e diz: 'Diretor, eu tomo conta desta sala.' 小明 e 小红 se olham; 小明 tem que escolher se fala agora ou fica quieto."
+      },
+      {
+       "events": "O diretor chega à porta da sala de arte; 小刚 fica na frente da porta, balança a chave e diz: 'Eu sou amigo do diretor; ninguém entra.' Os alunos do corredor recuam; o diretor para atrás de 小刚 e diz: 'Por que você está na frente da porta? Sai da frente, preciso abrir a sala.' 小刚 fica vermelho e esconde a chave atrás das costas; o diretor abre a porta com a chave dele. O diretor vê o pôster borrado e pergunta: 'Quem fez isso?'; 小刚 aponta para 小明 e diz: 'Foi ele.'",
+       "hook": "Todos olham para 小明; o diretor pergunta: 'Foi você?' 小刚 sorri. 小明 tem que escolher: contar a verdade sobre 小刚 ou ficar calado."
+      },
+      {
+       "events": "小明 diz a verdade: '小刚 derrubou a água no pôster e pegou a chave'; 小刚 grita: 'Mas eu sou amigo do diretor!' O diretor responde: 'Amigo? Você só me ajudou uma vez a carregar uma caixa de livros na segunda-feira; eu nem sei o seu nome. E essa chave é a reserva da professora de arte.' 小明 olha para 小刚 e diz: '你这是狐假虎威'; 小刚 fica com as orelhas vermelhas e devolve a chave. O diretor deixa 小明 usar a mesa grande até sexta; 小红 traz pincéis, e 小刚, sem ninguém mandar, pega um pano e limpa a mesa.",
+       "hook": "O diretor olha para 小刚 e pergunta: 'Então eu sou o tigre?'; 小刚 não sabe o que dizer, e 小明 e 小红 riem. O pôster novo seca na mesa grande, e a turma entrega o pôster na sexta."
+      }
+     ]
+    },
+    "chapters": [
+     {
+      "sentences": [
+       "星期四，雨非常大。",
+       "小明在学校的一个房间里做大家的东西，有一些没有做。",
+       "星期五中午前，大家的东西要给学校的一个老师。",
+       "那个新同学来了，大桌子上有他的东西。",
+       "他说：“我是学校老师的朋友。这个桌子现在是我的。你的东西不要在这里。”",
+       "小明说：“水还在，现在不可以。”",
+       "那个时候，杯子在椅子下，水在大家的东西上，字没有了。",
+       "那个新同学说：“可以开这个房间的东西在我这儿。”",
+       "他去了外边，房间不能开了，小明也不能去房间。",
+       "那个新同学在外边说：“明天上午，你请我，可以吗？”",
+       "小红在房间外边看大家的东西，也看那个新同学，她说：“狐假虎威。”",
+       "小明问：“什么？”",
+       "小红说：“明天说。”她去了外边。",
+       "小明不知道，也没有那个东西，大家的东西要在星期五中午前给老师。"
+      ],
+      "choices": [
+       "小明现在去外边找那个新同学。",
+       "小明去学校找老师说话。",
+       "小明去大家那儿，和大家说话。"
+      ]
+     },
+     {
+      "sentences": [
+       "小明去了外边，找那个新同学。",
+       "外边没有那个新同学。",
+       "小明去了学校，和小红说那个新同学的事，也说了水的事。",
+       "小红说：“狐假虎威，我知道。”",
+       "一只老虎看见了狐狸，要吃了它。",
+       "狐狸说：“天说我是动物里的老师。我在前，你在后，看它们去不去外边。”",
+       "她在前，它在后，它们都去外边了。",
+       "它觉得它们怕狐狸，不知道它们怕的是它。",
+       "小明想了想，不知道。",
+       "这个时候，上课的时间到了。",
+       "那个新同学在学校里，有开房间的东西。",
+       "他在前，一个老师在后，上了，有书。",
+       "那个新同学在房间外边叫：“老师，这个房间我来看。”",
+       "小明和小红看了看。"
+      ],
+      "choices": [
+       "小明现在说：“老师，这个房间是我们的。水也是我们做的。”",
+       "小明不说话，和小红去外边。",
+       "小明不说话，看那个新同学做什么。"
+      ]
+     }
+    ],
+    "passed": [
+     true,
+     true
+    ],
+    "cost": 0.00788469531
+   }
+  },
+  "shouzhu": {
+   "today": {
+    "plan": null,
+    "chapters": [
+     {
+      "sentences": [
+       "小明在书店前看见一些钱。",
+       "他不知道那是谁的钱。",
+       "他想找那个人。",
+       "他明天再去那个书店前。",
+       "他上午去，下午也去。",
+       "下雨他也去。",
+       "天冷他也去。",
+       "小红让小明看那些钱。",
+       "小红说：“我们去问老师吧。”",
+       "他们去学校问老师。",
+       "老师也不知道。",
+       "小明想给那个人钱。",
+       "那个人没有来。"
+      ],
+      "choices": [
+       "小明明天再去那个书店前。",
+       "小明和小红去找那个人。",
+       "小明给老师钱。"
+      ]
+     },
+     {
+      "sentences": [
+       "今天上午，小明起床很早。",
+       "他吃了一些早饭。",
+       "他去那个书店前。",
+       "他看见一个人。",
+       "那个人在书店前。",
+       "小明问：“这是您的钱吗？”",
+       "那个人说：“不是我的钱。”",
+       "小明问：“您知道那是谁的钱吗？”",
+       "那个人说：“不知道。”",
+       "小明想自己找那个人。",
+       "下午，他再去书店前。",
+       "他在那里看见了小红。",
+       "小红问：“你看见那个人了吗？”"
+      ],
+      "choices": [
+       "小明和小红再去问老师。",
+       "小明和小红去饭店吃午饭。",
+       "小明回家。"
+      ]
+     }
+    ],
+    "passed": [
+     true,
+     true
+    ],
+    "cost": 0.0020496644000000002
+   },
+   "planner": {
+    "plan": {
+     "want": "Plano interativo em 4 capítulos, com escolhas no fim dos capítulos 1–3 e revelação final do segredo.",
+     "secret": "Xiao Hong colocou a nota de 20 yuan debaixo do banco para Xiao Ming usar na entrada do museu. Ela ouviu Xiao Ming dizer que não tinha dinheiro. Ela é tímida e não admite. Xiao Ming volta todos os dias para devolver o dinheiro.",
+     "chapters": [
+      {
+       "events": "Xiao Ming finds a folded 20-yuan note under the school-gate bench. He wants to return it before class. Real risk: he will be late; wind/rain may blow it away; someone may think he stole it.",
+       "hook": "Bakery worker shouts: “Someone lost money! Who has it?” School bell rings. Rain starts."
+      },
+      {
+       "events": "They make a sign: “Lost money? Say color and fold.” Risk: wind flips sign, bakery owner tells them to move, Xiao Hong’s phone rings. Xiao Hong whispers: “Don’t tell Mom about the money.”",
+       "hook": "Phone rings again. Mother’s voice: “Where are you? Did you take the 20 yuan?”"
+      },
+      {
+       "events": "Mother arrives with umbrella. She says 20 yuan is missing from the kitchen jar. Xiao Hong says “I didn’t take it” but blushes. Xiao Ming shows the folded note. A small paper falls from Xiao Hong’s bag: “Museum — two?”",
+       "hook": "Mother asks: “What is this paper?” Xiao Hong grabs it."
+      },
+      {
+       "events": "Xiao Hong admits: she put the 20 yuan under the bench because Xiao Ming said he had no money for the museum. She did not expect him to return every day with a sign. Mother laughs: “So my 20 yuan has been on a school trip by itself?” Xiao Ming gives the money back. Mother says: “Buy two tickets. Next time ask.” They buy bread and two museum tickets. Next day: no money under the bench; Xiao Hong’s sign is folded in her notebook.",
+       "hook": "None. Warm/funny ending."
+      }
+     ]
+    },
+    "chapters": [
+     {
+      "sentences": [
+       "小明在学校外边的椅子下看见二十块钱。",
+       "钱不是他的。",
+       "他想在上午上课前看见那个人，还给他钱。",
+       "卖面包的人在学校外边。",
+       "小明要去问卖面包的人。",
+       "他看时间，上课时间要到了。",
+       "他不想让老师说他。",
+       "天不好，要下雨了。",
+       "他听见卖面包的人说：“有人找钱！谁有？”",
+       "上课时间到了。",
+       "雨下了。"
+      ],
+      "choices": [
+       "小明给卖面包的人二十块钱。",
+       "他问卖面包的人谁找钱。",
+       "他回学校上课。"
+      ]
+     },
+     {
+      "sentences": [
+       "上午，小明在学校外边看见卖面包的人。",
+       "二十块钱，小明自己给了卖面包的人。",
+       "他说：“这钱不是我的。有人找钱吗？”",
+       "卖面包的人说：“谢谢你。我们问那个人吧。”",
+       "小红来了。她和小明是同学。",
+       "他们写了一些字：“有人找钱吗？说多少钱。”",
+       "雨下了，字没有了。",
+       "卖面包的人说：“不要在这儿，去那边吧。”",
+       "他们去那边。",
+       "小红的手机有人打电话。",
+       "小红说：“钱的事，不要对妈妈说。”",
+       "小红的手机再有人打电话。",
+       "小明听见小红的妈妈说：“小红，你在哪儿？”",
+       "她说：“你那儿有二十块钱吗？”"
+      ],
+      "choices": [
+       "小明说：“钱在卖面包的人那儿。”",
+       "小红对妈妈说：“我没有二十块钱。”",
+       "小明和小红不说话，他们去卖面包的人那儿。"
+      ]
+     }
+    ],
+    "passed": [
+     true,
+     true
+    ],
+    "cost": 0.0035025869999999997
+   },
+   "culture": {
+    "plan": {
+     "want": "Xiaoming wants enough money for his grandmother's medicine and his school lunches; if he keeps skipping his noodle-shop shift to guard the stump, he will lose the job and the money.",
+     "secret": "The first 50 yuan under the stump was Xiaohong's own pencil-case money; she hid it there so Xiaoming would find lunch money, then was too shy to tell him.",
+     "chapters": [
+      {
+       "events": "Xiaoming is ten minutes late for his noodle-shop shift and kneeling by the old tree stump outside the school gate, counting the 50 yuan he found there yesterday. He needs the job money for his grandmother's medicine, but he has brought a stool and a notebook to watch the stump for more money. Xiaohong sees him, says only 『守株待兔』, and walks away; Xiaoming does not understand, and neither does the reader. He lifts a stone and sees the red corner of a bill under it.",
+       "hook": "His boss calls again while the red paper is under his hand: grab it now or run to work?"
+      },
+      {
+       "events": "At the noodle shop, Old Chen repeats 『守株待兔』, and when Xiaoming asks about it, Old Chen tells him exactly where it comes from: a farmer works in the field, where there is a tree stump; a rabbit runs, hits the stump and dies; the farmer gets a rabbit without effort; he drops his work and spends days beside the stump, waiting for another rabbit; no rabbit appears, and the whole kingdom laughs at him. Xiaoming still does not see what this has to do with him. Xiaohong texts a photo of the stump with a folded paper under the stone and writes, “Come now—I know who left the money.”",
+       "hook": "Old Chen shoves a mop into Xiaoming's hand as the phone buzzes: run to the stump or stay and finish the shift?"
+      },
+      {
+       "events": "Whichever way he leaves the shop, Xiaoming sees Xiaohong take his afternoon shift at the noodle shop and then earn 80 yuan handing out flyers before dark. He looks at the wrinkled 50 yuan in his pocket, then at Xiaohong's 80 yuan, and says, “I've been sitting at that stump all week.” He runs to the stump to put up a “lost money” sign and sees Xiaohong kneel and slip a folded note under the stone. She does not see him watching.",
+       "hook": "Xiaoming can step out and ask her now, or wait behind the tree to see what she does next."
+      },
+      {
+       "events": "Whether Xiaoming steps out or waits, Xiaohong hands him the note: “小明，第一次那50块是我放的。你那天没带午饭钱。” She admits she used her new pencil-case money and was too shy to tell him, and Xiaoming laughs and says he guarded a stump for her 50 yuan and lost his shift. He puts on the flyer apron with Xiaohong, and at noon he sees a younger boy squatting by the stump, waiting for lucky money. Xiaoming taps the boy's shoulder and says, “别守株待兔了，跟我去发传单挣钱。” The boy picks up a stack of flyers, and Xiaohong laughs.",
+       "hook": "No cliffhanger: the note pays off the secret, and Xiaoming's correct use of 『守株待兔』 to the waiting boy ends the story warmly."
+      }
+     ]
+    },
+    "chapters": [
+     {
+      "sentences": [
+       "小明晚了十分钟。",
+       "他坐在学校外边，不去饭店。",
+       "他有一个椅子，也有一本书。",
+       "他昨天在这里看见了五十块钱，现在他有这五十块钱。",
+       "妈妈生病了，看病要钱，他也要钱吃午饭。",
+       "饭店的工作能给他钱。",
+       "他不上班，工作没有了，钱也没有了。",
+       "他坐在这里看那个东西，想再看见钱。",
+       "小红来了，说：“守株待兔。”",
+       "她不说话，去上学了。",
+       "小明不认识这四个字。",
+       "他看见那个东西下有一些钱。",
+       "饭店的人打电话来。"
+      ],
+      "choices": [
+       "他去饭店上班。",
+       "他在这里看那一点儿钱，不去饭店。",
+       "他给妈妈打电话，问她。"
+      ]
+     },
+     {
+      "sentences": [
+       "小明到了饭店。",
+       "先生看见他，也说：“守株待兔。”",
+       "小明问：“这四个字是什么？”",
+       "先生说：“有一个人在田里工作，那里有树，也有一个东西。”",
+       "“一个兔子来，在那个东西那里，不在了。”",
+       "“那个人有它了，不工作。”",
+       "“他很多天坐在那个东西那里，想再看见它。”",
+       "“它不来了。”",
+       "“国里的人都说他不对。”",
+       "小红打电话来。",
+       "她说：“现在来，我知道那是谁的钱。”",
+       "先生叫小明去工作。"
+      ],
+      "choices": [
+       "去那个东西那里找小红。",
+       "不去，和先生工作。",
+       "给小红打电话，问那是谁的钱。"
+      ]
+     }
+    ],
+    "passed": [
+     true,
+     true
+    ],
+    "cost": 0.0071112321999999995
+   }
+  },
+  "huashe": {
+   "today": {
+    "plan": null,
+    "chapters": [
+     {
+      "sentences": [
+       "小红这几天在学校做了一件非常好的事。",
+       "老师说她做的事非常好，大家都很高兴。",
+       "现在很晚，小红还在房间里。",
+       "她坐在桌子前，看她写的东西。",
+       "妈妈让她去睡觉。",
+       "小红说：“我还想再写一点儿。”",
+       "她想明天的事也要做好。",
+       "她读了很多书，还写了一些新字。",
+       "她还在书上写了一些新字。",
+       "她看看手机，时间很晚了。",
+       "她喝了一点儿水，还写了一些字。",
+       "她有点儿想睡，也很高兴。",
+       "明天早上，她会给老师看这些新字。"
+      ],
+      "choices": [
+       "去睡觉",
+       "再写一点儿",
+       "明天再看"
+      ]
+     },
+     {
+      "sentences": [
+       "小红说：“好，我现在去睡觉。”",
+       "她喝了一点儿水。",
+       "她穿好衣服。",
+       "她看看手机，时间是晚上十点半。",
+       "她睡了。",
+       "明天早上，天气很好。",
+       "小红很早起床。",
+       "她穿好衣服，吃了早饭。",
+       "她坐车去学校。",
+       "到了学校，她给老师看自己的新字。",
+       "老师看了，非常高兴。",
+       "老师说：“这些新字非常好！”",
+       "小红也很高兴。"
+      ],
+      "choices": [
+       "一：小红回家休息。",
+       "二：小红和同学去书店买书。",
+       "三：小红和同学去饭店吃午饭。"
+      ]
+     }
+    ],
+    "passed": [
+     true,
+     true
+    ],
+    "cost": 0.001065643
+   },
+   "planner": {
+    "plan": {
+     "want": "Xiaohong wants to hand in her finished weather-station model at the school science fair at 8 a.m. tomorrow and win the class blue ribbon; if the model is ruined, she loses the ribbon and her grade drops.",
+     "secret": "Xiaoming secretly made a second set of cardboard parts for Xiaohong’s weather station after she showed it to him, because he was building a matching model for himself and wanted to surprise her; he kept the spare parts in his school bag.",
+     "chapters": [
+      {
+       "events": "At 9:40 p.m., Xiaohong’s phone rings. Xiaoming says the science fair starts at 8 a.m. tomorrow, and the sign-up sheet asks every project to have a moving part. Xiaohong looks at her finished weather station: a blue cardboard sky, a paper sun, and a little school. She says, 'It is perfect, but it does not move,' and pushes a drinking straw into a paper cloud to make rain.",
+       "hook": "She pours water into the hidden cup; the first drop falls on the paper sun, and the red paint begins to run while the clock clicks to 10:15."
+      },
+      {
+       "events": "Xiaohong dabs the red paint, but the wet sun tears in half. She calls Xiaoming; he runs over in slippers with a hair dryer and a roll of tape. They tape a new sun from the back of her notebook, but the straw bends and the cup tips. Water slides under the cardboard school, and the whole base begins to curl.",
+       "hook": "The hair dryer cord is too short; the only outlet is in the kitchen, and the model is still dripping. Xiaoming holds the model over a towel and asks, 'Do we dry it now or carry it to the kitchen?'"
+      },
+      {
+       "events": "They carry the model to the kitchen and lay it on the table. Xiaoming switches on the hair dryer, but the fan blows the paper cloud into a bowl of tomato soup. Xiaohong fishes it out; the cloud is red and smells like soup. They rinse and blot it, then tape it back with a new straw; the rain works, but the cloud leans left.",
+       "hook": "At 11:30 p.m., the cloud wobbles; if they dry it, the paint may crack, but if they leave it, the soggy tape may fall. Xiaohong’s mother calls from her room, 'Lights out in ten minutes!'"
+      },
+      {
+       "events": "At 7:30 a.m., the model is crooked and the red cloud still smells of soup. At school, Xiaoming opens his bag and pulls out a secret set of spare parts—a clean cloud, a sun, and a little school—because he had secretly been making a matching weather station for himself. They clip on the clean cloud and test the rain once; the teacher claps and gives Xiaohong the blue ribbon. The teacher also hangs Xiaoming’s pink cloud, which has a funny drawing of Xiaohong’s face, on his own model.",
+       "hook": "Xiaohong laughs, 'You made a spare me?' Xiaoming grins, 'Only the cloud.'"
+      }
+     ]
+    },
+    "chapters": [
+     {
+      "sentences": [
+       "晚上九点四十，小红的手机来电话了。",
+       "是小明。",
+       "小明说：“明天上午八点，学校有事。”",
+       "“老师说，大家的东西都要会下雨。”",
+       "小红看桌子上做好的东西：一个天，一个学校，一个好看的杯子。",
+       "她说：“很好看，没有雨。”",
+       "小红想再做好一些。",
+       "她看桌子下的杯子，让一些水到杯子里。",
+       "一点儿水到学校上，学校的字不好看了。",
+       "手机上的时间到十点十五分。"
+      ],
+      "choices": [
+       "小红现在不做了，去睡觉。",
+       "小红再给杯子一些水。",
+       "小红给小明打电话，问小明一些事。"
+      ]
+     },
+     {
+      "sentences": [
+       "小红去睡觉了。",
+       "二十分钟后，她想自己的东西还可以再好看一点儿。",
+       "她去了桌子那儿，让一些水到桌子上的天。",
+       "水太多了。天的一半在水里。",
+       "天不好看了。",
+       "小明说：“我十分钟到。”",
+       "十分钟后，小明到了小红的家。",
+       "他们在一本书上写了一个新的天。新的天很好看。",
+       "杯子里的水到了桌子上，也到了学校那儿。",
+       "学校那儿有水，学校也不好看了。",
+       "小明说：“现在天还没有好。”",
+       "小明问小红：“我们现在做吗？”"
+      ],
+      "choices": [
+       "小红说：“现在做吧，你和我都做。”",
+       "小红说：“不做了。你回家吧，明天早上，我六点起床自己做。”",
+       "小红说：“我给老师打电话，问问他学校的事可以晚一点儿吗？”"
+      ]
+     }
+    ],
+    "passed": [
+     true,
+     true
+    ],
+    "cost": 0.00474878
+   },
+   "culture": {
+    "plan": {
+     "want": "Xiao Ming quer ajudar Xiao Hong a entregar o pôster do ciclo da água antes que os jurados da feira de ciências cheguem; Xiao Hong quer deixá-lo ainda mais bonito para garantir o primeiro lugar, mas cada melhoria de última hora pode estragar o trabalho já pronto.",
+     "secret": "Na noite anterior, Xiao Hong enviou para a professora Lin uma foto do pôster já pronto, antes de acrescentar o sol de papel; a professora imprimiu essa versão limpa e a guardou para o mural da escola.",
+     "chapters": [
+      {
+       "events": "Segunda-feira, 7h50, sala 6B. Na noite anterior Xiao Hong terminou um pôster perfeito do ciclo da água e depois colou um sol de papel dourado para ficar melhor; de manhã, o sol grudou no caderno, puxou uma ponta do pôster e a cola borrou o título. Xiao Ming chega com fita adesiva e vê Xiao Hong limpando os dedos com papel. A professora Lin olha o estrago, diz só 「画蛇添足」 e sai para buscar a chamada; Xiao Ming pergunta o que quer dizer, mas ela já está no corredor.",
+       "hook": "A professora anuncia que os jurados chegam em dez minutos. Xiao Hong ergue a tesoura para cortar o canto rasgado e o celular de Xiao Ming toca: é o avô. Ele pode atender ou segurar a tesoura primeiro."
+      },
+      {
+       "events": "Xiao Ming atende o avô (ou pega o celular depois de impedir o corte) e pergunta o que significa 「画蛇添足」. O avô conta só isto, nesta ordem: \"Alguns homens ganham uma só taça de vinho: pouco para todos, muito para um. Combinam: quem desenhar uma cobra primeiro bebe. Um termina primeiro, pega a taça e, se exibindo, começa a desenhar pés na cobra. Outro termina, toma a taça e diz: cobra não tem pés! O primeiro fica sem vinho.\" O avô desliga para não perder o ônibus.",
+       "hook": "Xiao Ming volta para a sala e vê Xiao Hong colando um arco-íris gigante sobre o canto cortado; a cola escorre perto do título. Ela pergunta: \"Me ajuda a segurar ou eu jogo tudo fora?\""
+      },
+      {
+       "events": "Xiao Ming vê que o pôster já tinha título, setas e desenhos completos; o arco-íris cobre a seta da chuva, e a cola borra a palavra \"água\". Xiao Hong tenta tapar a mancha com purpurina, mas ela cai na única parte limpa. Xiao Ming lembra da cobra: o sol e o arco-íris são pés acrescentados depois que o desenho já estava pronto.",
+       "hook": "A sineta toca e os jurados aparecem no corredor. Xiao Hong esconde o pôster atrás das costas e sussurra: \"Falo que ainda não terminei ou entrego assim?\" Xiao Ming precisa decidir se a impede de acrescentar mais enfeites ou se corre para pedir ajuda à professora."
+      },
+      {
+       "events": "Xiao Ming segura a purpurina e diz a Xiao Hong: \"Pare. Você está 「画蛇添足」. O pôster já estava pronto; colar mais coisa só estraga.\" A professora Lin chega com uma folha limpa: imprimiu a foto que Xiao Hong mandou na noite anterior, antes do sol de papel, e guardou para o mural. Eles penduram a cópia limpa bem a tempo; Xiao Hong cola o sol dourado no armário e ri. Os jurados param diante do pôster limpo, e Xiao Hong aponta para o sol no armário dizendo que ele ficou melhor fora do ciclo da água.",
+       "hook": "A professora Lin dá um visto no pôster e diz: \"A cobra agradece.\" Xiao Hong guarda a purpurina na mochila sem abrir."
+      }
+     ]
+    },
+    "chapters": [
+     {
+      "sentences": [
+       "星期一早上七点多，学校的六号房间。",
+       "昨天晚上，小红做好了学校要的东西，非常好。",
+       "晚上，她觉得还可以好一点儿，做了一个新东西，在那个东西上。",
+       "今天早上，小红看见那个新东西和书有问题，有些字没有了。",
+       "那个东西的边也没有了，小红非常忙。",
+       "小明来了。他买了一些新东西，想和小红做学校要的东西。",
+       "他看见小红在忙，也看见老师在那边看那个东西。",
+       "老师看了那个东西，只说：“画蛇添足。”",
+       "老师没有说什么，去外边了。",
+       "小明问：“老师说的是什么？”老师在外边了。",
+       "小红说：“现在时间不多了。”",
+       "老师在外边说：“学校的一些人十分钟后到。”",
+       "小红在桌子边找东西，想再做好那个东西。",
+       "那个时候，小明的家人给他的手机打电话。"
+      ],
+      "choices": [
+       "一，小明对手机说：“喂？”",
+       "二，小明不打电话，和小红做那个东西。",
+       "三，小明请小红对手机说“喂”，他去外边找老师。"
+      ]
+     },
+     {
+      "sentences": [
+       "小明对手机说：“喂？”",
+       "电话里的人说：“小明，你好。”",
+       "小明问：“画蛇添足是什么？”",
+       "电话里的人说：“几个人有一个杯子，有一些酒。一些人喝，少；一个人喝，多。”",
+       "他们说：“好，谁画好蛇，谁喝。”",
+       "一个人画好蛇了，要了杯子，觉得他的画非常好，在蛇上画脚。",
+       "这个时候，一个人也画好蛇了，要了杯子，说：“蛇没有脚！”",
+       "在蛇上画脚的那个人没有酒。",
+       "电话里的人说：“我要去坐车了，不说了。”",
+       "小明回了房间。",
+       "他看见小红在那个东西的边上画一个大画。",
+       "一些水到了名字边。",
+       "小红问：“你和我做，好吗？不要这个东西了，可以吗？”"
+      ],
+      "choices": [
+       "一，小明说：“我和你两个人做。”",
+       "二，小明说：“我们给老师打电话。”",
+       "三，小明说：“不要做了，我们去外边。”"
+      ]
+     }
+    ],
+    "passed": [
+     true,
+     true
+    ],
+    "cost": 0.011356094800000001
+   }
+  },
+  "chigua": {
+   "today": {
+    "plan": null,
+    "chapters": [
+     {
+      "sentences": [
+       "今天下午，小红回家。",
+       "在商店外边，她看见两个人。",
+       "那两个人，小红都认识。",
+       "他们在说话，说了很多。",
+       "一个先生说：“你的狗在我家！”",
+       "那个人说：“那不是我的狗。那是你的猫。”",
+       "小红在那儿看他们。",
+       "她想去书店，她没有去。",
+       "先生说：“你的狗不要在我家！”",
+       "那个人说：“我没有狗。我有猫。”",
+       "小红听他们说话，她觉得很高兴。",
+       "这时候，妈妈给她打电话。",
+       "妈妈说：“你回家吃晚饭吧。”",
+       "小红还想看他们，妈妈让她回家。"
+      ],
+      "choices": [
+       "小红回家吃晚饭。",
+       "小红不回家，还在这儿看。",
+       "小红问先生：“你的狗在哪儿？”"
+      ]
+     },
+     {
+      "sentences": [
+       "小红回家吃晚饭。",
+       "妈妈做了米饭和鸡蛋。",
+       "小红吃了一些米饭。",
+       "她说话很少。",
+       "妈妈问：“你怎么了？”",
+       "小红说：“外边的两个人还在说话。”",
+       "妈妈说：“他们的事，你不要想。”",
+       "小红想吃饭，她还在想那两个人。",
+       "她对自己说：“吃饭，吃饭。”",
+       "爸爸问：“他们说什么？”",
+       "小红说：“一个先生说狗，一个人说猫。”",
+       "爸爸说：“狗和猫，都是小东西。”",
+       "小红想去外边看他们。"
+      ],
+      "choices": [
+       "小红去外边看他们。",
+       "小红在家和家人说话。",
+       "小红去书店买书。"
+      ]
+     }
+    ],
+    "passed": [
+     true,
+     true
+    ],
+    "cost": 0.0022711416
+   },
+   "planner": {
+    "plan": {
+     "want": "Plano de história interativa em 4 capítulos",
+     "secret": "A briga dos vizinhos é uma encenação para o 邻居节; 小明 está gravando para um trabalho da escola e querem surpreender 小红 com um bolo e um papel no teatro.",
+     "chapters": [
+      {
+       "events": "小红 está na varanda com uma tigela de macarrão. Na rua, 王阿姨 grita: '李大哥，你踩我的葱了!' 李叔叔 responde: '是你的葱先打我!' 小明 está do outro lado da rua com o celular: '小红，往左！你挡住镜头了！' O celular está com 3% de bateria. 小明 quer que 小红 traga o carregador; 小红 quer ouvir a próxima fala. Um entregador liga: '你的醋到了，放门口。' Um tomate rola para o bueiro. O celular apita 1%; o chinelo de 小红 cai e acerta a cesta de ovos.",
+       "hook": "O celular apita 1% e 小明 grita: '小红，快！' Escolhas: A) Levar o carregador para 小明; B) Ficar e gritar '别吵了!' para os vizinhos. Consequências: A) 小红 desce, pluga o celular e vê um papel com '第3场', mas pensa que é lista de compras; B) os vizinhos congelam, 王阿姨 esconde um papel e 李叔叔 derruba ovos. Nos dois casos, aparece uma sacola vermelha embaixo da banca."
+      },
+      {
+       "events": "小红 desce com carregador/tigela. Ovos rolam. 王阿姨 grita: '别踩！那是给小红...' e 小明 corta: '给小红家的酱油！' Na sacola vermelha há um papel: '邻居节节目单'. O vento sopra o papel para uma poça. 小明 quer secar o celular e salvar o vídeo; 小红 quer pegar o papel. O professor liga: '小明，你的视频作业今天必须交。' O celular pisca e apaga.",
+       "hook": "Escolhas: A) Ajudar 小明 a secar o celular e procurar o vídeo na loja de conserto; B) Seguir 王阿姨 até a loja de massas. Consequências: A) o dono da loja diz que os vizinhos encomendaram um bolo grande '不要按门铃'; B) 小红 ouve 李叔叔 pedir 20 ovos e sussurrar '别让小红知道'. Nos dois caminhos começa a chover e chega uma ligação: '蛋糕店：六点送到小红家，不要按门铃。'"
+      },
+      {
+       "events": "Chuva. 小红 e 小明 debaixo do toldo. O entregador liga de novo: '蛋糕店...六点...小红家...不要按门铃。' 小明 tenta esconder o celular; 小红 ouve '小红家'. 王阿姨 e 李叔叔 passam correndo com uma bandeja coberta e um roteiro. 李叔叔 escorrega em folhas molhadas; a bandeja inclina. 小红 precisa escolher: segurar a bandeja ou pegar o roteiro molhado.",
+       "hook": "A tampa levanta um pouco: aparece um bolo em forma de tomate. No roteiro molhado lê-se: '最后一场：小红发现秘密'. Escolhas: A) Abrir a caixa agora; B) Seguir os vizinhos até a sala comunitária e espiar pela janela. Consequências: A) 小红 entra com o bolo e todos gritam 'Surpresa!'; B) 小红 espia e vê 王阿姨 de roupa de cena, 李叔叔 com um tomate de papel e o celular de 小明 num tripé."
+      },
+      {
+       "events": "Na sala comunitária, 王阿姨 segura uma cebolinha de plástico e 李叔叔 segura um tomate de papel. 小明 explica: a briga é uma peça para o 邻居节; ele precisa gravar para o trabalho da escola; queriam surpreender 小红 porque ela sempre assiste da varanda. O celular está no tripé, ligado ao carregador. Eles pedem: '小红，你演爱看热闹的邻居。' 小红 grita '别吵了!' alto demais; todos riem. 李叔叔 diz: '你的葱没丢，在蛋糕上。' Eles comem bolo. Se veio da escolha A, 小红 entra com o bolo e ouve 'Surpresa!'; se veio da B, ela é pega pela câmera e todos gritam 'Cut!' e riem.",
+       "hook": "Fim sem gancho. O segredo é revelado com humor e carinho: a briga era encenação, o bolo é real e 小红 ganha um papel na peça."
+      }
+     ]
+    },
+    "chapters": [
+     {
+      "sentences": [
+       "小红在外边吃面条儿。",
+       "外边有一个女士和一个先生。",
+       "女士说：“先生，你吃我的苹果了！”",
+       "先生说：“你的苹果在我这儿！你吃我的苹果！”",
+       "他们说话，小红想听。",
+       "那边，小明有手机。",
+       "小明说：“小红，来这边！我要看你！”",
+       "小明的手机时间不多了。",
+       "小明让小红给他一个手机。",
+       "小红想听他们再说话。",
+       "电话里一个人说：“你的苹果到了，在外边。”",
+       "一个苹果去了外边。",
+       "小红的杯子去了鸡蛋那里。",
+       "手机的时间不多了，小明说：“小红，来！”"
+      ],
+      "choices": [
+       "小红给小明手机。",
+       "小红还在这儿，说：“不要说话！”"
+      ]
+     },
+     {
+      "sentences": [
+       "小红给小明手机。",
+       "小明看自己的手机。",
+       "小红去外边。",
+       "外边，女士和先生还在说话。",
+       "女士说：“我的苹果呢？”",
+       "一个鸡蛋在桌子上，去了外边。",
+       "女士说：“不要吃！那是给小红的鸡蛋！”",
+       "小明说：“那是给小红家的！”",
+       "一个先生说：“我们给小红一个大面包。”",
+       "外边下雨了。",
+       "老师打电话：“小明，你今天要给我看你的手机。”",
+       "电话里一个店的人说：“六点到小红家，不要打电话。”",
+       "小明的手机没有时间了。"
+      ],
+      "choices": [
+       "小红和小明去手机店。",
+       "小红和女士去卖面条儿的店。",
+       "小红和先生去小红的家。"
+      ]
+     }
+    ],
+    "passed": [
+     true,
+     true
+    ],
+    "cost": 0.005623611600000001
+   },
+   "culture": {
+    "plan": {
+     "want": "小红 quer só ficar olhando a briga de 王阿姨 e 老李 até saber quem vai ganhar a discussão. O que está em jogo é bem concreto: o meio-melão que ela acabou de comprar, a fama dela no grupo do prédio (o vídeo da briga mostra ela, de melão na mão, na frente de todos) e o fato de ninguém saber a verdade sobre o vaso quebrado.",
+     "secret": "Só no capítulo 4 o leitor descobre que 小明 já foi o '瓜': ano passado ele caiu na porta do prédio, quebrou uma caixa de ovos e um bocado de gente ficou filmando sem ajudar ninguém; por isso ele não riu de 小红. E o leitor só descobre no capítulo 3 que 小红 viu o vaso cair do começo ao fim, do posto de frutas: ela era testemunha, não só plateia.",
+     "chapters": [
+      {
+       "events": "小红 volta para casa com meio melão recém-cortado debaixo do braço e, na porta do prédio 6, encontra 王阿姨 e 老李 discutindo aos gritos por causa de um vaso quebrado no chão: 王阿姨 diz que foi a bicicleta elétrica do 老李, 老李 diz que hoje nem saiu com ela. É verão, três e meia da tarde, faz muito calor, e a porta do prédio vai enchendo: uns comem sementes de melão, um segura o celular, e 小红 também para, com o melão no colo, sem se mexer. 小明 desce para jogar o lixo, vê ela ali e diz: 「别急，一起吃瓜。」 小红 olha para o melão e responde 「我还没吃呢」; 小明 dá uma risada e vai embora. O sol faz o melão suar e escorrer água, a mão de 小红 escorrega, o melão cai entre os dois e racha no meio — 王阿姨 e 老李 viram a cabeça ao mesmo tempo, e 王阿姨 grita: 「你笑什么？你在这儿站了多久了？」",
+       "hook": "O melão partido está no chão, bem no meio dos dois, e os dois estão olhando para 小红. 王阿姨 pergunta alto se ela ficou o tempo todo ali olhando, e 小红 está com a cara vermelha de sol, o saco plástico na mão e todo mundo esperando a resposta dela."
+      },
+      {
+       "events": "小红 pede desculpa, pega o melão rachado e sobe correndo; bate na porta do vizinho da frente, 小明, e pergunta o que é 「吃瓜」. 小明 não responde direto: abre o celular e mostra uma foto — na rua tem uma confusão, em volta uma multidão só assiste, comendo melão, e ninguém vai lá separar. 小明 explica que ninguém ali tem nada a ver com a história, mas todos querem saber o final; e que por isso, na internet, 「吃瓜」 virou acompanhar a fofoca e a briga dos outros sem se envolver. Enquanto isso o celular de 小红 não para de apitar: no grupo do prédio, o próprio 老李 postou o vídeo da briga e já tem dezenas de mensagens só escrevendo 「吃瓜」; no vídeo, 小红 aparece bem na frente, abraçada com o melão.",
+       "hook": "Alguém no grupo pergunta 「抱西瓜的那个姑娘是谁？」 e bem nesse momento a campainha toca: 王阿姨 está do lado de fora e chama 「小红，你在楼上吧？我要问你一句话。」"
+      },
+      {
+       "events": "小红 abre a porta; 王阿姨 pergunta se o vídeo foi ela que gravou. 小红 diz que não, que foi o 老李 que postou no grupo, e 王阿姨 fica primeiro aliviada, depois séria. 小红 então conta: 「王阿姨，花盆不是老李碰的。我在门口的水果摊看见了：一辆快递的三轮车倒车撞倒了花盆，司机下来看了一眼就开走了。」 王阿姨 não acredita, e as duas descem até a banca; o dono, cortando melão, confirma: 「对，蓝衣服的快递员，三点半，倒车咣的一声，我喊了一声没人理。」 老李 aparece dizendo que hoje não pegou a bicicleta, e 王阿姨 fica parada, com a cara vermelha, falando mais baixo. 小红 entende na hora: ela não estava só 「吃瓜」, ela era a única que tinha visto.",
+       "hook": "De volta à porta do prédio, o celular de 小红 apita de novo: no grupo já são mais de duzentas mensagens, uns dizendo 「王阿姨太过分了」, outros 「老李说谎」; 小明 chega perto e fala baixinho 「你就在现场，你说一句吧」. 王阿姨 e 老李 olham para ela, e o grupo inteiro espera."
+      },
+      {
+       "events": "小红 segura o celular e manda um áudio no grupo: 「大家别猜了，花盆是快递三轮车撞的，我在水果摊看见了，摊主也看见了；王阿姨和老李已经说清楚了。」 O grupo fica quieto um instante, depois um escreve 「原来是这样」 e outro 「我刚才说错了，对不起」。 老李 pega a vassoura, 王阿姨 pega a pá, os dois varrem os cacos juntos, e 老李 ainda ajuda 王阿姨 a carregar um vaso novo de cebolinha até a porta. 小明 traz dois pedaços de melão e mostra para 小红 outra foto no celular: ano passado ele caiu ali mesmo, quebrou uma caixa de ovos, e em volta só tinha gente filmando sem ajudar, com 「吃瓜」 escrito embaixo; ele diz 「那天我就是那个瓜」, e 小红 responde 「以后这种瓜我不看了」. 小红 então escreve no grupo 「各位吃瓜群众，今天的瓜吃完了，散了吧；楼下有西瓜，谁下来帮王阿姨搬花盆？」",
+       "hook": "Fim: antes do anoitecer, algumas pessoas se juntam de novo na porta do prédio — não para ver briga, mas agachadas comendo melão. 小红 diz 「来，吃瓜」, 小明 pergunta 「哪个瓜？」, e ela responde 「西瓜。」"
+      }
+     ]
+    },
+    "chapters": [
+     {
+      "sentences": [
+       "小红买了一半水果，到了六号外边。",
+       "一个女士和一个先生正在说一件不好的事，都很不高兴。",
+       "外边有一个东西，有几块。",
+       "女士说：你的车做了这件事。",
+       "先生说：我今天没有开车。",
+       "外边的人多了，有的人吃水果，有的人看手机。",
+       "小红也不回家，一半水果在她这儿，只看他们，不说话。",
+       "小明到外边，看见小红，说：吃瓜。",
+       "小红看了一半水果，说：我还没有吃呢。",
+       "小明很高兴，回家了。",
+       "天太热，水果上有了很多水，小红只看外边的人，水果到了他们两个人那儿。",
+       "水果分了两块，一半在这边，一半在那边。",
+       "女士和先生都看小红，女士问：你在这儿多少时间了？",
+       "小红很热，她这儿有一个东西，大家都看小红，不说话。"
+      ],
+      "choices": [
+       "小红说：我什么也没有看见。",
+       "小红说：我在看我的水果。",
+       "小红不说话，回家了。"
+      ]
+     },
+     {
+      "sentences": [
+       "小红说：对不起。",
+       "她的一半水果有两块，她和小明到了小明家。",
+       "小红到了小明那儿，问：吃瓜是什么？",
+       "小明不说话，开手机，给小红看。",
+       "手机上有两个人在吵架，外边人多，有的人只看，有的人吃一个瓜。",
+       "那些人都不认识那两个人，也都想知道他们的事。",
+       "在中国，大家在手机上看这些事，这叫吃瓜。",
+       "小红的手机上都是字，有的人写：吃瓜。",
+       "那个女士在手机上写了外边的事，大家都在手机上写：吃瓜。",
+       "小红在手机上看见小红和一半水果，大家都在看小红。",
+       "一个人在手机上问：那个买水果的人是谁？",
+       "这个时候，外边有人叫：小红，你在家吧？我要问你一件事。"
+      ],
+      "choices": [
+       "小红不说话。",
+       "小红到了外边，问：什么事？",
+       "小红说：我不在家。"
+      ]
+     }
+    ],
+    "passed": [
+     true,
+     true
+    ],
+    "cost": 0.011263671440000001
+   }
+  }
+ },
+ "votes": {
+  "saiweng: today vs planner": "planner",
+  "saiweng: planner vs culture": "same",
+  "saiweng: today vs culture": "culture",
+  "huashe: today vs planner": "planner",
+  "huashe: planner vs culture": "culture",
+  "huashe: today vs culture": "culture",
+  "shouzhu: today vs planner": "planner",
+  "shouzhu: planner vs culture": "planner",
+  "shouzhu: today vs culture": "culture",
+  "yaner: today vs planner": "planner",
+  "yaner: planner vs culture": "culture",
+  "yaner: today vs culture": "culture",
+  "hujia: today vs planner": "planner",
+  "hujia: planner vs culture": "same",
+  "hujia: today vs culture": "today",
+  "jingdi: today vs planner": "same",
+  "jingdi: planner vs culture": "same",
+  "jingdi: today vs culture": "today",
+  "nipusa: today vs planner": "planner",
+  "nipusa: planner vs culture": "same",
+  "nipusa: today vs culture": "culture",
+  "roubaozi: today vs planner": "planner",
+  "roubaozi: planner vs culture": "planner",
+  "roubaozi: today vs culture": "culture",
+  "chigua: today vs planner": "today",
+  "chigua: planner vs culture": "culture",
+  "chigua: today vs culture": "culture",
+  "tangping: today vs planner": "today",
+  "tangping: planner vs culture": "same",
+  "tangping: today vs culture": "same"
+ },
+ "facts": {
+  "saiweng": {
+   "wrong_or_invented": [
+    "“一年后” adds a specific time for the war that is not given in the facts."
+   ],
+   "facts_told": 4
+  },
+  "huashe": {
+   "wrong_or_invented": [
+    "The wine detail is misstated: the retelling says some people drink little and one drinks a lot, rather than saying the shared amount is little for everyone but enough for one person."
+   ],
+   "facts_told": 3
+  },
+  "shouzhu": {
+   "wrong_or_invented": [],
+   "facts_told": 4
+  },
+  "yaner": {
+   "wrong_or_invented": [
+    "把“太大，不能带走”说成“不能去他家”。",
+    "把锤子说成一个未具体说明的“大东西”，没有准确提到锤子。"
+   ],
+   "facts_told": 4
+  },
+  "hujia": {
+   "wrong_or_invented": [
+    "狐狸说天让她做动物的“老师”，而不是动物的首领。",
+    "动物们只是被说成去了外边，没有明确说它们逃跑。"
+   ],
+   "facts_told": 2
+  },
+  "jingdi": {
+   "wrong_or_invented": [],
+   "facts_told": 4
+  },
+  "nipusa": {
+   "wrong_or_invented": [],
+   "facts_told": 3
+  },
+  "roubaozi": {
+   "wrong_or_invented": [
+    "说那个人不喜欢狗；事实只说他想把狗赶走。"
+   ],
+   "facts_told": 2
+  },
+  "chigua": {
+   "wrong_or_invented": [
+    "“有的人只看” implies some bystanders are not eating melon, whereas the fact says the crowd watches while eating melon."
+   ],
+   "facts_told": 3
+  },
+  "tangping": {
+   "wrong_or_invented": [
+    "O texto diz que todos estavam trabalhando, mas o fato descreve todos correndo sem parar.",
+    "Chama de “livro” o texto publicado na internet e troca “deitar é justiça” por “deitar é certo”.",
+    "Diz apenas que algumas pessoas cansadas acham a ideia boa e que outras não gostam; omite que são jovens que se reconhecem nela e que os críticos a consideram irresponsável."
+   ],
+   "facts_told": 3
+  }
+ },
+ "cost": 0.03133842719999999
+}

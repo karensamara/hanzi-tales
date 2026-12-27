@@ -1,0 +1,3366 @@
+{
+ "model": "deepseek/deepseek-v4.1-flash-1214",
+ "critic": "anthropic/claude-haiku-5.5",
+ "judge": "openai/gpt-6-luna",
+ "total_cost": 0.06774896860000001,
+ "table": "| | Scenes | Pass | Leaked words | Review words used | Naturalness | Coherence | Cost per scene | Time |\n|---|---|---|---|---|---|---|---|---|\n| prompt only | 20 | 6 | 2.6% | 98% | 3.70 | 3.95 | $0.0008 | 17s |\n| + word list | 20 | 13 | 0.9% | 97% | 3.65 | 3.95 | $0.0007 | 13s |\n| + loop | 20 | 20 | 0.0% | 97% | 3.60 | 3.90 | $0.0008 | 14s |\n| + critic | 20 | 20 | 0.0% | 95% | 3.90 | 3.90 | $0.0014 | 21s |",
+ "results": [
+  {
+   "premise": "小明 finds a cat at school",
+   "versions": {
+    "prompt only": {
+     "scene": {
+      "sentences": [
+       "小明在学校看见一只小猫。",
+       "小猫很小，也很漂亮。",
+       "小猫在小明的椅子下面。",
+       "小明说：“小猫，你好！”",
+       "小猫不出来。",
+       "这个时候，老师来了。",
+       "老师看见小明，也看见小猫。",
+       "老师很高兴。",
+       "老师说：“小猫很好！”",
+       "老师的杯子里是咖啡。",
+       "小猫看咖啡，不喝咖啡。",
+       "小明也很高兴。"
+      ],
+      "choices": [
+       "小明给小猫水喝。",
+       "小明和小猫一起回家。",
+       "老师把小猫放在椅子上。"
+      ]
+     },
+     "passed": false,
+     "leaks": {
+      "下面": 1,
+      "出来": 1,
+      "一起": 1,
+      "把": 1,
+      "放": 1
+     },
+     "words": 92,
+     "leak_rate": 0.058823529411764705,
+     "new_density": 0.03529411764705882,
+     "review_used": 1.0,
+     "cost": 0.000294396,
+     "seconds": 10.954349957872182,
+     "judge": {
+      "reason": "“老师说：‘小猫很好！’”在这里听起来不太自然，老师为什么高兴也没有交代清楚。咖啡突然出现，和前面的情节联系较弱。",
+      "naturalness": 3,
+      "coherence": 3
+     }
+    },
+    "+ word list": {
+     "scene": {
+      "sentences": [
+       "今天上午，小明在学校看见一只猫。",
+       "猫很小，在椅子那儿。",
+       "小明看猫，猫也看小明。",
+       "小明很高兴。",
+       "他给猫一点儿水。",
+       "猫喝水，小明在椅子边看书。",
+       "老师来了。",
+       "老师看见猫，也很高兴。",
+       "老师问：“这是谁的猫？”",
+       "小明说：“不知道。”",
+       "老师和一些学生找猫的家人。",
+       "没有学生知道猫的家人。",
+       "小明买了一些咖啡。",
+       "大家喝了一些，猫睡在椅子上。"
+      ],
+      "choices": [
+       "猫的家人来了。",
+       "老师和小明找猫的家人。",
+       "猫在学校睡觉。"
+      ]
+     },
+     "passed": true,
+     "leaks": {},
+     "words": 103,
+     "leak_rate": 0.0,
+     "new_density": 0.010526315789473684,
+     "review_used": 1.0,
+     "cost": 0.0005824308,
+     "seconds": 11.659906834363937,
+     "judge": {
+      "reason": "“猫的家人”用来指猫的主人不太自然；最后突然写小明买咖啡，和前面的找猫没有明显联系。",
+      "naturalness": 3,
+      "coherence": 3
+     }
+    },
+    "+ loop": {
+     "scene": {
+      "sentences": [
+       "今天上午，小明在学校看见一只猫。",
+       "猫很小，在椅子那儿。",
+       "小明看猫，猫也看小明。",
+       "小明很高兴。",
+       "他给猫一点儿水。",
+       "猫喝水，小明在椅子边看书。",
+       "老师来了。",
+       "老师看见猫，也很高兴。",
+       "老师问：“这是谁的猫？”",
+       "小明说：“不知道。”",
+       "老师和一些学生找猫的家人。",
+       "没有学生知道猫的家人。",
+       "小明买了一些咖啡。",
+       "大家喝了一些，猫睡在椅子上。"
+      ],
+      "choices": [
+       "猫的家人来了。",
+       "老师和小明找猫的家人。",
+       "猫在学校睡觉。"
+      ]
+     },
+     "passed": true,
+     "leaks": {},
+     "words": 103,
+     "leak_rate": 0.0,
+     "new_density": 0.010526315789473684,
+     "review_used": 1.0,
+     "cost": 0.0005824308,
+     "seconds": 11.659906834363937,
+     "judge": {
+      "reason": "“猫的家人”用来指猫的主人不太自然；最后突然写小明买咖啡，和前面的找猫没有明显联系。",
+      "naturalness": 3,
+      "coherence": 3
+     }
+    },
+    "+ critic": {
+     "scene": {
+      "sentences": [
+       "今天上午，小明在学校看见一只猫。",
+       "猫很小，在椅子那儿。",
+       "小明看猫，猫也看小明。",
+       "小明很高兴。",
+       "他给猫一点儿水。",
+       "猫喝水，小明在椅子边看书。",
+       "老师来了。",
+       "老师看见猫，也很高兴。",
+       "老师问：“这是谁的猫？”",
+       "小明说：“不知道。”",
+       "老师和一些学生找猫的家人。",
+       "没有学生知道猫的家人。",
+       "小明买了一些水。",
+       "大家喝了一些，猫睡在椅子上。"
+      ],
+      "choices": [
+       "猫的家人来了。",
+       "老师和小明和猫的家人说话。",
+       "猫在学校睡觉。"
+      ]
+     },
+     "passed": true,
+     "leaks": {},
+     "words": 104,
+     "leak_rate": 0.0,
+     "new_density": 0.0,
+     "review_used": 1.0,
+     "cost": 0.0013650448,
+     "seconds": 19.602035543415695,
+     "judge": {
+      "reason": "“猫的家人”说法不太自然，通常会说“猫的主人”。除此之外，情节基本连贯。",
+      "naturalness": 4,
+      "coherence": 5
+     }
+    }
+   },
+   "errors": [
+    "judge prompt only: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.",
+    "judge + word list: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.",
+    "judge + loop: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.",
+    "judge + critic: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly."
+   ],
+   "rewrites": 0,
+   "issues": [
+    "Coffee appears out of nowhere and is never explained, and it makes no sense for a cat scene; change it to a drink or object that fits the story, such as 小明买了一些水.",
+    "If the cat's family has already come in line 14, looking for them no longer fits; rewrite it so they talk with the family, such as 老师和小明和猫的家人说话."
+   ],
+   "critic_effect": "same"
+  },
+  {
+   "premise": "小红 cannot find her phone at home",
+   "versions": {
+    "prompt only": {
+     "scene": {
+      "sentences": [
+       "小红在家里找她的手机。",
+       "她看桌子。",
+       "桌子上没有手机。",
+       "她看桌子下。",
+       "桌子下也没有手机。",
+       "妈妈来了。",
+       "妈妈问小红：“你在找什么？”",
+       "小红说：“我的手机不在了。”",
+       "妈妈说：“我们一起找。”",
+       "妈妈看沙发。",
+       "沙发上有一个手机。",
+       "小红看见了手机。",
+       "小红很高兴，她说：“谢谢妈妈！”"
+      ],
+      "choices": [
+       "小红打电话给朋友。",
+       "小红和妈妈坐下。",
+       "小红去学校。"
+      ]
+     },
+     "passed": false,
+     "leaks": {
+      "一起": 1
+     },
+     "words": 79,
+     "leak_rate": 0.014084507042253521,
+     "new_density": 0.028169014084507043,
+     "review_used": 1.0,
+     "cost": 0.000301997,
+     "seconds": 7.631489833816886,
+     "judge": {
+      "reason": "“她看桌子”用来表示找手机时稍显生硬；其余表达和情节都自然连贯。",
+      "naturalness": 4,
+      "coherence": 5
+     }
+    },
+    "+ word list": {
+     "scene": {
+      "sentences": [
+       "小红在家里找手机。",
+       "桌子上没有她的手机。",
+       "她问妈妈：“你看见我的手机了吗？”",
+       "妈妈说：“我没有看见。”",
+       "小红去房间里找。",
+       "房间里也没有。",
+       "她坐在椅子上想。",
+       "手机在哪儿呢？",
+       "她看桌子，也看椅子。",
+       "沙发上有一个东西。",
+       "那是什么？",
+       "小红去那儿，看见了她的手机。",
+       "她很高兴。"
+      ],
+      "choices": [
+       "一、小红给妈妈看手机。",
+       "二、小红和妈妈去书店。",
+       "三、小红在家里休息。"
+      ]
+     },
+     "passed": true,
+     "leaks": {},
+     "words": 90,
+     "leak_rate": 0.0,
+     "new_density": 0.011904761904761904,
+     "review_used": 1.0,
+     "cost": 0.000710396,
+     "seconds": 14.845901250373572,
+     "judge": {
+      "reason": "“她看桌子，也看椅子”说法稍显生硬；更严重的是，三个选项都不符合故事内容。",
+      "naturalness": 4,
+      "coherence": 2
+     }
+    },
+    "+ loop": {
+     "scene": {
+      "sentences": [
+       "小红在家里找手机。",
+       "桌子上没有她的手机。",
+       "她问妈妈：“你看见我的手机了吗？”",
+       "妈妈说：“我没有看见。”",
+       "小红去房间里找。",
+       "房间里也没有。",
+       "她坐在椅子上想。",
+       "手机在哪儿呢？",
+       "她看桌子，也看椅子。",
+       "沙发上有一个东西。",
+       "那是什么？",
+       "小红去那儿，看见了她的手机。",
+       "她很高兴。"
+      ],
+      "choices": [
+       "一、小红给妈妈看手机。",
+       "二、小红和妈妈去书店。",
+       "三、小红在家里休息。"
+      ]
+     },
+     "passed": true,
+     "leaks": {},
+     "words": 90,
+     "leak_rate": 0.0,
+     "new_density": 0.011904761904761904,
+     "review_used": 1.0,
+     "cost": 0.000710396,
+     "seconds": 14.845901250373572,
+     "judge": {
+      "reason": "“她看桌子，也看椅子”说法稍显生硬；更严重的是，三个选项都不符合故事内容。",
+      "naturalness": 4,
+      "coherence": 2
+     }
+    },
+    "+ critic": {
+     "scene": {
+      "sentences": [
+       "小红在家里找手机。",
+       "桌子上没有她的手机。",
+       "她问妈妈：“你看见我的手机了吗？”",
+       "妈妈说：“我没有看见。”",
+       "小红去房间里找。",
+       "房间里也没有。",
+       "她坐在椅子上想。",
+       "手机在哪儿呢？",
+       "她看桌子，也看椅子。",
+       "沙发上有一个东西。",
+       "那是什么？",
+       "小红去那儿，看见了她的手机。",
+       "她很高兴。"
+      ],
+      "choices": [
+       "一、小红给妈妈看手机。",
+       "二、小红和妈妈去书店。",
+       "三、小红在家里休息。"
+      ]
+     },
+     "passed": true,
+     "leaks": {},
+     "words": 90,
+     "leak_rate": 0.0,
+     "new_density": 0.011904761904761904,
+     "review_used": 1.0,
+     "cost": 0.001086596,
+     "seconds": 18.294763000216335,
+     "judge": {
+      "reason": "“她看桌子，也看椅子”说法稍显生硬；更严重的是，三个选项都不符合故事内容。",
+      "naturalness": 4,
+      "coherence": 2
+     }
+    }
+   },
+   "errors": [],
+   "rewrites": 0,
+   "issues": []
+  },
+  {
+   "premise": "Two friends order food in a small restaurant and the bill is wrong",
+   "versions": {
+    "prompt only": {
+     "scene": {
+      "sentences": [
+       "小明和小红去一个小饭店吃饭。",
+       "他们坐下。",
+       "小明说：“我想吃米饭和菜。”",
+       "小红说：“我也想吃饭。”",
+       "他们吃了饭，很高兴。",
+       "小明叫服务员。",
+       "小明说：“我们的饭多少钱？”",
+       "他说：“五十块。”",
+       "小红说：“不是，我们的米饭是十块。”",
+       "他说：“菜是二十块。”",
+       "小红说：“米饭和菜是三十块。”",
+       "他说：“对不起，不是五十块。”",
+       "小明说：“好。”",
+       "他们很高兴，走了。"
+      ],
+      "choices": [
+       "一 他们去学校。",
+       "二 他们去饭店。",
+       "三 他们回家。"
+      ]
+     },
+     "passed": false,
+     "leaks": {
+      "走": 1
+     },
+     "words": 103,
+     "leak_rate": 0.010638297872340425,
+     "new_density": 0.010638297872340425,
+     "review_used": 1.0,
+     "cost": 0.001203538,
+     "seconds": 24.296523250173777,
+     "judge": {
+      "reason": "“他说”指服务员，但指代略显含糊；服务员最后只说“不是五十块”，没有明确说正确金额，表达稍显不自然。",
+      "naturalness": 4,
+      "coherence": 4
+     }
+    },
+    "+ word list": {
+     "scene": {
+      "sentences": [
+       "小明和小红去一家小饭店吃饭。",
+       "他们坐下，看饭店里有什么菜。",
+       "小明说：我要米饭和菜。",
+       "小红说：我要面条儿和茶。",
+       "他们很高兴。",
+       "饭后，小明问：多少钱？",
+       "服务员说：三十元。",
+       "小红给钱。",
+       "小明说：不是三十元。",
+       "是二十元。",
+       "她说：对不起。",
+       "小明和小红说：没关系。"
+      ],
+      "choices": [
+       "小明和小红说：谢谢。",
+       "小明和小红回家。",
+       "小明和小红再喝茶。"
+      ]
+     },
+     "passed": true,
+     "leaks": {},
+     "words": 85,
+     "leak_rate": 0.0,
+     "new_density": 0.014285714285714285,
+     "review_used": 1.0,
+     "cost": 0.00039326,
+     "seconds": 12.54277745820582,
+     "judge": {
+      "reason": "“她说：对不起” could refer to 小红 or the 服务员, so the speaker is a little unclear. The price correction and apology otherwise make sense.",
+      "naturalness": 4,
+      "coherence": 4
+     }
+    },
+    "+ loop": {
+     "scene": {
+      "sentences": [
+       "小明和小红去一家小饭店吃饭。",
+       "他们坐下，看饭店里有什么菜。",
+       "小明说：我要米饭和菜。",
+       "小红说：我要面条儿和茶。",
+       "他们很高兴。",
+       "饭后，小明问：多少钱？",
+       "服务员说：三十元。",
+       "小红给钱。",
+       "小明说：不是三十元。",
+       "是二十元。",
+       "她说：对不起。",
+       "小明和小红说：没关系。"
+      ],
+      "choices": [
+       "小明和小红说：谢谢。",
+       "小明和小红回家。",
+       "小明和小红再喝茶。"
+      ]
+     },
+     "passed": true,
+     "leaks": {},
+     "words": 85,
+     "leak_rate": 0.0,
+     "new_density": 0.014285714285714285,
+     "review_used": 1.0,
+     "cost": 0.00039326,
+     "seconds": 12.54277745820582,
+     "judge": {
+      "reason": "“她说：对不起” could refer to 小红 or the 服务员, so the speaker is a little unclear. The price correction and apology otherwise make sense.",
+      "naturalness": 4,
+      "coherence": 4
+     }
+    },
+    "+ critic": {
+     "scene": {
+      "sentences": [
+       "小明和小红去一家小饭店吃饭。",
+       "他们坐下，看饭店里有什么菜。",
+       "小明说：我要米饭和菜。",
+       "小红说：我要面条儿和茶。",
+       "他们很高兴。",
+       "饭后，小明问：多少钱？",
+       "服务员说：三十元。",
+       "小红给钱。",
+       "小明说：不是三十元。",
+       "是二十元。",
+       "服务员说：对不起。",
+       "小明和小红说：没关系。"
+      ],
+      "choices": [
+       "小明和小红说：谢谢。",
+       "小明和小红回家。",
+       "小明和小红再喝茶。"
+      ]
+     },
+     "passed": true,
+     "leaks": {},
+     "words": 85,
+     "leak_rate": 0.0,
+     "new_density": 0.02857142857142857,
+     "review_used": 1.0,
+     "cost": 0.0012184275,
+     "seconds": 20.40028616692871,
+     "judge": {
+      "reason": "“小红给钱”在这里不太自然，通常会说“付钱”；“看饭店里有什么菜”也稍显生硬。小红付钱后，小明才指出价钱不对，但没有交代如何处理多付的钱，衔接略有缺口。",
+      "naturalness": 3,
+      "coherence": 4
+     }
+    }
+   },
+   "errors": [
+    "word list: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.",
+    "judge prompt only: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.",
+    "judge + word list: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.",
+    "judge + loop: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.",
+    "judge + critic: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly."
+   ],
+   "rewrites": 0,
+   "issues": [
+    "It is unclear who 她 is, since both 小红 and the 服务员 could fit; rewrite with the name, for example 服务员说：对不起。"
+   ],
+   "critic_effect": "better"
+  },
+  {
+   "premise": "小李 feels sick and goes to the hospital",
+   "versions": {
+    "prompt only": {
+     "scene": {
+      "sentences": [
+       "今天小李不太好。",
+       "他去医院。",
+       "医院里，小李看见一个医生。",
+       "医生说：“你坐。”",
+       "小李坐下。",
+       "医生说：“你怎么了？”",
+       "小李说：“我很冷。”",
+       "医生说：“你喝水，吃药。”",
+       "小李说：“好。”",
+       "医生说：“你回家睡觉。”",
+       "小李说：“谢谢医生。”",
+       "小李回家睡觉。"
+      ],
+      "choices": [
+       "小李现在做什么？",
+       "一、睡觉",
+       "二、喝水",
+       "三、去医院"
+      ]
+     },
+     "passed": true,
+     "leaks": {},
+     "words": 68,
+     "leak_rate": 0.0,
+     "new_density": 0.016666666666666666,
+     "review_used": 1.0,
+     "cost": 0.00068326,
+     "seconds": 15.822591417003423,
+     "judge": {
+      "reason": "“今天小李不太好”说法不自然；医生接连用“你坐”“你喝水，吃药”“你回家睡觉”发指令，也显得生硬。情节清楚，最后一句与选项“一、睡觉”对应。",
+      "naturalness": 3,
+      "coherence": 5
+     }
+    },
+    "+ word list": {
+     "scene": {
+      "sentences": [
+       "小李今天生病了。",
+       "他去医院看病。",
+       "医生问：“你怎么了？”",
+       "小李说：“我有点儿冷，想睡觉。”",
+       "医生说：“你要多喝水。”",
+       "医生叫小李喝水。",
+       "小李喝了水。",
+       "医生问：“你吃药了吗？”",
+       "小李说：“没有。”",
+       "医生说：“你回家休息吧。”",
+       "小李说：“好，谢谢医生。”",
+       "小李回家睡觉了。"
+      ],
+      "choices": [
+       "一 小李喝水，在家休息",
+       "二 小李去上班",
+       "三 小李去超市买东西"
+      ]
+     },
+     "passed": true,
+     "leaks": {},
+     "words": 80,
+     "leak_rate": 0.0,
+     "new_density": 0.014285714285714285,
+     "review_used": 1.0,
+     "cost": 0.00051004,
+     "seconds": 10.637545583304018,
+     "judge": {
+      "reason": "“医生说你要多喝水”后又说“医生叫小李喝水”，意思重复，但不影响情节理解。",
+      "naturalness": 4,
+      "coherence": 5
+     }
+    },
+    "+ loop": {
+     "scene": {
+      "sentences": [
+       "小李今天生病了。",
+       "他去医院看病。",
+       "医生问：“你怎么了？”",
+       "小李说：“我有点儿冷，想睡觉。”",
+       "医生说：“你要多喝水。”",
+       "医生叫小李喝水。",
+       "小李喝了水。",
+       "医生问：“你吃药了吗？”",
+       "小李说：“没有。”",
+       "医生说：“你回家休息吧。”",
+       "小李说：“好，谢谢医生。”",
+       "小李回家睡觉了。"
+      ],
+      "choices": [
+       "一 小李喝水，在家休息",
+       "二 小李去上班",
+       "三 小李去超市买东西"
+      ]
+     },
+     "passed": true,
+     "leaks": {},
+     "words": 80,
+     "leak_rate": 0.0,
+     "new_density": 0.014285714285714285,
+     "review_used": 1.0,
+     "cost": 0.00051004,
+     "seconds": 10.637545583304018,
+     "judge": {
+      "reason": "“医生说你要多喝水”后又说“医生叫小李喝水”，意思重复，但不影响情节理解。",
+      "naturalness": 4,
+      "coherence": 5
+     }
+    },
+    "+ critic": {
+     "scene": {
+      "sentences": [
+       "小李今天生病了。",
+       "他去医院看病。",
+       "医生问：“你怎么了？”",
+       "小李说：“我有点儿冷，想睡觉。”",
+       "医生说：“你要多喝水。”",
+       "医生叫小李喝水。",
+       "小李喝了水。",
+       "医生问：“你吃药了吗？”",
+       "小李说：“没有。”",
+       "医生说：“你回家休息吧。”",
+       "小李说：“好，谢谢医生。”",
+       "小李回家睡觉了。"
+      ],
+      "choices": [
+       "一 小李喝水，在家休息",
+       "二 小李回家睡觉",
+       "三 小李在家看书"
+      ]
+     },
+     "passed": true,
+     "leaks": {},
+     "words": 81,
+     "leak_rate": 0.0,
+     "new_density": 0.014084507042253521,
+     "review_used": 1.0,
+     "cost": 0.0010445308,
+     "seconds": 17.23622287530452,
+     "judge": {
+      "reason": "故事本身自然、连贯。选择一和选择二都符合故事内容，答案不够明确。",
+      "naturalness": 5,
+      "coherence": 4
+     }
+    }
+   },
+   "errors": [
+    "word list: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.",
+    "judge prompt only: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.",
+    "judge + word list: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.",
+    "judge + loop: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.",
+    "judge + critic: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly."
+   ],
+   "rewrites": 0,
+   "issues": [
+    "He is sick and the doctor just told him to go home and rest, so going to work does not fit how the scene ends; change the choice to something that fits a sick person resting at home.",
+    "Going shopping does not fit a sick man whom the doctor just told to rest at home; change the choice to something that fits resting."
+   ],
+   "critic_effect": "same"
+  },
+  {
+   "premise": "A stranger leaves a box in front of 小明's door at night",
+   "versions": {
+    "prompt only": {
+     "scene": {
+      "sentences": [
+       "晚上，小明在家。",
+       "小明听。",
+       "有人来了。",
+       "小明看。",
+       "一个不认识的人来了。",
+       "那个人没有说。",
+       "他有一个大东西。",
+       "大东西在小明的门前面。",
+       "那个人不在这儿了。",
+       "小明想：这是什么？",
+       "小明不知道这是谁的东西。",
+       "小明没有说话。"
+      ],
+      "choices": [
+       "小明做什么？",
+       "一 小明看那个大东西。",
+       "二 小明去那个人的家。",
+       "三 小明打电话。"
+      ]
+     },
+     "passed": false,
+     "leaks": {
+      "前面": 1
+     },
+     "words": 82,
+     "leak_rate": 0.014084507042253521,
+     "new_density": 0.014084507042253521,
+     "review_used": 1.0,
+     "cost": 0.00219235,
+     "seconds": 23.13967820815742,
+     "judge": {
+      "reason": "“小明听”“小明看”单独这样说不太自然；“他有一个大东西”也不太像是在说那人把东西放在门前。情节基本连贯，但小明并不知道那个人是谁，选项里的“去那个人的家”缺少依据。",
+      "naturalness": 3,
+      "coherence": 4
+     }
+    },
+    "+ word list": {
+     "scene": {
+      "sentences": [
+       "晚上，小明在家看书。",
+       "外边很冷。",
+       "小明听见外边有人说话。",
+       "他想：外边是谁？",
+       "他到门边。",
+       "外边没有人。",
+       "外边有一个东西。",
+       "它很大。",
+       "小明不知道那是什么。",
+       "他给朋友打电话。",
+       "朋友说：不要开它。",
+       "小明想：这个东西是谁的？",
+       "他还要再看。"
+      ],
+      "choices": [
+       "一、小明不开它，明天再问朋友。",
+       "二、小明开它，看看是什么。",
+       "三、小明给先生打电话。"
+      ]
+     },
+     "passed": true,
+     "leaks": {},
+     "words": 85,
+     "leak_rate": 0.0,
+     "new_density": 0.01282051282051282,
+     "review_used": 1.0,
+     "cost": 0.000686036,
+     "seconds": 14.390974416863173,
+     "judge": {
+      "reason": "“他还要再看”说法不自然；“他到门边”也有些生硬。朋友突然说“不要开它”，虽然略显跳跃，但仍能理解。",
+      "naturalness": 3,
+      "coherence": 4
+     }
+    },
+    "+ loop": {
+     "scene": {
+      "sentences": [
+       "晚上，小明在家看书。",
+       "外边很冷。",
+       "小明听见外边有人说话。",
+       "他想：外边是谁？",
+       "他到门边。",
+       "外边没有人。",
+       "外边有一个东西。",
+       "它很大。",
+       "小明不知道那是什么。",
+       "他给朋友打电话。",
+       "朋友说：不要开它。",
+       "小明想：这个东西是谁的？",
+       "他还要再看。"
+      ],
+      "choices": [
+       "一、小明不开它，明天再问朋友。",
+       "二、小明开它，看看是什么。",
+       "三、小明给先生打电话。"
+      ]
+     },
+     "passed": true,
+     "leaks": {},
+     "words": 85,
+     "leak_rate": 0.0,
+     "new_density": 0.01282051282051282,
+     "review_used": 1.0,
+     "cost": 0.000686036,
+     "seconds": 14.390974416863173,
+     "judge": {
+      "reason": "“他还要再看”说法不自然；“他到门边”也有些生硬。朋友突然说“不要开它”，虽然略显跳跃，但仍能理解。",
+      "naturalness": 3,
+      "coherence": 4
+     }
+    },
+    "+ critic": {
+     "scene": {
+      "sentences": [
+       "晚上，小明在家看书。",
+       "外边很冷。",
+       "小明听见外边有人说话。",
+       "他想：外边是谁？",
+       "他到门边。",
+       "外边没有人。",
+       "外边有一个东西。",
+       "它很大。",
+       "小明不知道那是什么。",
+       "他给朋友打电话。",
+       "朋友说：不要开它。",
+       "小明想：这个东西是谁的？",
+       "他还要再看。"
+      ],
+      "choices": [
+       "一、小明不开它，明天再问朋友。",
+       "二、小明开它，看看是什么。",
+       "三、小明给老师打电话。"
+      ]
+     },
+     "passed": true,
+     "leaks": {},
+     "words": 85,
+     "leak_rate": 0.0,
+     "new_density": 0.01282051282051282,
+     "review_used": 1.0,
+     "cost": 0.0012803659999999998,
+     "seconds": 20.91491141775623,
+     "judge": {
+      "reason": "“不要开它”把外面的东西当成可以打开的物品，但前文没有说明它是什么；“他还要再看”也和朋友的提醒之间缺少交代。",
+      "naturalness": 4,
+      "coherence": 3
+     }
+    }
+   },
+   "errors": [
+    "word list: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.",
+    "judge prompt only: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.",
+    "judge + word list: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.",
+    "judge + loop: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.",
+    "judge + critic: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly."
+   ],
+   "rewrites": 0,
+   "issues": [
+    "先生 appears for the first time with no explanation of who he is, so the reader cannot tell who Xiaoming would call; rewrite as 朋友 or 老师 or introduce 先生 earlier."
+   ],
+   "critic_effect": "better"
+  },
+  {
+   "premise": "小红 takes the wrong train and arrives in an unknown city",
+   "versions": {
+    "prompt only": {
+     "scene": {
+      "sentences": [
+       "小红买票。",
+       "她坐火车去北京。",
+       "她坐的火车不去北京。",
+       "火车开了。",
+       "小红不高兴。",
+       "火车不开了。",
+       "小红下车。",
+       "这是哪里？",
+       "这儿没有她的朋友。",
+       "小红给朋友打电话。",
+       "朋友说：“你在哪里？”"
+      ],
+      "choices": [
+       "一 小红问一个人：“这是哪里？”",
+       "二 小红坐火车回北京。",
+       "三 小红在这儿住。"
+      ]
+     },
+     "passed": false,
+     "leaks": {
+      "北京": 3
+     },
+     "words": 65,
+     "leak_rate": 0.05172413793103448,
+     "new_density": 0.017241379310344827,
+     "review_used": 1.0,
+     "cost": 0.00140112,
+     "seconds": 24.012395957950503,
+     "judge": {
+      "reason": "小红坐错了火车的情节清楚，但火车为什么停下来没有交代，随后她下车的原因也稍显突然。",
+      "naturalness": 5,
+      "coherence": 4
+     }
+    },
+    "+ word list": {
+     "scene": {
+      "sentences": [
+       "火车到了。",
+       "小红下车。",
+       "外边在下雨。",
+       "这是哪里？",
+       "小红看票上的字。",
+       "她不认识这些字。",
+       "她的朋友不在这里。",
+       "小红没有看见朋友。",
+       "她想给朋友打电话。",
+       "朋友的手机没有开。",
+       "朋友没有听见。",
+       "天晚了。",
+       "小红去哪儿住呢？",
+       "小红想找饭店。"
+      ],
+      "choices": [
+       "小红再给朋友打电话。",
+       "小红问一个先生这是哪里。",
+       "小红找一个饭店住一晚。"
+      ]
+     },
+     "passed": true,
+     "leaks": {},
+     "words": 79,
+     "leak_rate": 0.0,
+     "new_density": 0.014084507042253521,
+     "review_used": 1.0,
+     "cost": 0.00090735,
+     "seconds": 15.207520124968141,
+     "judge": {
+      "reason": "“找饭店住一晚”用词不够自然，饭店通常指餐馆，住一晚更常说“找旅馆”或“找宾馆”。其余情节连贯。",
+      "naturalness": 4,
+      "coherence": 5
+     }
+    },
+    "+ loop": {
+     "scene": {
+      "sentences": [
+       "火车到了。",
+       "小红下车。",
+       "外边在下雨。",
+       "这是哪里？",
+       "小红看票上的字。",
+       "她不认识这些字。",
+       "她的朋友不在这里。",
+       "小红没有看见朋友。",
+       "她想给朋友打电话。",
+       "朋友的手机没有开。",
+       "朋友没有听见。",
+       "天晚了。",
+       "小红去哪儿住呢？",
+       "小红想找饭店。"
+      ],
+      "choices": [
+       "小红再给朋友打电话。",
+       "小红问一个先生这是哪里。",
+       "小红找一个饭店住一晚。"
+      ]
+     },
+     "passed": true,
+     "leaks": {},
+     "words": 79,
+     "leak_rate": 0.0,
+     "new_density": 0.014084507042253521,
+     "review_used": 1.0,
+     "cost": 0.00090735,
+     "seconds": 15.207520124968141,
+     "judge": {
+      "reason": "“找饭店住一晚”用词不够自然，饭店通常指餐馆，住一晚更常说“找旅馆”或“找宾馆”。其余情节连贯。",
+      "naturalness": 4,
+      "coherence": 5
+     }
+    },
+    "+ critic": {
+     "scene": {
+      "sentences": [
+       "火车到了。",
+       "小红下车。",
+       "外边在下雨。",
+       "这是哪里？",
+       "小红看票上的字。",
+       "她不认识这些字。",
+       "她的朋友不在这里。",
+       "小红没有看见朋友。",
+       "她想给朋友打电话。",
+       "朋友的手机没有开。",
+       "朋友没有听见。",
+       "天晚了。",
+       "小红去哪儿住呢？",
+       "小红想找饭店。"
+      ],
+      "choices": [
+       "小红再给朋友打电话。",
+       "小红问一个先生这是哪里。",
+       "小红找一个饭店住一晚。"
+      ]
+     },
+     "passed": true,
+     "leaks": {},
+     "words": 79,
+     "leak_rate": 0.0,
+     "new_density": 0.014084507042253521,
+     "review_used": 1.0,
+     "cost": 0.0012469500000000001,
+     "seconds": 19.12092245835811,
+     "judge": {
+      "reason": "“找饭店住一晚”用词不够自然，饭店通常指餐馆，住一晚更常说“找旅馆”或“找宾馆”。其余情节连贯。",
+      "naturalness": 4,
+      "coherence": 5
+     }
+    }
+   },
+   "errors": [
+    "judge + word list: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.",
+    "judge + loop: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.",
+    "judge + critic: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly."
+   ],
+   "rewrites": 0,
+   "issues": []
+  },
+  {
+   "premise": "It rains and 小李 has no umbrella; someone shares one",
+   "versions": {
+    "prompt only": {
+     "scene": {
+      "sentences": [
+       "今天下雨了。",
+       "小李没有伞。",
+       "小李想回家。",
+       "他站在商店里。",
+       "他看见一个人。",
+       "那个人来了。",
+       "那个人说：“你好。”",
+       "小李说：“你好。”",
+       "那个人说：“我认识你。”",
+       "小李说：“谢谢。”",
+       "那个人说：“我有，我们一起走。”",
+       "小李说：“好。”",
+       "他们一起走。",
+       "小李说：“谢谢。”"
+      ],
+      "choices": [
+       "一、小李和那个人一起走。",
+       "二、小李说：“我不认识你。”",
+       "三、小李回家。"
+      ]
+     },
+     "passed": false,
+     "leaks": {
+      "站": 1,
+      "一起": 3,
+      "走": 3
+     },
+     "words": 82,
+     "leak_rate": 0.0958904109589041,
+     "new_density": 0.0136986301369863,
+     "review_used": 1.0,
+     "cost": 0.000280552,
+     "seconds": 11.427095666062087,
+     "judge": {
+      "reason": "“那个人来了”重复且不自然；小李听到“我认识你”后说“谢谢”，回应不太合适。“我有”也没有明确说有伞。",
+      "naturalness": 3,
+      "coherence": 4
+     }
+    },
+    "+ word list": {
+     "scene": {
+      "sentences": [
+       "上午下雨了。",
+       "小李在学校外边。",
+       "小李没有伞。",
+       "天很冷。",
+       "小李想回家。",
+       "一个女士问：你要去哪儿？",
+       "小李说：我想回家。",
+       "女士说：我有。你和我去那边吧。",
+       "小李说：谢谢。",
+       "小李说：我不认识你。",
+       "女士说：我是老师。",
+       "小李说：我知道。",
+       "他们两个人去小李的家。",
+       "小李到家了。"
+      ],
+      "choices": [
+       "一 小李请女士喝茶。",
+       "二 小李和女士说话。",
+       "三 小李去超市买水果。"
+      ]
+     },
+     "passed": true,
+     "leaks": {},
+     "words": 88,
+     "leak_rate": 0.0,
+     "new_density": 0.013157894736842105,
+     "review_used": 1.0,
+     "cost": 0.00049836,
+     "seconds": 10.191360124852508,
+     "judge": {
+      "reason": "“我有”没有说清楚有什么，“你和我去那边吧”也不太自然。女士说要去“那边”，后面却直接到了小李家，过渡略显突然。",
+      "naturalness": 3,
+      "coherence": 4
+     }
+    },
+    "+ loop": {
+     "scene": {
+      "sentences": [
+       "上午下雨了。",
+       "小李在学校外边。",
+       "小李没有伞。",
+       "天很冷。",
+       "小李想回家。",
+       "一个女士问：你要去哪儿？",
+       "小李说：我想回家。",
+       "女士说：我有。你和我去那边吧。",
+       "小李说：谢谢。",
+       "小李说：我不认识你。",
+       "女士说：我是老师。",
+       "小李说：我知道。",
+       "他们两个人去小李的家。",
+       "小李到家了。"
+      ],
+      "choices": [
+       "一 小李请女士喝茶。",
+       "二 小李和女士说话。",
+       "三 小李去超市买水果。"
+      ]
+     },
+     "passed": true,
+     "leaks": {},
+     "words": 88,
+     "leak_rate": 0.0,
+     "new_density": 0.013157894736842105,
+     "review_used": 1.0,
+     "cost": 0.00049836,
+     "seconds": 10.191360124852508,
+     "judge": {
+      "reason": "“我有”没有说清楚有什么，“你和我去那边吧”也不太自然。女士说要去“那边”，后面却直接到了小李家，过渡略显突然。",
+      "naturalness": 3,
+      "coherence": 4
+     }
+    },
+    "+ critic": {
+     "scene": {
+      "sentences": [
+       "上午下雨了。",
+       "小李在学校外边。",
+       "小李没有伞。",
+       "天很冷。",
+       "小李想回家。",
+       "一个女士问：你要去哪儿？",
+       "小李说：我想回家。",
+       "女士说：我有伞。你和我去那边吧。",
+       "小李说：谢谢。",
+       "小李说：我不认识你。",
+       "女士说：我是老师。",
+       "小李说：老师好。",
+       "他们两个人去小李的家。",
+       "小李到家了。"
+      ],
+      "choices": [
+       "一 小李请女士喝茶。",
+       "二 小李和女士说话。",
+       "三 小李去超市买水果。"
+      ]
+     },
+     "passed": true,
+     "leaks": {},
+     "words": 89,
+     "leak_rate": 0.0,
+     "new_density": 0.025974025974025976,
+     "review_used": 1.0,
+     "cost": 0.001305696,
+     "seconds": 18.28461462445557,
+     "judge": {
+      "reason": "“你和我去那边吧”没有说明“那边”是哪儿，后面却直接说两人去了小李家，衔接不够清楚。整体能看懂，但小李很快就相信陌生女士的转折也稍显突然。",
+      "naturalness": 4,
+      "coherence": 3
+     }
+    }
+   },
+   "errors": [
+    "judge prompt only: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.",
+    "judge + word list: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.",
+    "judge + loop: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.",
+    "judge + critic: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly."
+   ],
+   "rewrites": 0,
+   "issues": [
+    "\"我有\" answers a question nobody asked, since line 5 asks where he is going; rewrite as \"我有伞。\" so the reader knows what she has.",
+    "Xiao Li says he knows she is a teacher right after saying he does not know her in line 9, which clashes; rewrite it so he doesn't claim to know her, e.g. \"我知道你是老师。\" only if the story has shown he knows her, otherwise remove it."
+   ],
+   "critic_effect": "better"
+  },
+  {
+   "premise": "小明 is nervous before his first day at a new job",
+   "versions": {
+    "prompt only": {
+     "scene": {
+      "sentences": [
+       "今天是小明第一天工作。",
+       "早上，小明吃了一点儿东西。",
+       "他的新衣服很好看。",
+       "小明很紧张。",
+       "妈妈说：“没关系。”",
+       "妈妈问：“你的新工作好吗？”",
+       "小明说：“我不知道。”",
+       "上午，小明去了那儿。",
+       "一个人问他：“你叫什么名字？”",
+       "小明说：“我叫小明。”",
+       "那个人说：“很高兴认识你！”",
+       "小明说：“谢谢！”",
+       "现在，小明想工作了。"
+      ],
+      "choices": [
+       "小明去工作。",
+       "小明回家。",
+       "小明问那个人叫什么名字。"
+      ]
+     },
+     "passed": false,
+     "leaks": {
+      "第一": 1
+     },
+     "words": 86,
+     "leak_rate": 0.013513513513513514,
+     "new_density": 0.013513513513513514,
+     "review_used": 1.0,
+     "cost": 0.00061545,
+     "seconds": 15.601694040931761,
+     "judge": {
+      "reason": "“很高兴认识你”后回答“谢谢”有些不自然；妈妈在他开始工作前问新工作好不好，也略显奇怪。整体情节仍然容易理解。",
+      "naturalness": 3,
+      "coherence": 4
+     }
+    },
+    "+ word list": {
+     "scene": {
+      "sentences": [
+       "今天是小明第一天在新公司上班。",
+       "小明很早起床了。",
+       "他穿衣服，吃早饭。",
+       "妈妈给他一个包子，一个鸡蛋。",
+       "外边有点儿冷。",
+       "小明坐出租车去公司。",
+       "小明在车上很紧张。",
+       "到了公司，他看见很多人。",
+       "他不知道说些什么。",
+       "一个女士问他：“你叫什么名字？”",
+       "小明说：“我叫小明。”",
+       "女士说：“你的工作在这儿。”",
+       "小明说：“谢谢。”",
+       "大家来和小明说话。"
+      ],
+      "choices": [
+       "小明和大家说话。",
+       "小明坐下休息。",
+       "小明去喝水。"
+      ]
+     },
+     "passed": false,
+     "leaks": {
+      "第一": 1,
+      "车上": 1
+     },
+     "words": 96,
+     "leak_rate": 0.023529411764705882,
+     "new_density": 0.011764705882352941,
+     "review_used": 1.0,
+     "cost": 0.000682386,
+     "seconds": 11.121757917106152,
+     "judge": {
+      "reason": "“你的工作在这儿”说法不太自然，通常会说“你的工位在这儿”或“你在这儿工作”。其余情节连贯。",
+      "naturalness": 4,
+      "coherence": 5
+     }
+    },
+    "+ loop": {
+     "scene": {
+      "sentences": [
+       "今天小明在新公司上班。",
+       "小明很早起床了。",
+       "他穿衣服，吃早饭。",
+       "妈妈给他一个包子，一个鸡蛋。",
+       "外边有点儿冷。",
+       "小明坐出租车去公司。",
+       "小明很紧张。",
+       "到了公司，他看见很多人。",
+       "他不知道说些什么。",
+       "一个女士问他：“你叫什么名字？”",
+       "小明说：“我叫小明。”",
+       "女士说：“你的工作在这儿。”",
+       "小明说：“谢谢。”",
+       "大家来和小明说话。"
+      ],
+      "choices": [
+       "小明和大家说话。",
+       "小明坐下休息。",
+       "小明去喝水。"
+      ]
+     },
+     "passed": true,
+     "leaks": {},
+     "words": 91,
+     "leak_rate": 0.0,
+     "new_density": 0.0125,
+     "review_used": 1.0,
+     "cost": 0.000822486,
+     "seconds": 12.736108374781907,
+     "judge": {
+      "reason": "“你的工作在这儿”说法不太自然，像是想说“你的座位在这儿”或“你在这儿工作”。情节整体连贯，读者的选择也符合场景。",
+      "naturalness": 4,
+      "coherence": 5
+     }
+    },
+    "+ critic": {
+     "scene": {
+      "sentences": [
+       "今天小明在新公司上班。",
+       "小明很早起床了。",
+       "他穿衣服，吃早饭。",
+       "妈妈给他一个包子，一个鸡蛋。",
+       "外边有点儿冷。",
+       "小明坐出租车去公司。",
+       "小明很紧张。",
+       "到了公司，他看见很多人。",
+       "他不知道说些什么。",
+       "一个女士问他：“你叫什么名字？”",
+       "小明说：“我叫小明。”",
+       "女士说：“你的工作在这儿。”",
+       "小明说：“谢谢。”",
+       "大家来和小明说话。"
+      ],
+      "choices": [
+       "小明和大家说话。",
+       "小明坐下休息。",
+       "小明去喝水。"
+      ]
+     },
+     "passed": true,
+     "leaks": {},
+     "words": 91,
+     "leak_rate": 0.0,
+     "new_density": 0.0125,
+     "review_used": 1.0,
+     "cost": 0.001224486,
+     "seconds": 16.396473999600857,
+     "judge": {
+      "reason": "“你的工作在这儿”说法不太自然，像是想说“你的座位在这儿”或“你在这儿工作”。情节整体连贯，读者的选择也符合场景。",
+      "naturalness": 4,
+      "coherence": 5
+     }
+    }
+   },
+   "errors": [
+    "judge + word list: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.",
+    "judge + loop: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.",
+    "judge + critic: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly."
+   ],
+   "rewrites": 1,
+   "issues": []
+  },
+  {
+   "premise": "A grandmother teaches 小红 how to cook a dish",
+   "versions": {
+    "prompt only": {
+     "scene": {
+      "sentences": [
+       "今天下午，小红在家里。",
+       "奶奶也在家里。",
+       "奶奶说：“小红，今天我们做菜，好吗？”",
+       "小红很高兴，说：“好！”",
+       "奶奶和小红在桌子前面。",
+       "桌子上有很多菜。",
+       "小红说：“奶奶，我要学习做菜。”",
+       "奶奶说：“好，你看我。”",
+       "奶奶做菜，小红看。",
+       "小红也做菜。",
+       "菜做好了。",
+       "小红吃了一点儿菜。",
+       "小红说：“我很喜欢这个菜。谢谢奶奶！”",
+       "奶奶很高兴。"
+      ],
+      "choices": [
+       "小红说：“奶奶，明天我们也做菜，好吗？”",
+       "小红说：“奶奶，我要学习做米饭。”",
+       "小红和奶奶一起吃菜。"
+      ]
+     },
+     "passed": false,
+     "leaks": {
+      "前面": 1,
+      "一起": 1
+     },
+     "words": 106,
+     "leak_rate": 0.02127659574468085,
+     "new_density": 0.11702127659574468,
+     "review_used": 1.0,
+     "cost": 0.0004065936,
+     "seconds": 9.589384499937296,
+     "judge": {
+      "reason": "“奶奶和小红在桌子前面”略显生硬，更自然的说法是“在桌子旁边”。情节整体连贯。",
+      "naturalness": 4,
+      "coherence": 5
+     }
+    },
+    "+ word list": {
+     "scene": {
+      "sentences": [
+       "小红去奶奶家。",
+       "她在做饭。",
+       "小红说：“我想学习做饭。”",
+       "她说：“好，你来看。”",
+       "她在做菜。",
+       "小红看见一些菜和鸡蛋。",
+       "她说：“我们要做鸡蛋和菜。”",
+       "小红问：“要多少鸡蛋？”",
+       "她说：“两个鸡蛋，一点儿菜。”",
+       "小红学习做菜。",
+       "午饭好了。",
+       "小红吃菜。",
+       "她说：“真好吃！”",
+       "小红很高兴。"
+      ],
+      "choices": [
+       "小红想再做饭。",
+       "小红去超市买菜。",
+       "小红给朋友打电话。"
+      ]
+     },
+     "passed": true,
+     "leaks": {},
+     "words": 79,
+     "leak_rate": 0.0,
+     "new_density": 0.014492753623188406,
+     "review_used": 1.0,
+     "cost": 0.0006796,
+     "seconds": 6.333348083309829,
+     "judge": {
+      "reason": "“小红学习做菜”稍显生硬，更自然的说法是“小红学做菜”。除此之外，情节连贯易懂。",
+      "naturalness": 4,
+      "coherence": 5
+     }
+    },
+    "+ loop": {
+     "scene": {
+      "sentences": [
+       "小红去奶奶家。",
+       "她在做饭。",
+       "小红说：“我想学习做饭。”",
+       "她说：“好，你来看。”",
+       "她在做菜。",
+       "小红看见一些菜和鸡蛋。",
+       "她说：“我们要做鸡蛋和菜。”",
+       "小红问：“要多少鸡蛋？”",
+       "她说：“两个鸡蛋，一点儿菜。”",
+       "小红学习做菜。",
+       "午饭好了。",
+       "小红吃菜。",
+       "她说：“真好吃！”",
+       "小红很高兴。"
+      ],
+      "choices": [
+       "小红想再做饭。",
+       "小红去超市买菜。",
+       "小红给朋友打电话。"
+      ]
+     },
+     "passed": true,
+     "leaks": {},
+     "words": 79,
+     "leak_rate": 0.0,
+     "new_density": 0.014492753623188406,
+     "review_used": 1.0,
+     "cost": 0.0006796,
+     "seconds": 6.333348083309829,
+     "judge": {
+      "reason": "“小红学习做菜”稍显生硬，更自然的说法是“小红学做菜”。除此之外，情节连贯易懂。",
+      "naturalness": 4,
+      "coherence": 5
+     }
+    },
+    "+ critic": {
+     "scene": {
+      "sentences": [
+       "小红去奶奶家。",
+       "她在做饭。",
+       "小红说：“我想学习做饭。”",
+       "她说：“好，你来看。”",
+       "她在做菜。",
+       "小红看见一些菜和鸡蛋。",
+       "她说：“我们要做鸡蛋和菜。”",
+       "小红问：“要多少鸡蛋？”",
+       "她说：“两个鸡蛋，一点儿菜。”",
+       "小红学习做菜。",
+       "午饭好了。",
+       "小红吃菜。",
+       "奶奶说：“真好吃！”",
+       "小红很高兴。"
+      ],
+      "choices": [
+       "小红想再做饭。",
+       "小红去超市买菜。",
+       "小红给朋友打电话。"
+      ]
+     },
+     "passed": true,
+     "leaks": {},
+     "words": 79,
+     "leak_rate": 0.0,
+     "new_density": 0.028985507246376812,
+     "review_used": 1.0,
+     "cost": 0.0013635199999999998,
+     "seconds": 14.272064791060984,
+     "judge": {
+      "reason": "“做鸡蛋和菜”说法稍显生硬，更自然的说法是“做鸡蛋和青菜”或“炒鸡蛋、做青菜”。其余情节基本连贯，但“她”指奶奶还是小红有些含糊。",
+      "naturalness": 4,
+      "coherence": 4
+     }
+    }
+   },
+   "errors": [
+    "judge + word list: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.",
+    "judge + loop: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.",
+    "judge + critic: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly."
+   ],
+   "rewrites": 0,
+   "issues": [
+    "It is unclear who says 真好吃, since 她 could mean 小红 or 奶奶; change the line to 奶奶说：“真好吃！”"
+   ],
+   "critic_effect": "same"
+  },
+  {
+   "premise": "小李 secretly likes a classmate and wants to speak to them",
+   "versions": {
+    "prompt only": {
+     "scene": {
+      "sentences": [
+       "小李和小雨是同学。",
+       "小李喜欢小雨。",
+       "今天下午，小李在学校看见小雨。",
+       "小雨在看书。",
+       "小李想和小雨说“你好”。",
+       "小李说：“小雨，你好。”",
+       "小雨说：“你好。”",
+       "小李很高兴。",
+       "小李说：“我们一起看书，好吗？”",
+       "小雨说：“好。”",
+       "他们看书。",
+       "小李说：“再见。”",
+       "小雨说：“再见。”"
+      ],
+      "choices": [
+       "一、他们看书。",
+       "二、他们回家。",
+       "三、他们去商店。"
+      ]
+     },
+     "passed": true,
+     "leaks": {},
+     "words": 70,
+     "leak_rate": 0.0,
+     "new_density": 0.018867924528301886,
+     "review_used": 1.0,
+     "cost": 0.001435325,
+     "seconds": 14.678553458768874,
+     "judge": {
+      "reason": "没有明显问题，句子自然，情节连贯。",
+      "naturalness": 5,
+      "coherence": 5
+     }
+    },
+    "+ word list": {
+     "scene": {
+      "sentences": [
+       "小李喜欢一个同学。",
+       "她叫小雨。",
+       "今天上午上课的时候，小李看见小雨。",
+       "她坐在前边。",
+       "小李觉得她很好看。",
+       "下课了。",
+       "小李想和她说话。",
+       "他不知道怎么说。",
+       "他去找小雨。",
+       "他说：小雨，你下午去哪儿？",
+       "小雨说：我去书店买书。",
+       "小李说：我也去。",
+       "我们一起去吧。"
+      ],
+      "choices": [
+       "一 小雨说：好。",
+       "二 小雨说：我下午不去。",
+       "三 小雨不说话。"
+      ]
+     },
+     "passed": false,
+     "leaks": {
+      "前边": 1
+     },
+     "words": 79,
+     "leak_rate": 0.015151515151515152,
+     "new_density": 0.015151515151515152,
+     "review_used": 1.0,
+     "cost": 0.00036656,
+     "seconds": 6.8966424581594765,
+     "judge": {
+      "reason": "“我也去。我们一起去吧”意思稍有重复，但整体表达自然。情节前后连贯，没有明显矛盾。",
+      "naturalness": 4,
+      "coherence": 5
+     }
+    },
+    "+ loop": {
+     "scene": {
+      "sentences": [
+       "小李喜欢一个同学。",
+       "她叫小雨。",
+       "今天上午上课的时候，小李看见小雨。",
+       "她坐在桌子前。",
+       "小李觉得她很好看。",
+       "下课了。",
+       "小李想和她说话。",
+       "他不知道怎么说。",
+       "他去找小雨。",
+       "他说：小雨，你下午去哪儿？",
+       "小雨说：我去书店买书。",
+       "小李说：我也去。",
+       "我们一起去吧。"
+      ],
+      "choices": [
+       "一 小雨说：好。",
+       "二 小雨说：我下午不去。",
+       "三 小雨不说话。"
+      ]
+     },
+     "passed": true,
+     "leaks": {},
+     "words": 80,
+     "leak_rate": 0.0,
+     "new_density": 0.014925373134328358,
+     "review_used": 1.0,
+     "cost": 0.000654787,
+     "seconds": 10.303587791509926,
+     "judge": {
+      "reason": "“我下午不去”与小雨刚说要去书店的计划有些矛盾，但作为拒绝小李邀请的回答仍说得通。",
+      "naturalness": 5,
+      "coherence": 4
+     }
+    },
+    "+ critic": {
+     "scene": {
+      "sentences": [
+       "小李喜欢一个同学。",
+       "她叫小雨。",
+       "今天上午上课的时候，小李看见小雨。",
+       "她坐在桌子前。",
+       "小李觉得她很好看。",
+       "下课了。",
+       "小李想和她说话。",
+       "他不知道怎么说。",
+       "他去找小雨。",
+       "他说：小雨，你下午去哪儿？",
+       "小雨说：我去书店买书。",
+       "小李说：我也去。",
+       "小李说：我们一起去吧。"
+      ],
+      "choices": [
+       "一 小雨说：好。",
+       "二 小雨说：我下午不去。",
+       "三 小雨不说话。"
+      ]
+     },
+     "passed": true,
+     "leaks": {},
+     "words": 82,
+     "leak_rate": 0.0,
+     "new_density": 0.014705882352941176,
+     "review_used": 1.0,
+     "cost": 0.0012485669999999997,
+     "seconds": 19.463147083297372,
+     "judge": {
+      "reason": "没有明显问题，句子简单自然，情节连贯。",
+      "naturalness": 5,
+      "coherence": 5
+     }
+    }
+   },
+   "errors": [
+    "word list: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.",
+    "judge prompt only: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.",
+    "judge + word list: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.",
+    "judge + loop: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.",
+    "judge + critic: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly."
+   ],
+   "rewrites": 2,
+   "issues": [
+    "The line has no speaker, so it is unclear whether 小李 or 小雨 says \"我们一起去吧\"; add a speaker tag such as 小李说：."
+   ],
+   "critic_effect": "same"
+  },
+  {
+   "premise": "The shop where 小明 always buys tea is suddenly closed",
+   "versions": {
+    "prompt only": {
+     "scene": {
+      "sentences": [
+       "小明今天想买茶。",
+       "他去商店。",
+       "商店关了。",
+       "小明看商店。",
+       "商店里没有人。",
+       "小明说：我想买茶。",
+       "没有人说话。",
+       "昨天小明在商店买茶。",
+       "今天商店没有开。",
+       "小明想买茶。",
+       "他不高兴。",
+       "他看见一个人。",
+       "那个人说：商店明天开。",
+       "小明说谢谢。"
+      ],
+      "choices": [
+       "一：小明明天来买茶。",
+       "二：小明回家喝茶。"
+      ]
+     },
+     "passed": true,
+     "leaks": {},
+     "words": 71,
+     "leak_rate": 0.0,
+     "new_density": 0.015873015873015872,
+     "review_used": 1.0,
+     "cost": 0.00033353,
+     "seconds": 14.082285625394434,
+     "judge": {
+      "reason": "“小明看商店”说法不自然，通常会说“看着商店”或“看了看商店”。其余情节基本连贯；看到的那个人可以是在店外。",
+      "naturalness": 3,
+      "coherence": 4
+     }
+    },
+    "+ word list": {
+     "scene": {
+      "sentences": [
+       "小明爱喝茶。",
+       "他爱去那个商店买茶。",
+       "昨天下午，他去了那个商店。",
+       "他买了茶，很高兴。",
+       "今天上午，他又去那个商店。",
+       "商店关了。",
+       "小明在外边，很不高兴。",
+       "他想：我还有茶吗？",
+       "他回家看，家里没有茶了。",
+       "他问妈妈：“哪儿能买茶？”",
+       "妈妈说：“那个超市有茶。”",
+       "小明说：“好，我现在去。”",
+       "他去超市。",
+       "到了超市，他看见很多人。"
+      ],
+      "choices": [
+       "去问超市的人",
+       "回家喝茶",
+       "给妈妈打电话"
+      ]
+     },
+     "passed": false,
+     "leaks": {
+      "又": 1,
+      "还有": 1
+     },
+     "words": 101,
+     "leak_rate": 0.02040816326530612,
+     "new_density": 0.01020408163265306,
+     "review_used": 1.0,
+     "cost": 0.0005921,
+     "seconds": 7.175324707757682,
+     "judge": {
+      "reason": "“他回家看”略显生硬，更自然的说法是“他回家一看”。情节前后连贯，人物的选择也符合场景。",
+      "naturalness": 4,
+      "coherence": 5
+     }
+    },
+    "+ loop": {
+     "scene": {
+      "sentences": [
+       "小明爱喝茶。",
+       "他爱去那个商店买茶。",
+       "昨天下午，他去了那个商店。",
+       "他买了茶，很高兴。",
+       "今天上午，他再去那个商店。",
+       "商店关了。",
+       "小明在外边，很不高兴。",
+       "他想：家里有茶吗？",
+       "他回家看，家里没有茶了。",
+       "他问妈妈：“哪儿能买茶？”",
+       "妈妈说：“那个超市有茶。”",
+       "小明说：“好，我现在去。”",
+       "他去超市。",
+       "到了超市，他看见很多人。"
+      ],
+      "choices": [
+       "去问超市的人",
+       "回家喝茶",
+       "给妈妈打电话"
+      ]
+     },
+     "passed": true,
+     "leaks": {},
+     "words": 102,
+     "leak_rate": 0.0,
+     "new_density": 0.010101010101010102,
+     "review_used": 1.0,
+     "cost": 0.0007003466,
+     "seconds": 8.157794499769807,
+     "judge": {
+      "reason": "“今天上午，他再去那个商店”里“再”用得不自然，这里应说“又去”；“他回家看”也稍显生硬。选项“回家喝茶”与家里没有茶的情节矛盾。",
+      "naturalness": 3,
+      "coherence": 4
+     }
+    },
+    "+ critic": {
+     "scene": {
+      "sentences": [
+       "小明爱喝茶。",
+       "他爱去一个商店买茶。",
+       "昨天下午，他去了那个商店。",
+       "他买了茶，很高兴。",
+       "今天上午，他再去那个商店。",
+       "商店关了。",
+       "小明在外边，很不高兴。",
+       "他想：家里有茶吗？",
+       "他回家看，家里没有茶了。",
+       "他问妈妈：“哪儿能买茶？”",
+       "妈妈说：“那个超市有茶。”",
+       "小明说：“好，我现在去。”",
+       "他去超市。",
+       "到了超市，他看见很多人。"
+      ],
+      "choices": [
+       "去问超市的人",
+       "在超市买茶",
+       "给妈妈打电话"
+      ]
+     },
+     "passed": true,
+     "leaks": {},
+     "words": 102,
+     "leak_rate": 0.0,
+     "new_density": 0.010101010101010102,
+     "review_used": 1.0,
+     "cost": 0.0014650466,
+     "seconds": 15.751860708929598,
+     "judge": {
+      "reason": "“今天上午，他再去那个商店”用“再”不自然，这里应说“又去”；“他爱去一个商店”也略显生硬。情节前后连贯。",
+      "naturalness": 3,
+      "coherence": 5
+     }
+    }
+   },
+   "errors": [
+    "judge prompt only: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.",
+    "judge + word list: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.",
+    "judge + loop: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.",
+    "judge + critic: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly."
+   ],
+   "rewrites": 1,
+   "issues": [
+    "\"那个商店\" is the first mention of the shop, so \"那个\" (that) refers to nothing; change it to \"一个商店\" so the shop is introduced.",
+    "Going home to drink tea does not fit the scene, because he has not bought any tea yet and is at the supermarket; the choice would only make sense after buying tea."
+   ],
+   "critic_effect": "better"
+  },
+  {
+   "premise": "小红 gets a letter from a person who has the same name as her",
+   "versions": {
+    "prompt only": {
+     "scene": {
+      "sentences": [
+       "小红在家。",
+       "她在看信。",
+       "她看到一个名字。",
+       "这个名字是“小红”。",
+       "小红很高兴。",
+       "她想：“这是谁？”",
+       "她不知道这个人在哪。",
+       "她想去看这个人。",
+       "她问妈妈：“你知道吗？”",
+       "妈妈说：“我不知道。”",
+       "小红想说：“你好。”",
+       "她写：“你好，我叫小红。”"
+      ],
+      "choices": [
+       "小红去学校。",
+       "小红给妈妈看信。",
+       "小红去买水果。"
+      ]
+     },
+     "passed": false,
+     "leaks": {
+      "看到": 1
+     },
+     "words": 75,
+     "leak_rate": 0.014925373134328358,
+     "new_density": 0.029850746268656716,
+     "review_used": 1.0,
+     "cost": 0.000848175,
+     "seconds": 13.70107779186219,
+     "judge": {
+      "reason": "小红看到一个同名的人后想去见对方，但没有说明信里是谁、她打算怎么找到对方，最后也只写了问候语，情节衔接有些跳。",
+      "naturalness": 4,
+      "coherence": 3
+     }
+    },
+    "+ word list": {
+     "scene": {
+      "sentences": [
+       "今天上午，小红在家看书。",
+       "她看见桌子上有一件东西。",
+       "那是给她的信。",
+       "这件东西上写了她的名字。",
+       "那个名字也是小红。",
+       "小红想，这是谁写的？",
+       "她不知道。",
+       "她再看这件东西。",
+       "那里也有一个名字。",
+       "那个名字也是小红。",
+       "小红想见这个人。",
+       "她问妈妈。",
+       "妈妈也不知道。",
+       "下午，小红去学校找老师。"
+      ],
+      "choices": [
+       "问老师这是谁写的",
+       "回家问爸爸",
+       "去那家商店"
+      ]
+     },
+     "passed": true,
+     "leaks": {},
+     "words": 98,
+     "leak_rate": 0.0,
+     "new_density": 0.010869565217391304,
+     "review_used": 1.0,
+     "cost": 0.00126651,
+     "seconds": 12.973273165989667,
+     "judge": {
+      "reason": "反复用“这件东西”代替“信”，而且“那里也有一个名字”指代不清，表达不太自然。小红看到自己的名字后就想见写信的人，动机也不够清楚。",
+      "naturalness": 3,
+      "coherence": 3
+     }
+    },
+    "+ loop": {
+     "scene": {
+      "sentences": [
+       "今天上午，小红在家看书。",
+       "她看见桌子上有一件东西。",
+       "那是给她的信。",
+       "这件东西上写了她的名字。",
+       "那个名字也是小红。",
+       "小红想，这是谁写的？",
+       "她不知道。",
+       "她再看这件东西。",
+       "那里也有一个名字。",
+       "那个名字也是小红。",
+       "小红想见这个人。",
+       "她问妈妈。",
+       "妈妈也不知道。",
+       "下午，小红去学校找老师。"
+      ],
+      "choices": [
+       "问老师这是谁写的",
+       "回家问爸爸",
+       "去那家商店"
+      ]
+     },
+     "passed": true,
+     "leaks": {},
+     "words": 98,
+     "leak_rate": 0.0,
+     "new_density": 0.010869565217391304,
+     "review_used": 1.0,
+     "cost": 0.00126651,
+     "seconds": 12.973273165989667,
+     "judge": {
+      "reason": "反复用“这件东西”代替“信”，而且“那里也有一个名字”指代不清，表达不太自然。小红看到自己的名字后就想见写信的人，动机也不够清楚。",
+      "naturalness": 3,
+      "coherence": 3
+     }
+    },
+    "+ critic": {
+     "scene": {
+      "sentences": [
+       "今天上午，小红在家看书。",
+       "她看见桌子上有一件东西。",
+       "那是给她的信。",
+       "这件东西上写了她的名字。",
+       "那个名字也是小红。",
+       "小红想，这是谁写的？",
+       "她不知道。",
+       "她再看这件东西。",
+       "那里也有一个名字。",
+       "那个名字也是小红。",
+       "小红想见这个人。",
+       "她问妈妈。",
+       "妈妈也不知道。",
+       "下午，小红去学校找老师。"
+      ],
+      "choices": [
+       "问老师这是谁写的",
+       "回家问爸爸",
+       "去商店"
+      ]
+     },
+     "passed": true,
+     "leaks": {},
+     "words": 96,
+     "leak_rate": 0.0,
+     "new_density": 0.011111111111111112,
+     "review_used": 1.0,
+     "cost": 0.00185399,
+     "seconds": 19.274059624876827,
+     "judge": {
+      "reason": "“这件东西”和“那里”指代不自然，而且信上出现两次小红的名字后，她就想见“这个人”，关系不够清楚。",
+      "naturalness": 3,
+      "coherence": 3
+     }
+    }
+   },
+   "errors": [
+    "word list: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.",
+    "judge prompt only: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.",
+    "judge + word list: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.",
+    "judge + loop: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.",
+    "judge + critic: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly."
+   ],
+   "rewrites": 0,
+   "issues": [
+    "\"那家商店\" (that shop) appears with no earlier mention, so the reader cannot tell which shop it is; rewrite it as \"去商店\" or introduce the shop first."
+   ],
+   "critic_effect": "better"
+  },
+  {
+   "premise": "A thief takes something at the market and 小李 sees it",
+   "versions": {
+    "prompt only": {
+     "scene": {
+      "sentences": [
+       "今天下午，小李去商店。",
+       "商店里的人很多。",
+       "小李要买水果，也要买面包。",
+       "小李看见一个人。",
+       "那个人的衣服很大。",
+       "那个人看桌子上的钱。",
+       "小李看那个人，那个人也看小李。",
+       "那个人把钱放在衣服里。",
+       "小李想：那个人不买水果，也不买面包。",
+       "那个人走了。",
+       "小李说：“不好！”",
+       "小李跑去找商店里的人。",
+       "商店里的人来了。"
+      ],
+      "choices": [
+       "小李和商店里的人去找那个人。",
+       "小李买水果和面包。",
+       "小李回家。"
+      ]
+     },
+     "passed": false,
+     "leaks": {
+      "把": 1,
+      "放": 1,
+      "走": 1
+     },
+     "words": 113,
+     "leak_rate": 0.029411764705882353,
+     "new_density": 0.00980392156862745,
+     "review_used": 1.0,
+     "cost": 0.0006789426,
+     "seconds": 8.9513841252774,
+     "judge": {
+      "reason": "“那个人不买水果，也不买面包”与他把桌上的钱放进衣服里没有明显联系，人物的想法显得突兀。结尾只说店里的人来了，没有交代他们接下来做什么，和读者选项中的行动也衔接不清。",
+      "naturalness": 4,
+      "coherence": 3
+     }
+    },
+    "+ word list": {
+     "scene": {
+      "sentences": [
+       "今天上午，小李去超市买水果。",
+       "超市里有一些人。",
+       "小李看见一个人。",
+       "他穿的衣服很新。",
+       "他买了一些水果和面包。",
+       "他还买了两件衣服。",
+       "他没有给钱。",
+       "小李说：“请给钱。”",
+       "他不听。",
+       "他跑了。",
+       "小李去问超市的人。"
+      ],
+      "choices": [
+       "小李去问他。",
+       "小李给他钱。",
+       "小李不说话，看他。"
+      ]
+     },
+     "passed": true,
+     "leaks": {},
+     "words": 71,
+     "leak_rate": 0.0,
+     "new_density": 0.015625,
+     "review_used": 1.0,
+     "cost": 0.000681505,
+     "seconds": 32.77760454080999,
+     "judge": {
+      "reason": "“小李去问超市的人”说法有些含糊，听起来不太自然。其他句子简单清楚，事件基本连贯。",
+      "naturalness": 4,
+      "coherence": 5
+     }
+    },
+    "+ loop": {
+     "scene": {
+      "sentences": [
+       "今天上午，小李去超市买水果。",
+       "超市里有一些人。",
+       "小李看见一个人。",
+       "他穿的衣服很新。",
+       "他买了一些水果和面包。",
+       "他还买了两件衣服。",
+       "他没有给钱。",
+       "小李说：“请给钱。”",
+       "他不听。",
+       "他跑了。",
+       "小李去问超市的人。"
+      ],
+      "choices": [
+       "小李去问他。",
+       "小李给他钱。",
+       "小李不说话，看他。"
+      ]
+     },
+     "passed": true,
+     "leaks": {},
+     "words": 71,
+     "leak_rate": 0.0,
+     "new_density": 0.015625,
+     "review_used": 1.0,
+     "cost": 0.000681505,
+     "seconds": 32.77760454080999,
+     "judge": {
+      "reason": "“小李去问超市的人”说法有些含糊，听起来不太自然。其他句子简单清楚，事件基本连贯。",
+      "naturalness": 4,
+      "coherence": 5
+     }
+    },
+    "+ critic": {
+     "scene": {
+      "sentences": [
+       "今天上午，小李去超市买水果。",
+       "超市里有一些人。",
+       "小李看见一个人。",
+       "他穿的衣服很新。",
+       "他买了一些水果和面包。",
+       "他还买了两件衣服。",
+       "他没有给钱。",
+       "小李说：“请给钱。”",
+       "他不听。",
+       "他跑了。",
+       "小李去问超市的人。"
+      ],
+      "choices": [
+       "小李跑去找他。",
+       "小李给他钱。",
+       "小李不说话，看他。"
+      ]
+     },
+     "passed": true,
+     "leaks": {},
+     "words": 72,
+     "leak_rate": 0.0,
+     "new_density": 0.03076923076923077,
+     "review_used": 1.0,
+     "cost": 0.001267325,
+     "seconds": 39.011039790697396,
+     "judge": {
+      "reason": "“小李去问超市的人”说法不太自然，通常会说“去问超市里的工作人员”。小李为什么提醒那个人付钱没有交代，但情节仍能理解。",
+      "naturalness": 4,
+      "coherence": 4
+     }
+    }
+   },
+   "errors": [
+    "word list: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.",
+    "judge prompt only: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.",
+    "judge + word list: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.",
+    "judge + loop: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.",
+    "judge + critic: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly."
+   ],
+   "rewrites": 0,
+   "issues": [
+    "He ran away in line 9, so Xiao Li cannot ask him now; rewrite it as chasing him, for example \"小李去追他。\""
+   ],
+   "critic_effect": "same"
+  },
+  {
+   "premise": "小明's dog runs away and comes home with another dog",
+   "versions": {
+    "prompt only": {
+     "scene": {
+      "sentences": [
+       "小明家有一个小狗。",
+       "小明很喜欢这个狗。",
+       "狗也很喜欢小明。",
+       "一天，狗不在家了。",
+       "小明说：“我的狗在哪儿？”",
+       "小明找狗，没有找到。",
+       "小明很不高兴。",
+       "晚上，狗回来了。",
+       "狗的旁边有一个狗。",
+       "小明很高兴。",
+       "小明家现在有两个狗了。",
+       "两个狗都很小。",
+       "小明说：“你们两个都是我的好朋友。”"
+      ],
+      "choices": [
+       "小明给两个狗喝水。",
+       "小明和两个狗一起玩儿。",
+       "小明给朋友打电话。"
+      ]
+     },
+     "passed": false,
+     "leaks": {
+      "找到": 1,
+      "回来": 1,
+      "一起": 1,
+      "玩儿": 1
+     },
+     "words": 98,
+     "leak_rate": 0.046511627906976744,
+     "new_density": 0.011627906976744186,
+     "review_used": 1.0,
+     "cost": 0.0007054026,
+     "seconds": 7.8982622916810215,
+     "judge": {
+      "reason": "“一个小狗”“这个狗”“两个狗”应分别说“ 一只小狗”“这只狗”“两只狗”；“狗的旁边有一个狗”也不太自然。小狗带着另一只狗回来虽有些突然，但故事仍能理解。",
+      "naturalness": 3,
+      "coherence": 4
+     }
+    },
+    "+ word list": {
+     "scene": {
+      "sentences": [
+       "小明的狗不见了。",
+       "小明很不高兴。",
+       "他找了三天。",
+       "今天上午，狗回来了。",
+       "狗在家旁边。",
+       "还有一只狗。",
+       "小明有两只狗了。",
+       "那只狗很漂亮。",
+       "它们都很高兴。",
+       "小明给它们面包。",
+       "它们喝水。",
+       "小明说：“我有两只狗了！”",
+       "他很高兴。"
+      ],
+      "choices": [
+       "小明会做什么？",
+       "一 他给两只狗买吃的。",
+       "二 他不要狗了。",
+       "三 他和狗玩。"
+      ]
+     },
+     "passed": false,
+     "leaks": {
+      "不见": 1,
+      "回来": 1,
+      "还有": 1
+     },
+     "words": 83,
+     "leak_rate": 0.03896103896103896,
+     "new_density": 0.012987012987012988,
+     "review_used": 1.0,
+     "cost": 0.00046675,
+     "seconds": 8.361042416188866,
+     "judge": {
+      "reason": "另一只狗突然出现，小明也直接把它算作自己的狗，交代稍显不足。除此之外，情节容易理解，但读者的选择与结尾联系不够明确。",
+      "naturalness": 4,
+      "coherence": 3
+     }
+    },
+    "+ loop": {
+     "scene": {
+      "sentences": [
+       "小明的狗没有了。",
+       "小明很不高兴。",
+       "他找了三天。",
+       "今天上午，小明看见狗了。",
+       "狗在家旁边。",
+       "旁边有一只狗。",
+       "小明有两只狗了。",
+       "那只狗很漂亮。",
+       "它们都很高兴。",
+       "小明给它们面包。",
+       "它们喝水。",
+       "小明说：“我有两只狗了！”",
+       "他很高兴。"
+      ],
+      "choices": [
+       "小明会做什么？",
+       "一 他给两只狗买吃的。",
+       "二 他不要狗了。",
+       "三 他和狗玩。"
+      ]
+     },
+     "passed": true,
+     "leaks": {},
+     "words": 85,
+     "leak_rate": 0.0,
+     "new_density": 0.02564102564102564,
+     "review_used": 1.0,
+     "cost": 0.0006487825,
+     "seconds": 10.31026962492615,
+     "judge": {
+      "reason": "“狗在家旁边。旁边有一只狗”重复且没有说明第二只狗是谁的，随后说小明有两只狗了，交代不够清楚。",
+      "naturalness": 4,
+      "coherence": 3
+     }
+    },
+    "+ critic": {
+     "scene": {
+      "sentences": [
+       "小明的狗没有了。",
+       "小明很不高兴。",
+       "他找了三天。",
+       "今天上午，小明看见狗了。",
+       "狗在家旁边。",
+       "旁边有一只狗。",
+       "小明有两只狗了。",
+       "那只狗很漂亮。",
+       "它们都很高兴。",
+       "小明给它们面包。",
+       "它们喝水。",
+       "小明说：“我有两只狗了！”",
+       "他很高兴。"
+      ],
+      "choices": [
+       "小明会做什么？",
+       "一 他给两只狗买吃的。",
+       "二 他给两只狗做饭。",
+       "三 他和狗玩。"
+      ]
+     },
+     "passed": true,
+     "leaks": {},
+     "words": 87,
+     "leak_rate": 0.0,
+     "new_density": 0.025,
+     "review_used": 1.0,
+     "cost": 0.0012366501999999998,
+     "seconds": 16.814684416167438,
+     "judge": {
+      "reason": "“小明的狗没有了”不如“狗不见了”自然；另外，故事里小明给狗面包和水，但三个选项都没有对应这个行为。",
+      "naturalness": 4,
+      "coherence": 3
+     }
+    }
+   },
+   "errors": [
+    "judge + word list: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.",
+    "judge + loop: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.",
+    "judge + critic: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly."
+   ],
+   "rewrites": 1,
+   "issues": [
+    "Choice 二 (he no longer wants dogs) clashes with the happy ending where he has two dogs and is glad, so it would confuse the reader; rewrite it to fit the scene."
+   ],
+   "critic_effect": "better"
+  },
+  {
+   "premise": "小红 celebrates her birthday but nobody remembers",
+   "versions": {
+    "prompt only": {
+     "scene": {
+      "sentences": [
+       "今天是小红的生日。",
+       "小红起床。",
+       "她看电话。",
+       "没有人打电话。",
+       "朋友没有来。",
+       "妈妈在做饭。",
+       "妈妈很高兴。",
+       "小红看桌子。",
+       "桌子上没有东西。",
+       "爸爸在看书。",
+       "小红想：他们不知道吗？",
+       "她坐下。"
+      ],
+      "choices": [
+       "一、小红打电话。",
+       "二、小红去朋友家。",
+       "三、小红看书。"
+      ]
+     },
+     "passed": true,
+     "leaks": {},
+     "words": 54,
+     "leak_rate": 0.0,
+     "new_density": 0.02127659574468085,
+     "review_used": 1.0,
+     "cost": 0.0007014,
+     "seconds": 29.837033583316952,
+     "judge": {
+      "reason": "“她看电话”说法不太自然，通常会说“她看手机”或“她看电话有没有响”。情节整体连贯，像是在铺垫家人似乎忘了她的生日。",
+      "naturalness": 4,
+      "coherence": 5
+     }
+    },
+    "+ word list": {
+     "scene": {
+      "sentences": [
+       "今天早上，小红很早起床。",
+       "她穿好看的衣服。",
+       "她想：今天是我的生日。",
+       "妈妈在做早饭。",
+       "小红看妈妈，妈妈没有说话。",
+       "小红吃了一个鸡蛋，喝了牛奶。",
+       "上午，小红去学校上课。",
+       "同学和老师都没有说那件事。",
+       "小红的朋友也没有说。",
+       "下午，电话来了。",
+       "电话里是妈妈。",
+       "妈妈说：“今天下班晚，你吃晚饭吧。”",
+       "小红说：“好。”",
+       "小红有点儿不高兴。"
+      ],
+      "choices": [
+       "小红会做什么？",
+       "一 她给朋友打电话。",
+       "二 她去饭店买饺子。",
+       "三 她回家睡觉。"
+      ]
+     },
+     "passed": true,
+     "leaks": {},
+     "words": 101,
+     "leak_rate": 0.0,
+     "new_density": 0.010752688172043012,
+     "review_used": 1.0,
+     "cost": 0.00134902,
+     "seconds": 18.398567833937705,
+     "judge": {
+      "reason": "“你吃晚饭吧”听起来像让小红吃饭，没说清妈妈不在家、她得自己安排晚饭。结尾的几个选项也都缺少明确铺垫，难以判断她最可能做什么。",
+      "naturalness": 4,
+      "coherence": 3
+     }
+    },
+    "+ loop": {
+     "scene": {
+      "sentences": [
+       "今天早上，小红很早起床。",
+       "她穿好看的衣服。",
+       "她想：今天是我的生日。",
+       "妈妈在做早饭。",
+       "小红看妈妈，妈妈没有说话。",
+       "小红吃了一个鸡蛋，喝了牛奶。",
+       "上午，小红去学校上课。",
+       "同学和老师都没有说那件事。",
+       "小红的朋友也没有说。",
+       "下午，电话来了。",
+       "电话里是妈妈。",
+       "妈妈说：“今天下班晚，你吃晚饭吧。”",
+       "小红说：“好。”",
+       "小红有点儿不高兴。"
+      ],
+      "choices": [
+       "小红会做什么？",
+       "一 她给朋友打电话。",
+       "二 她去饭店买饺子。",
+       "三 她回家睡觉。"
+      ]
+     },
+     "passed": true,
+     "leaks": {},
+     "words": 101,
+     "leak_rate": 0.0,
+     "new_density": 0.010752688172043012,
+     "review_used": 1.0,
+     "cost": 0.00134902,
+     "seconds": 18.398567833937705,
+     "judge": {
+      "reason": "“你吃晚饭吧”听起来像让小红吃饭，没说清妈妈不在家、她得自己安排晚饭。结尾的几个选项也都缺少明确铺垫，难以判断她最可能做什么。",
+      "naturalness": 4,
+      "coherence": 3
+     }
+    },
+    "+ critic": {
+     "scene": {
+      "sentences": [
+       "今天早上，小红很早起床。",
+       "她穿好看的衣服。",
+       "她想：今天是我的生日。",
+       "妈妈在做早饭。",
+       "小红看妈妈，妈妈没有说话。",
+       "小红吃了一个鸡蛋，喝了牛奶。",
+       "上午，小红去学校上课。",
+       "同学和老师都没有说那件事。",
+       "小红的朋友也没有说。",
+       "下午，电话来了。",
+       "电话里是妈妈。",
+       "妈妈说：“今天下班晚，你吃晚饭吧。”",
+       "小红说：“好。”",
+       "小红有点儿不高兴。"
+      ],
+      "choices": [
+       "小红会做什么？",
+       "一 她给朋友打电话。",
+       "二 她去饭店买饺子。",
+       "三 她回家睡觉。"
+      ]
+     },
+     "passed": true,
+     "leaks": {},
+     "words": 101,
+     "leak_rate": 0.0,
+     "new_density": 0.010752688172043012,
+     "review_used": 1.0,
+     "cost": 0.00184952,
+     "seconds": 23.401430584024638,
+     "judge": {
+      "reason": "“你吃晚饭吧”听起来像让小红吃饭，没说清妈妈不在家、她得自己安排晚饭。结尾的几个选项也都缺少明确铺垫，难以判断她最可能做什么。",
+      "naturalness": 4,
+      "coherence": 3
+     }
+    }
+   },
+   "errors": [
+    "judge prompt only: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.",
+    "judge + word list: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly."
+   ],
+   "rewrites": 0,
+   "issues": []
+  },
+  {
+   "premise": "小李 travels to Beijing and it is much colder than expected",
+   "versions": {
+    "prompt only": {
+     "scene": {
+      "sentences": [
+       "小李来北京了。",
+       "北京在中国。",
+       "北京的天气很冷。",
+       "小李的衣服不多。",
+       "他很冷。",
+       "他想买衣服。",
+       "他看见一个很好的东西。",
+       "他买了一个帽子。",
+       "他很高兴。",
+       "他去休息。",
+       "他想明天去买衣服。",
+       "他明天去。"
+      ],
+      "choices": [
+       "一、他去买衣服。",
+       "二、他去吃饭。",
+       "三、他去休息。"
+      ]
+     },
+     "passed": true,
+     "leaks": {},
+     "words": 67,
+     "leak_rate": 0.0,
+     "new_density": 0.016129032258064516,
+     "review_used": 1.0,
+     "cost": 0.0007535574,
+     "seconds": 54.827948624733835,
+     "judge": {
+      "reason": "“一个帽子”的量词不对，应说“一个帽子”改为“一个帽子”并不合适，通常说“一个帽子”之外更自然的是“一个帽子”？ Actually 应说“一个帽子”改为“一个帽子”",
+      "naturalness": 3,
+      "coherence": 5
+     }
+    },
+    "+ word list": {
+     "scene": {
+      "sentences": [
+       "小李到了北京。",
+       "北京在中国。",
+       "今天北京很冷。",
+       "小李的衣服有点儿少。",
+       "上午还有一点儿雪。",
+       "他去了商店。",
+       "商店里有很多东西。",
+       "他买了一个帽子。",
+       "帽子二十元，很便宜。",
+       "他穿上衣服，戴上帽子。",
+       "现在他不冷了。",
+       "外边还很冷。",
+       "小李想回饭店。"
+      ],
+      "choices": [
+       "小李坐出租车回饭店。",
+       "小李去饭店吃饺子。",
+       "小李给妈妈打电话。"
+      ]
+     },
+     "passed": false,
+     "leaks": {
+      "还有": 1,
+      "穿上": 1,
+      "戴": 1
+     },
+     "words": 75,
+     "leak_rate": 0.045454545454545456,
+     "new_density": 0.045454545454545456,
+     "review_used": 1.0,
+     "cost": 3.01e-05,
+     "seconds": 1.9791925409808755,
+     "judge": {
+      "reason": "“一个帽子”应说“一顶帽子”；而他只买了帽子，接着说“穿上衣服”也有些突兀。",
+      "naturalness": 3,
+      "coherence": 4
+     }
+    },
+    "+ loop": {
+     "scene": {
+      "sentences": [
+       "小李到了北京。",
+       "北京在中国。",
+       "今天北京很冷。",
+       "小李的衣服有点儿少。",
+       "上午下了一点儿雪。",
+       "他去了商店。",
+       "商店里有很多东西。",
+       "他买了一个帽子。",
+       "帽子二十元，很便宜。",
+       "商店里很热。",
+       "现在他不冷了。",
+       "外边还很冷。",
+       "小李想回饭店。"
+      ],
+      "choices": [
+       "小李坐出租车回饭店。",
+       "小李去饭店吃饺子。",
+       "小李给妈妈打电话。"
+      ]
+     },
+     "passed": true,
+     "leaks": {},
+     "words": 74,
+     "leak_rate": 0.0,
+     "new_density": 0.03076923076923077,
+     "review_used": 1.0,
+     "cost": 0.001057467,
+     "seconds": 18.503965749405324,
+     "judge": {
+      "reason": "“一个帽子”应说“ 一顶帽子”，“衣服有点儿少”也不太自然，宜改为“穿得有点儿少”。情节基本连贯：商店里很暖和，所以小李现在不冷。",
+      "naturalness": 3,
+      "coherence": 5
+     }
+    },
+    "+ critic": {
+     "scene": {
+      "sentences": [
+       "小李到了北京。",
+       "北京在中国。",
+       "今天北京很冷。",
+       "小李的衣服有点儿少。",
+       "上午下了一点儿雪。",
+       "他去了商店。",
+       "商店里有很多东西。",
+       "他买了一个帽子。",
+       "帽子二十元，很便宜。",
+       "商店里很热。",
+       "现在他不冷了。",
+       "外边还很冷。",
+       "小李住在一家饭店。现在外边还很冷，他想回饭店。"
+      ],
+      "choices": [
+       "小李坐出租车回饭店。",
+       "小李去饭店吃饺子。",
+       "小李给妈妈打电话。"
+      ]
+     },
+     "passed": true,
+     "leaks": {},
+     "words": 85,
+     "leak_rate": 0.0,
+     "new_density": 0.02631578947368421,
+     "review_used": 1.0,
+     "cost": 0.001781617,
+     "seconds": 25.9199426244013,
+     "judge": {
+      "reason": "“一个帽子”量词不自然，应说“一顶帽子”。情节连贯，外面很冷所以想回饭店也说得通。",
+      "naturalness": 4,
+      "coherence": 5
+     }
+    }
+   },
+   "errors": [],
+   "rewrites": 2,
+   "issues": [
+    "饭店 appears with no earlier mention of where Xiao Li is staying, so 回饭店 makes no sense; add a line before it saying he has a hotel (for example, 他住在一家饭店)."
+   ],
+   "critic_effect": "better"
+  },
+  {
+   "premise": "The lights go out during a movie and 小雨 hears a sound",
+   "versions": {
+    "prompt only": {
+     "scene": {
+      "sentences": [
+       "晚上，小雨在家里看电影。",
+       "家里只有小雨一个人。",
+       "电影很好。",
+       "小雨很高兴。",
+       "这时候，家里的灯都关了。",
+       "小雨不能看电影了。",
+       "小雨坐在椅子上。",
+       "这时候，小雨听：猫在叫。",
+       "小雨说：“什么？”",
+       "猫又叫了。",
+       "小雨想：是我的猫吗？",
+       "小雨说：“猫，你在这儿吗？”",
+       "猫不叫了。",
+       "小雨想去看猫。"
+      ],
+      "choices": [
+       "小雨去看猫",
+       "小雨坐着，不说话",
+       "小雨开电视"
+      ]
+     },
+     "passed": false,
+     "leaks": {
+      "只有": 1,
+      "关": 1,
+      "又": 1,
+      "着": 1
+     },
+     "words": 89,
+     "leak_rate": 0.05263157894736842,
+     "new_density": 0.013157894736842105,
+     "review_used": 1.0,
+     "cost": 0.001104062,
+     "seconds": 27.60764812491834,
+     "judge": {
+      "reason": "“小雨听：猫在叫”搭配不自然，应说“听见猫在叫”。灯突然都关了的原因没有交代，但不妨碍理解后续情节。",
+      "naturalness": 3,
+      "coherence": 4
+     }
+    },
+    "+ word list": {
+     "scene": {
+      "sentences": [
+       "今天晚上，小雨和家人去看电影。",
+       "电影院里人很多。",
+       "这个电影很好看。",
+       "大家正在看电影。",
+       "这个时候，电影院里的灯没有了。",
+       "小雨什么也看不见。",
+       "她听见了什么。",
+       "她说：“你们听见了吗？”",
+       "朋友说：“我也听见了。”",
+       "小雨想去看看是什么。",
+       "朋友说：“我们和你一起去。”",
+       "小雨说：“好。”",
+       "他们去看是什么。"
+      ],
+      "choices": [
+       "小雨和朋友去那边看看",
+       "小雨给家人打电话",
+       "他们坐下来说话"
+      ]
+     },
+     "passed": false,
+     "leaks": {
+      "不见": 1,
+      "一起": 1
+     },
+     "words": 90,
+     "leak_rate": 0.023809523809523808,
+     "new_density": 0.011904761904761904,
+     "review_used": 0.6666666666666666,
+     "cost": 0.000349024,
+     "seconds": 4.920729167293757,
+     "judge": {
+      "reason": "“电影院里的灯没有了”和“他们去看是什么”都不太自然，应该说“灯灭了”和“去看看是什么”。前面说小雨和家人去看电影，后面突然出现朋友，衔接稍显突兀。",
+      "naturalness": 3,
+      "coherence": 4
+     }
+    },
+    "+ loop": {
+     "scene": {
+      "sentences": [
+       "今天晚上，小雨和家人去看电影。",
+       "电影院里人很多。",
+       "这个电影很好看。",
+       "大家正在看电影。",
+       "这个时候，电影院里的灯没有了。",
+       "小雨现在不能看东西。",
+       "她听见了什么。",
+       "她说：“你们听见了吗？”",
+       "朋友说：“我也听见了。”",
+       "小雨想去看看是什么。",
+       "朋友说：“我们去，你也去。”",
+       "小雨说：“好。”",
+       "他们去看是什么。"
+      ],
+      "choices": [
+       "小雨和朋友去那边看看",
+       "小雨给家人打电话",
+       "他们坐下来说话"
+      ]
+     },
+     "passed": true,
+     "leaks": {},
+     "words": 91,
+     "leak_rate": 0.0,
+     "new_density": 0.011764705882352941,
+     "review_used": 0.6666666666666666,
+     "cost": 0.0005351640000000001,
+     "seconds": 8.934722209349275,
+     "judge": {
+      "reason": "Several phrases are unnatural, especially “电影院里的灯没有了” and “他们去看是什么.” The friend also appears without being introduced, though the main events are still understandable.",
+      "naturalness": 2,
+      "coherence": 4
+     }
+    },
+    "+ critic": {
+     "scene": {
+      "sentences": [
+       "今天晚上，小雨和家人去看电影。",
+       "电影院里人很多。",
+       "这个电影很好看。",
+       "大家正在看电影。",
+       "这个时候，电影院里的灯没有了。",
+       "小雨现在不能看东西。",
+       "她听见了什么。",
+       "她说：“你们听见了吗？”",
+       "朋友说：“我也听见了。”",
+       "小雨想去看看是什么。",
+       "朋友说：“我们去，你也去。”",
+       "小雨说：“好。”",
+       "他们去看是什么。"
+      ],
+      "choices": [
+       "小雨和朋友去那边看看",
+       "小雨问家人：“你们也去吗？”",
+       "他们坐下来说话"
+      ]
+     },
+     "passed": true,
+     "leaks": {},
+     "words": 94,
+     "leak_rate": 0.0,
+     "new_density": 0.011363636363636364,
+     "review_used": 0.6666666666666666,
+     "cost": 0.001205684,
+     "seconds": 16.266853875480592,
+     "judge": {
+      "reason": "“她听见了什么”和“他们去看是什么”都不太自然；朋友也没有在前文出现，显得突然。",
+      "naturalness": 3,
+      "coherence": 3
+     }
+    }
+   },
+   "errors": [
+    "word list: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.",
+    "judge prompt only: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.",
+    "judge + word list: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.",
+    "judge + loop: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.",
+    "judge + critic: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly."
+   ],
+   "rewrites": 1,
+   "issues": [
+    "Calling family makes no sense because her family is in the cinema with her, so this choice should be rewritten as something like asking family to come with her."
+   ],
+   "critic_effect": "same"
+  },
+  {
+   "premise": "小明 finds an old photo of his father with an unknown woman",
+   "versions": {
+    "prompt only": {
+     "scene": {
+      "sentences": [
+       "小明在家。",
+       "他看照片。",
+       "里面有爸爸和一个小姐。",
+       "小明今年八岁。",
+       "他不认识那个小姐。",
+       "那个小姐是谁？",
+       "小明不知道。",
+       "妈妈不在家。",
+       "小明给爸爸打电话。",
+       "他说：“爸爸，这个小姐是谁？”",
+       "爸爸不说话。",
+       "小明想：爸爸为什么不说话？",
+       "小明又问：“爸爸，你在哪儿？”",
+       "爸爸说：“我在医院。”"
+      ],
+      "choices": [
+       "一 小明去医院看爸爸。",
+       "二 小明给妈妈打电话。",
+       "三 小明在家看书。"
+      ]
+     },
+     "passed": false,
+     "leaks": {
+      "里面": 1,
+      "小姐": 4,
+      "为什么": 1,
+      "又": 1
+     },
+     "words": 85,
+     "leak_rate": 0.09210526315789473,
+     "new_density": 0.013157894736842105,
+     "review_used": 0.6666666666666666,
+     "cost": 0.00059516,
+     "seconds": 13.92883412539959,
+     "judge": {
+      "reason": "“一个小姐”用来称呼照片里的女性不太自然，容易让人误解。爸爸先不回答、随后却回答另一个问题，略显突兀，但情节仍能理解。",
+      "naturalness": 4,
+      "coherence": 4
+     }
+    },
+    "+ word list": {
+     "scene": {
+      "sentences": [
+       "今天下午，小明在家找书。",
+       "他在爸爸的房间里看见一个照片。",
+       "爸爸和一个女士在饭店里。",
+       "爸爸很高兴。",
+       "小明想：她是谁？",
+       "他不认识她。",
+       "小明去问妈妈。",
+       "妈妈看了，说：“我不知道。”",
+       "有一个名字在它后。",
+       "名字他不认识。",
+       "晚上，爸爸回家了。",
+       "小明给爸爸看。",
+       "爸爸说：“这是很多年前的一个朋友。”",
+       "小明问：“她叫什么名字？”"
+      ],
+      "choices": [
+       "爸爸说：“她是我的同学。”",
+       "小明给妈妈打电话。",
+       "小明去饭店找女士。"
+      ]
+     },
+     "passed": false,
+     "leaks": {
+      "多年": 1
+     },
+     "words": 101,
+     "leak_rate": 0.010638297872340425,
+     "new_density": 0.010638297872340425,
+     "review_used": 0.6666666666666666,
+     "cost": 0.0010629708,
+     "seconds": 20.20454483292997,
+     "judge": {
+      "reason": "“一个照片”和“有一个名字在它后”都不自然，后一句尤其生硬。情节整体能接上，但“名字他不认识”表达也略显别扭。",
+      "naturalness": 2,
+      "coherence": 4
+     }
+    },
+    "+ loop": {
+     "scene": {
+      "sentences": [
+       "今天下午，小明在家找书。",
+       "他在爸爸的房间里看见一个照片。",
+       "爸爸和一个女士在饭店里。",
+       "爸爸很高兴。",
+       "小明想：她是谁？",
+       "他不认识她。",
+       "小明去问妈妈。",
+       "妈妈看了，说：“我不知道。”",
+       "有一个名字在它后。",
+       "名字他不认识。",
+       "晚上，爸爸回家了。",
+       "小明给爸爸看。",
+       "爸爸说：“这是我的一个朋友。”",
+       "小明问：“她叫什么名字？”"
+      ],
+      "choices": [
+       "爸爸说：“她是我的同学。”",
+       "小明给妈妈打电话。",
+       "小明去饭店找女士。"
+      ]
+     },
+     "passed": true,
+     "leaks": {},
+     "words": 99,
+     "leak_rate": 0.0,
+     "new_density": 0.010869565217391304,
+     "review_used": 0.6666666666666666,
+     "cost": 0.0013803618,
+     "seconds": 24.27947795810178,
+     "judge": {
+      "reason": "“有一个名字在它后” is very unnatural; “一个照片” also uses the wrong measure word. The events are otherwise easy to follow.",
+      "naturalness": 2,
+      "coherence": 4
+     }
+    },
+    "+ critic": {
+     "scene": {
+      "sentences": [
+       "今天下午，小明在家找书。",
+       "他在爸爸的房间里看见一个照片。",
+       "爸爸和一个女士在饭店里。",
+       "爸爸很高兴。",
+       "小明想：她是谁？",
+       "他不认识她。",
+       "小明去问妈妈。",
+       "妈妈看了，说：“我不知道。”",
+       "照片上有一个名字。",
+       "名字他不认识。",
+       "晚上，爸爸回家了。",
+       "小明给爸爸看。",
+       "爸爸说：“这是我的一个朋友。”",
+       "小明问：“她叫什么名字？”"
+      ],
+      "choices": [
+       "爸爸说：“她是我的同学。”",
+       "小明给妈妈打电话。",
+       "小明去饭店找女士。"
+      ]
+     },
+     "passed": true,
+     "leaks": {},
+     "words": 98,
+     "leak_rate": 0.0,
+     "new_density": 0.02197802197802198,
+     "review_used": 0.6666666666666666,
+     "cost": 0.0021828029000000005,
+     "seconds": 33.32046204060316,
+     "judge": {
+      "reason": "“一个照片”应为“ 一张照片”，而“照片上有一个名字”“小明给爸爸看”等说法也略显生硬。更大的连贯性问题是小明问她叫什么名字，但给出的选项没有回答她的名字。",
+      "naturalness": 3,
+      "coherence": 3
+     }
+    }
+   },
+   "errors": [
+    "word list: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.",
+    "judge prompt only: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.",
+    "judge + word list: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.",
+    "judge + critic: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly."
+   ],
+   "rewrites": 1,
+   "issues": [
+    "It is unclear what 它 refers to; say the name is on the back of the photo, for example 照片的后面有一个名字。"
+   ],
+   "critic_effect": "better"
+  },
+  {
+   "premise": "小红 and her brother argue about who eats the last apple",
+   "versions": {
+    "prompt only": {
+     "scene": {
+      "sentences": [
+       "小红和小龙在家里。",
+       "桌子上有一个苹果。",
+       "小红说：“这个苹果是我的。”",
+       "小龙说：“不是你的，是我的。”",
+       "小红说：“我想吃苹果。”",
+       "小龙说：“我也想吃。”",
+       "小红说：“我看见了这个苹果。”",
+       "小龙说：“我也看见了这个苹果。”",
+       "小红说：“你没有苹果。”",
+       "小龙说：“你也没有苹果。”",
+       "他们说：“这是最后一个苹果。”",
+       "小红说：“我吃。”",
+       "小龙说：“不，我吃。”"
+      ],
+      "choices": [
+       "一、小红吃苹果。",
+       "二、小龙吃苹果。",
+       "三、两个人吃这个苹果。"
+      ]
+     },
+     "passed": true,
+     "leaks": {},
+     "words": 102,
+     "leak_rate": 0.0,
+     "new_density": 0.011363636363636364,
+     "review_used": 1.0,
+     "cost": 0.000358672,
+     "seconds": 15.123816750012338,
+     "judge": {
+      "reason": "场景只写到两人争着吃苹果，没有说明最后是谁吃；因此读者无法从文中选出答案。对话本身自然。",
+      "naturalness": 5,
+      "coherence": 2
+     }
+    },
+    "+ word list": {
+     "scene": {
+      "sentences": [
+       "桌子上有一个苹果。",
+       "小红看见了。",
+       "小红想：这个苹果真好吃。",
+       "小龙也看见了。",
+       "小龙说：我也想吃这个苹果。",
+       "小红说：这个苹果是我的。",
+       "小龙说：不是你的，是我的。",
+       "小红和小龙都说：我想吃。",
+       "现在桌子上没有苹果了。",
+       "小红和小龙都很不高兴。",
+       "妈妈来了。",
+       "妈妈说：你们都是家人。",
+       "最后，小红说：我们一人一半。",
+       "小龙说：好。"
+      ],
+      "choices": [
+       "一 小红和小龙一人吃一半。",
+       "二 小红吃这个苹果。",
+       "三 小龙吃这个苹果。"
+      ]
+     },
+     "passed": true,
+     "leaks": {},
+     "words": 106,
+     "leak_rate": 0.0,
+     "new_density": 0.011111111111111112,
+     "review_used": 1.0,
+     "cost": 0.00083062,
+     "seconds": 16.781529082916677,
+     "judge": {
+      "reason": "苹果在两人说想吃之后就不见了，但最后他们又同意一人一半，前后矛盾。",
+      "naturalness": 5,
+      "coherence": 2
+     }
+    },
+    "+ loop": {
+     "scene": {
+      "sentences": [
+       "桌子上有一个苹果。",
+       "小红看见了。",
+       "小红想：这个苹果真好吃。",
+       "小龙也看见了。",
+       "小龙说：我也想吃这个苹果。",
+       "小红说：这个苹果是我的。",
+       "小龙说：不是你的，是我的。",
+       "小红和小龙都说：我想吃。",
+       "现在桌子上没有苹果了。",
+       "小红和小龙都很不高兴。",
+       "妈妈来了。",
+       "妈妈说：你们都是家人。",
+       "最后，小红说：我们一人一半。",
+       "小龙说：好。"
+      ],
+      "choices": [
+       "一 小红和小龙一人吃一半。",
+       "二 小红吃这个苹果。",
+       "三 小龙吃这个苹果。"
+      ]
+     },
+     "passed": true,
+     "leaks": {},
+     "words": 106,
+     "leak_rate": 0.0,
+     "new_density": 0.011111111111111112,
+     "review_used": 1.0,
+     "cost": 0.00083062,
+     "seconds": 16.781529082916677,
+     "judge": {
+      "reason": "苹果在两人说想吃之后就不见了，但最后他们又同意一人一半，前后矛盾。",
+      "naturalness": 5,
+      "coherence": 2
+     }
+    },
+    "+ critic": {
+     "scene": {
+      "sentences": [
+       "桌子上有一个苹果。",
+       "小红看见了。",
+       "小红想：这个苹果真好吃。",
+       "小龙也看见了。",
+       "小龙说：我也想吃这个苹果。",
+       "小红说：这个苹果是我的。",
+       "小龙说：不是你的，是我的。",
+       "小红和小龙都说：我想吃。",
+       "现在苹果还在桌子上。",
+       "小红和小龙都很不高兴。",
+       "妈妈来了。",
+       "妈妈说：你们都是家人。",
+       "最后，小红说：我们一人一半。",
+       "小龙说：好。"
+      ],
+      "choices": [
+       "一 小红和小龙一人吃一半。",
+       "二 小红吃这个苹果。",
+       "三 小龙吃这个苹果。"
+      ]
+     },
+     "passed": true,
+     "leaks": {},
+     "words": 106,
+     "leak_rate": 0.0,
+     "new_density": 0.011111111111111112,
+     "review_used": 0.6666666666666666,
+     "cost": 0.0015634524999999999,
+     "seconds": 24.397587708197534,
+     "judge": {
+      "reason": "“小红”还没吃苹果就想“真好吃”，说法稍显不自然。其余情节清楚，最后也能看出两人决定平分苹果。",
+      "naturalness": 4,
+      "coherence": 4
+     }
+    }
+   },
+   "errors": [
+    "word list: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.",
+    "judge prompt only: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.",
+    "judge + word list: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.",
+    "judge + loop: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.",
+    "judge + critic: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly."
+   ],
+   "rewrites": 0,
+   "issues": [
+    "The apple disappears with no explanation, yet later lines still share it (\"一人一半\", \"这个苹果\"); add who took or cut it, or keep the apple on the table."
+   ],
+   "critic_effect": "better"
+  },
+  {
+   "premise": "A teacher disappears and leaves a book with a strange word in it",
+   "versions": {
+    "prompt only": {
+     "scene": {
+      "sentences": [
+       "小雨在学校里。",
+       "今天她没有看见老师。",
+       "老师不在学校里。",
+       "小雨看见了老师的一本书。",
+       "书里有一个字。",
+       "这个字很奇怪。",
+       "小雨不认识这个字。",
+       "她想：老师去哪儿了？",
+       "书里没有字了。",
+       "小雨打电话。",
+       "朋友说：我不知道。",
+       "小雨想去问老师。",
+       "可是老师不在。",
+       "现在小雨想看书。"
+      ],
+      "choices": [
+       "一、去老师家",
+       "二、在学校里看书",
+       "三、打电话问老师"
+      ]
+     },
+     "passed": false,
+     "leaks": {
+      "可是": 1
+     },
+     "words": 85,
+     "leak_rate": 0.012658227848101266,
+     "new_density": 0.012658227848101266,
+     "review_used": 1.0,
+     "cost": 0.0002568,
+     "seconds": 6.614023665897548,
+     "judge": {
+      "reason": "书里先有一个字，后来却说书里没有字了，没有解释这个变化，造成明显矛盾。",
+      "naturalness": 4,
+      "coherence": 2
+     }
+    },
+    "+ word list": {
+     "scene": {
+      "sentences": [
+       "今天上午，小雨去上课。",
+       "老师没有来。",
+       "大家不知道老师去哪儿了。",
+       "小雨看见老师的桌子上有一本书。",
+       "书上有一些字。",
+       "这些字很奇怪。",
+       "小雨不认识这些字。",
+       "她不会读。",
+       "她问同学：“这是什么字？”",
+       "同学也不认识。",
+       "小雨想：“老师去哪儿了？”",
+       "她给老师打电话。",
+       "电话里没有人说话。",
+       "小雨看书，很想去老师家。"
+      ],
+      "choices": [
+       "一 小雨去老师家找老师。",
+       "二 小雨和同学看书。",
+       "三 小雨再给老师打电话。"
+      ]
+     },
+     "passed": true,
+     "leaks": {},
+     "words": 96,
+     "leak_rate": 0.0,
+     "new_density": 0.011363636363636364,
+     "review_used": 1.0,
+     "cost": 0.000737646,
+     "seconds": 13.09234125027433,
+     "judge": {
+      "reason": "“小雨看书”容易让人以为她在读书，但前文说她不认识书上的字；这里用“看着书”更合适。她想去老师家与前文寻找老师的情节基本连得上。",
+      "naturalness": 4,
+      "coherence": 4
+     }
+    },
+    "+ loop": {
+     "scene": {
+      "sentences": [
+       "今天上午，小雨去上课。",
+       "老师没有来。",
+       "大家不知道老师去哪儿了。",
+       "小雨看见老师的桌子上有一本书。",
+       "书上有一些字。",
+       "这些字很奇怪。",
+       "小雨不认识这些字。",
+       "她不会读。",
+       "她问同学：“这是什么字？”",
+       "同学也不认识。",
+       "小雨想：“老师去哪儿了？”",
+       "她给老师打电话。",
+       "电话里没有人说话。",
+       "小雨看书，很想去老师家。"
+      ],
+      "choices": [
+       "一 小雨去老师家找老师。",
+       "二 小雨和同学看书。",
+       "三 小雨再给老师打电话。"
+      ]
+     },
+     "passed": true,
+     "leaks": {},
+     "words": 96,
+     "leak_rate": 0.0,
+     "new_density": 0.011363636363636364,
+     "review_used": 1.0,
+     "cost": 0.000737646,
+     "seconds": 13.09234125027433,
+     "judge": {
+      "reason": "“小雨看书”容易让人以为她在读书，但前文说她不认识书上的字；这里用“看着书”更合适。她想去老师家与前文寻找老师的情节基本连得上。",
+      "naturalness": 4,
+      "coherence": 4
+     }
+    },
+    "+ critic": {
+     "scene": {
+      "sentences": [
+       "今天上午，小雨去上课。",
+       "老师没有来。",
+       "大家不知道老师去哪儿了。",
+       "小雨看见老师的桌子上有一本书。",
+       "书上有一些字。",
+       "这些字很奇怪。",
+       "小雨不认识这些字。",
+       "她不会读。",
+       "她问同学：“这是什么字？”",
+       "同学也不认识。",
+       "小雨想：“老师去哪儿了？”",
+       "她给老师打电话。",
+       "电话里没有人说话。",
+       "小雨想：“老师在家吗？”她很想去老师家。"
+      ],
+      "choices": [
+       "一 小雨去老师家找老师。",
+       "二 小雨和同学看书。",
+       "三 小雨再给老师打电话。"
+      ]
+     },
+     "passed": true,
+     "leaks": {},
+     "words": 100,
+     "leak_rate": 0.0,
+     "new_density": 0.010869565217391304,
+     "review_used": 1.0,
+     "cost": 0.0013934131,
+     "seconds": 20.864992041140795,
+     "judge": {
+      "reason": "句子自然，情节连贯：小雨联系不上老师，于是想到老师可能在家，并想去找老师。",
+      "naturalness": 5,
+      "coherence": 5
+     }
+    }
+   },
+   "errors": [
+    "judge + word list: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.",
+    "judge + loop: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly.",
+    "judge + critic: Error code: 429 - Rate limit exceeded: new-account-rpm/openai/gpt-6-luna-20260922. Rate limit reached: new accounts are limited to 20 requests per minute for this model. Please retry shortly."
+   ],
+   "rewrites": 0,
+   "issues": [
+    "Xiao Yu is suddenly reading a book she cannot read (lines 6-7), and the wish to visit the teacher's home has no reason given; rewrite so she wants to go because she thinks the teacher may be at home, e.g. 小雨想，老师可能在家。她很想去老师家。"
+   ],
+   "critic_effect": "better"
+  }
+ ]
+}
