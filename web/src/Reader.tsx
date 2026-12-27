@@ -111,6 +111,7 @@ export function Reader({ story, onChange }: { story: Story; onChange: (s: Story)
 
       <div className="content">
         {problem && <p className="problem banner" role="alert">{problem}</p>}
+        {!chapter.trace.passed && <p className="status banner" role="status">Esta cena pode ter palavras acima do seu nível. Clique nelas para ver o significado.</p>}
         {translate && !translation && !problem && <p className="status banner" role="status">Traduzindo…</p>}
         {asText ? (
           <main className="page reader">
