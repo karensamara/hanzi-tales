@@ -1,0 +1,151 @@
+[
+  {
+    "id": "leaf",
+    "title": "一片叶子",
+    "original": "一一以葉自鄣，問其妻曰：「汝見我不？」妻始時恒答言「見。」經日乃厭倦不堪，紿云：「不見。」嘿然大喜，齎葉入市，對面取人物，吏遂縛詣縣。縣受辭，自說本末。官大笑，放而不治。",
+    "beats": [
+      "小明 reads in a book that if he holds a leaf in front of his eyes, nobody can see him",
+      "He holds a leaf in front of his eyes and asks his wife: can you see me? She says yes. He tries another leaf, and she says yes again",
+      "He asks all day. She does not want to answer any more, so she says: I can't see you",
+      "He is very happy. He goes to a shop, holds the leaf in front of his eyes and takes things without paying",
+      "The shopkeeper asks what he is doing. 小明, amazed, asks: you can see me?!",
+      "The police take him away. An official asks him why, and 小明 tells him everything: the book, the leaf, his wife"
+    ],
+    "punchline": "The official laughs and laughs, and tells him: go home!",
+    "words": [
+      "叶子",
+      "拿",
+      "妻子",
+      "前面",
+      "眼睛",
+      "警察",
+      "笑",
+      "片"
+    ],
+    "origin": {
+      "work": "《笑林》 (Xiaolin, \"Floresta de risos\")",
+      "date": "século III",
+      "url": "https://zh.wikisource.org/wiki/笑林",
+      "translation": "Ele se cobre com uma folha de cada vez e pergunta à esposa: “Você me vê?” No começo ela sempre responde “vejo”. Dias depois, cansada, ela o engana: “Não vejo.” Radiante, ele leva a folha ao mercado e pega as coisas na frente dos donos. Os guardas o amarram e levam à autoridade, e ele conta tudo do começo ao fim. O magistrado cai na gargalhada e o solta sem castigo."
+    },
+    "name": "A folha da invisibilidade",
+    "lines": [
+      "小明看书，书里说：拿叶子在眼睛前面，没有人能看见他。",
+      "小明拿一片叶子在眼睛前面，问妻子：你能看见我吗？",
+      "妻子说：能看见。",
+      "小明再拿一片叶子，问：你能看见我吗？妻子说：能看见。",
+      "小明早上问，中午问，晚上问。妻子不想说话，说：我看不见你。",
+      "小明很高兴。他去一个商店，拿叶子在眼睛前面，拿商店里的东西，不给钱。",
+      "店里的人问：你做什么？",
+      "小明问：你能看见我？！",
+      "警察来了，叫小明去一个先生那里。",
+      "那个先生问：你怎么拿商店里的东西？",
+      "书、叶子、妻子的事，小明都说了。",
+      "那个先生笑了，说：回家吧！"
+    ],
+    "translation": [
+      "Xiaoming lê um livro. O livro diz: com uma folha na frente dos olhos, ninguém consegue te ver.",
+      "Xiaoming põe uma folha na frente dos olhos e pergunta à esposa: você consegue me ver?",
+      "A esposa diz: consigo.",
+      "Xiaoming pega outra folha e pergunta: você consegue me ver? A esposa diz: consigo.",
+      "Xiaoming pergunta de manhã, ao meio-dia e à noite. A esposa não quer mais falar e diz: não consigo te ver.",
+      "Xiaoming fica muito feliz. Ele vai a uma loja, põe a folha na frente dos olhos e pega as coisas sem pagar.",
+      "A pessoa da loja pergunta: o que você está fazendo?",
+      "Xiaoming pergunta: você consegue me ver?!",
+      "A polícia chega e leva Xiaoming até um senhor.",
+      "O senhor pergunta: por que você pegou as coisas da loja?",
+      "Xiaoming conta tudo: o livro, as folhas, a esposa.",
+      "O senhor ri e diz: vai para casa!"
+    ],
+    "cover": "小明 em casa"
+  },
+  {
+    "id": "wine",
+    "title": "一起做酒",
+    "original": "甲乙謀合本做酒，甲謂乙曰：「汝出米，我出水。」乙曰：「米若我的，如何算帳？」甲曰：「我決不虧心。到酒熟時，只逼還我這些水罷了，其餘多是你的。」",
+    "beats": [
+      "小明 and 小红 are friends and want to make rice wine together",
+      "小明 says: you give the rice, I give the water",
+      "小红 asks: the rice is all mine, so how do we share the wine?"
+    ],
+    "punchline": "小明 says: I am a fair friend. When the wine is ready, just give me back my water. The rest is all yours!",
+    "words": [
+      "酒",
+      "米",
+      "一起"
+    ],
+    "people": 2,
+    "origin": {
+      "work": "《笑林广记》 (Xiaolin Guangji)",
+      "date": "dinastia Qing",
+      "url": "https://zh.wikisource.org/wiki/笑林廣記/貪吝部",
+      "translation": "A e B combinam de fazer vinho em sociedade. A diz: “Você entra com o arroz, eu entro com a água.” B pergunta: “Se o arroz é meu, como fazemos as contas?” A diz: “Eu jamais te passaria a perna. Quando o vinho ficar pronto, só me devolve a minha água. O resto é todo seu.”"
+    },
+    "name": "Vinho a dois",
+    "lines": [
+      "小明和小红是朋友。",
+      "他们想一起做酒。",
+      "小明说：“你给我米，我给你水。”",
+      "小红问：“米都是我的，酒怎么分？”",
+      "小明说：“我是好朋友，不多要你的。”",
+      "“酒好了，只还我水。”",
+      "“酒都是你的！”"
+    ],
+    "translation": [
+      "Xiaoming e Xiaohong são amigos.",
+      "Eles querem fazer vinho de arroz juntos.",
+      "Xiaoming diz: “Você me dá o arroz, eu te dou a água.”",
+      "Xiaohong pergunta: “O arroz é todo meu. Como a gente divide o vinho?”",
+      "Xiaoming diz: “Eu sou um bom amigo, não vou querer nada a mais de você.”",
+      "“Quando o vinho ficar pronto, só me devolve a água.”",
+      "“O vinho é todo seu!”"
+    ],
+    "cover": "小明 e 小红 no restaurante"
+  },
+  {
+    "id": "shoes",
+    "title": "买鞋",
+    "original": "鄭人有欲買履者，先自度足而置其坐，往市而忘操之。見履，乃曰：「吾忘度足。」乃歸取之，市罷，不得履。人曰：「何不試以足？」曰：「寧信度數，無自信也。」",
+    "beats": [
+      "小明 wants to buy shoes. At home he writes on paper how big his feet are",
+      "At the shop he finds shoes he likes, but he forgot the paper at home",
+      "He goes home for the paper. When he is back, the shop is no longer open",
+      "Someone asks: why didn't you try the shoes on with your own feet?"
+    ],
+    "punchline": "He answers: I believe the paper, I don't believe my feet!",
+    "words": [
+      "鞋",
+      "脚",
+      "忘",
+      "纸"
+    ],
+    "origin": {
+      "work": "《韩非子》 (Han Feizi)",
+      "date": "século III a.C.",
+      "url": "https://zh.wikisource.org/wiki/太平御覽/0697",
+      "translation": "Um homem de Zheng quer comprar sapatos. Mede os pés, mas esquece a medida em casa. Já com os sapatos na mão, volta para buscá-la, e quando retorna o mercado acabou. “Por que não experimentou com os pés?” “Confio mais na medida do que em mim.”"
+    },
+    "name": "Comprar sapatos",
+    "lines": [
+      "小明想买鞋。他在纸上写他的脚有多大。",
+      "他到商店，看见一些喜欢的鞋。",
+      "小明说：“鞋很好看，我要买。”",
+      "他找纸，纸不在。他说：“纸忘在家里了。”",
+      "小明说：“我回家找纸。”",
+      "他回家找纸，再去商店。他到商店的时候，商店不开了。",
+      "一个人问他：“你的脚在这边，怎么不穿鞋呢？”",
+      "小明说：“我觉得纸是对的，我的脚不对！”"
+    ],
+    "translation": [
+      "Xiaoming quer comprar sapatos. Ele escreve num papel o tamanho dos pés.",
+      "Ele chega à loja e vê uns sapatos de que gosta.",
+      "Xiaoming diz: “Que sapatos bonitos, vou comprar.”",
+      "Ele procura o papel, e o papel não está ali. Ele diz: “Esqueci o papel em casa.”",
+      "Xiaoming diz: “Vou para casa procurar o papel.”",
+      "Ele volta para casa, procura o papel e vai de novo à loja. Quando chega, a loja já fechou.",
+      "Uma pessoa pergunta: “Seus pés estão aqui, por que você não calça os sapatos?”",
+      "Xiaoming diz: “Eu acho que o papel está certo, e os meus pés, errados!”"
+    ],
+    "cover": "小明 na loja"
+  }
+]

@@ -17,8 +17,12 @@ class Scene(Strict):
     @field_validator("choices")
     @classmethod
     def drop_numbering(cls, choices: list[str]) -> list[str]:
-        """The screen has its own markers: '一、回家。' becomes '回家。'"""
-        return [re.sub(r"^[一二三1-3][、.．\s]\s*", "", c) for c in choices]
+        """The screen has its own markers: '一、回家。' becomes '回家。'
+
+        A note in brackets would tell the reader what the choice leads to.
+        """
+        choices = [re.sub(r"[（(][^（()）]*[)）]", "", c) for c in choices]
+        return [re.sub(r"^[一二三1-3][、。.．\s]\s*", "", c).strip() for c in choices]
 
     @property
     def lines(self) -> list[str]:
@@ -46,6 +50,7 @@ class Brief:
     names: tuple[str, ...] = ()
     story_so_far: str = ""
     plan: str = ""  # from the planner
+    clues: tuple[str, ...] = ()  # what a rewrite must not lose
     level: int = 1  # how to write; `known` decides which words
 
 
@@ -97,15 +102,33 @@ def write_prompt(brief: Brief) -> str:
     )
 
 
+def redraft_prompt(brief: Brief, scene: Scene, unknown: Iterable[str]) -> str:
+    draft = "\n".join(scene.lines)
+    return (
+        f"{write_prompt(brief)}\n\nThis draft was rejected, because the learner does "
+        f"not know {' '.join(unknown)}:\n{draft}\n\n"
+        "Write the whole scene again with the same events. Plan "
+        "each line around the words the learner knows, instead of swapping words one "
+        "by one."
+    )
+
+
 def rewrite_prompt(brief: Brief, scene: Scene, problems: dict[int, str]) -> str:
     lines = "\n".join(f"{i}. {line}" for i, line in enumerate(scene.lines))
+    keep = ""
+    if brief.clues:
+        keep = (
+            " A rewrite may use simpler words, but it must keep what the line does for "
+            "the story. Never swap a clue for something that means something else, and "
+            f"never drop it: {'; '.join(brief.clues)}."
+        )
     fixes = "\n".join(f"{i}: {problem}" for i, problem in problems.items())
     return (
         f"This scene needs fixes.\n\n{_context(brief)}\n\n"
         f"Scene (the last {len(scene.choices)} lines are the "
         f"reader's choices):\n{lines}\n\nProblems by line:\n{fixes}\n\n"
         "Rewrite only the lines listed under problems. Each must fit the lines "
-        "around it."
+        "around it." + keep
     )
 
 
@@ -116,6 +139,12 @@ class SceneWriter:
 
     def write(self, brief: Brief) -> tuple[Scene, Usage]:
         return self.llm.ask(self._system(brief), write_prompt(brief), Scene)
+
+    def redraft(
+        self, brief: Brief, scene: Scene, unknown: Iterable[str]
+    ) -> tuple[Scene, Usage]:
+        prompt = redraft_prompt(brief, scene, unknown)
+        return self.llm.ask(self._system(brief), prompt, Scene)
 
     def rewrite(
         self, brief: Brief, scene: Scene, problems: dict[int, str]

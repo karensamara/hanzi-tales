@@ -256,7 +256,7 @@ rt { font: 0.8125rem/1.2 Tahoma, Verdana, sans-serif; color: var(--quiet); }
 
 /* Theater */
 .theater { flex: 1; display: flex; }
-.screen { position: relative; flex: 1; display: flex; flex-direction: column; justify-content: flex-end; min-height: 34rem; cursor: pointer; }
+.screen { position: relative; flex: 1; display: flex; flex-direction: column; justify-content: flex-end; min-height: 34rem; }
 .theater .cast { bottom: 11.5rem; height: 52%; }
 .progress { position: absolute; inset: 0 0 auto; height: 0.75rem; background: #fff; border-bottom: 1px solid #555; }
 .progress span { display: block; height: 100%; background: repeating-linear-gradient(90deg, #2fb52f 0 0.75rem, #fff 0.75rem 0.875rem); transition: width 0.3s; }
@@ -276,7 +276,7 @@ rt { font: 0.8125rem/1.2 Tahoma, Verdana, sans-serif; color: var(--quiet); }
 .controls { display: flex; align-items: center; gap: 0.5rem; padding-top: 0.75rem; }
 .controls .quiet { white-space: nowrap; margin-left: auto; font-size: 0.875rem; font-variant-numeric: tabular-nums; }
 .controls button + .primary { margin-left: auto; }
-.ending { cursor: default; max-height: calc(100dvh - 8rem); overflow-y: auto; }
+.ending { max-height: calc(100dvh - 8rem); overflow-y: auto; }
 .theater .screen:has(.ending) .cast { bottom: 19rem; height: 44%; }
 .options-list .primary { font-size: 1rem; }
 .ending h2, .reader h2 { font-size: 1.1875rem; margin-bottom: 0.625rem; }

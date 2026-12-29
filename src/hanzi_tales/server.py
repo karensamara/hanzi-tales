@@ -15,9 +15,11 @@ from pydantic import BaseModel, Field
 
 from .chapter import annotate, build_chapter, plain_lines, quiz_words
 from .critic import DEFAULT_CRITIC, Critic
+from .jokes import NAMES as JOKE_NAMES
+from .jokes import jokes, ready_chapter
 from .levels import LEVELS
 from .llm import DEFAULT_MODEL, LLM, LLMError, Strict
-from .loop import create_scene
+from .loop import FREE_STORY, Policy, create_scene
 from .planner import (
     CHAPTERS,
     Card,
@@ -71,6 +73,10 @@ def clean_names(names: list[str]) -> list[str]:
 class CultureStory(BaseModel):
     card: str
     level: Literal[1, 2, 3] = 1
+
+
+class JokeStory(BaseModel):
+    joke: str
 
 
 class Choice(BaseModel):
@@ -170,6 +176,7 @@ def create_app(store: Store, llm: LLM, critic_llm: LLM) -> FastAPI:
             brief,
             max_new_density=max_new,
             critic=Critic(critic_llm),
+            policy=Policy() if card else FREE_STORY,
         )
         chapter = build_chapter(result, brief, llm.model)
         new = [n["word"] for n in chapter["trace"]["new"] if n["used"]]
@@ -183,7 +190,11 @@ def create_app(store: Store, llm: LLM, critic_llm: LLM) -> FastAPI:
             for part in ("sentences", "choices"):
                 chapter[part] = [annotate(line) for line in chapter[part]]
         plan, card_id = store.plan(story_id)
-        story["finished"] = bool(plan) and len(story["chapters"]) >= CHAPTERS
+        joke = jokes().get(story["joke"])
+        story["joke"] = joke and joke.model_dump(include={"title", "original", "origin"})
+        story["finished"] = bool(joke) or (
+            bool(plan) and len(story["chapters"]) >= CHAPTERS
+        )
         story["culture"] = None
         if card_id:
             card = cards()[card_id]
@@ -239,6 +250,27 @@ def create_app(store: Store, llm: LLM, critic_llm: LLM) -> FastAPI:
             card.id,
             body.level,
         )
+        return find_story(story_id)
+
+    @app.get("/api/jokes")
+    def list_jokes():
+        return [j.model_dump(include={"id", "title", "name", "cover", "origin"}) for j in jokes().values()]
+
+    @app.post("/api/jokes")
+    def open_joke(body: JokeStory):
+        """Already written and translated, so opening one never calls a model."""
+        joke = jokes().get(body.joke)
+        if joke is None:
+            raise HTTPException(404, "Piada não encontrada")
+        story_id = store.joke(joke.id)
+        if story_id is None:
+            chapter = ready_chapter(joke)
+            new = [n["word"] for n in chapter["trace"]["new"] if n["used"]]
+            story_id = store.add_story(
+                joke.name, list(JOKE_NAMES), chapter, new, joke=joke.id
+            )
+            story = store.story(story_id)
+            store.save_translation(story["chapters"][0]["id"], joke.translation)
         return find_story(story_id)
 
     @app.post("/api/stories/{story_id}/next")

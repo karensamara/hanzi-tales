@@ -61,7 +61,9 @@ def test_chapter_has_readable_segments_and_trace(api):
     assert "".join(s["text"] for s in second) == "“茶很好！”"
     assert chapter["choices"][0][0]["text"] == "回"
     assert chapter["trace"]["critic"]["issues"] == []
-    draft, rewrite = chapter["trace"]["attempts"]
+    # One line in two is unknown, so the draft is written again before any fix.
+    draft, redraft, rewrite = chapter["trace"]["attempts"]
+    assert redraft["changes"] == []
     assert draft["leaks"] == ["经济"] and draft["changes"] == []
     assert rewrite["changes"] == [{"before": "经济很好。", "after": "“茶很好！”"}]
 

@@ -94,6 +94,12 @@ def _base_segmenter() -> jieba.Tokenizer:
     return segmenter
 
 
+# 看见 (see) splits into 看不见 (cannot see) and 看得见 (can see), but jieba finds
+# 不见 (gone) in there. Listed by hand: the same rule on 再见 would break 再不见.
+SPLIT_BY_RESULT = ("看见", "听见", "遇见", "遇到", "收到", "得到", "打开", "离开", "分开")
+POTENTIAL = {v[0] + mark + v[1]: v for v in SPLIT_BY_RESULT for mark in "不得"}
+
+
 def _segmenter(words: Iterable[str]) -> jieba.Tokenizer:
     """A private copy, so one learner's words never affect another's."""
     base = _base_segmenter()
@@ -101,7 +107,7 @@ def _segmenter(words: Iterable[str]) -> jieba.Tokenizer:
     segmenter.FREQ = base.FREQ.copy()
     segmenter.total = base.total
     segmenter.initialized = True
-    for word in words:
+    for word in (*words, *POTENTIAL):
         if not segmenter.FREQ.get(word):
             segmenter.add_word(word)
     return segmenter
@@ -159,7 +165,7 @@ class VocabularyValidator:
     def _classify(self, word: str) -> list[tuple[str, Kind]]:
         if word in self.new:
             return [(word, Kind.NEW)]
-        if word in self.known:
+        if word in self.known or POTENTIAL.get(word) in self.known:
             return [(word, Kind.KNOWN)]
         # A real HSK word the learner does not know is a leak, even when every
         # character is familiar. Anything else may just be jieba gluing words

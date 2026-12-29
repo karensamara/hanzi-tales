@@ -111,6 +111,8 @@ def annotate(line: list[dict]) -> list[dict]:
 def _trace_attempt(attempt: Attempt, previous: Attempt | None) -> dict:
     lines = attempt.scene.lines
     before = previous.scene.lines if previous else lines
+    if attempt.redraft or len(before) != len(lines):
+        before = lines  # a new draft has no line by line changes to show
     return {
         "passed": attempt.report.passed,
         "leaks": list(attempt.report.leaks),

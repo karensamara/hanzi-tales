@@ -73,3 +73,10 @@ def test_punctuation_and_digits_are_ignored_but_english_leaks():
 @pytest.mark.parametrize("text", ["", "……！", "123"])
 def test_text_without_words_never_passes(text):
     assert not check(text).passed
+
+
+def test_cannot_see_is_known_with_see_but_gone_is_not():
+    known = {"我", "看", "看见", "你", "东西", "了"}
+    report = VocabularyValidator(known).check_sentences(["我看不见你。", "看得见。", "东西不见了。"])
+    assert list(report.leaks) == ["不见"]
+    assert not VocabularyValidator({"我", "看", "你"}).check_sentences(["我看不见你。"]).passed

@@ -56,7 +56,6 @@ export function Line({ line, sentence, pinyin, active, onPick }: Props) {
                 aria-expanded={active?.dataset.key === key}
                 data-key={key}
                 onClick={(e) => {
-                  e.stopPropagation()
                   onPick({ segment, sentence, anchor: e.currentTarget })
                 }}
               >

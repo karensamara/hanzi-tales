@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, type FormEvent, type MouseEvent } from 'react'
-import { api, LEVELS, type CultureSummary, type Story, type StorySummary } from './api'
+import { api, LEVELS, type CultureSummary, type JokeSummary, type Story, type StorySummary } from './api'
 import { cover } from './scene'
 import { useLevel } from './settings'
 import { Stage } from './Stage'
@@ -38,12 +38,14 @@ export function Home({ error, onStart }: { error: string; onStart: (s: Story) =>
   const [names, setNames] = useState(['小明', '小红'])
   const [stories, setStories] = useState<StorySummary[]>([])
   const [culture, setCulture] = useState<CultureSummary[]>([])
+  const [jokes, setJokes] = useState<JokeSummary[]>([])
   const [writing, setWriting] = useState('')
   const [problem, setProblem] = useState(error)
   const wait = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
     api.stories().then(setStories, (e: Error) => setProblem(e.message))
+    api.jokes().then(setJokes, (e: Error) => setProblem(e.message))
     api.culture().then(setCulture, (e: Error) => setProblem(e.message))
   }, [])
 
@@ -59,6 +61,15 @@ export function Home({ error, onStart }: { error: string; onStart: (s: Story) =>
     } catch (e) {
       setProblem((e as Error).message)
       setWriting('')
+    }
+  }
+
+  async function openJoke(id: string) {
+    setProblem('')
+    try {
+      onStart(await api.openJoke(id))
+    } catch (e) {
+      setProblem((e as Error).message)
     }
   }
 
@@ -88,6 +99,7 @@ export function Home({ error, onStart }: { error: string; onStart: (s: Story) =>
       </header>
       <nav className="menu" aria-label="Seções">
         {stories.length > 0 && <a href="#continuar" onClick={jump}>Continuar</a>}
+        <a href="#piadas" onClick={jump}>Piadas</a>
         <a href="#ditados" onClick={jump}>Ditados</a>
         <a href="#ideias" onClick={jump}>Ideias</a>
         <a href="#criar" onClick={jump}>Criar a minha</a>
@@ -138,6 +150,25 @@ export function Home({ error, onStart }: { error: string; onStart: (s: Story) =>
                       <strong>{s.premise}</strong>
                       <small>HSK {s.level}, {s.chapters === 1 ? '1 capítulo' : `${s.chapters} capítulos`}</small>
                     </a>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
+
+          {jokes.length > 0 && (
+            <section className="panel green" id="piadas">
+              <h2>Piadas chinesas (<span lang="zh-CN">笑话</span>, xiàohua) <span className="new-tag" aria-hidden="true">NOVO!</span></h2>
+              <p className="intro">Curtas, prontas e de verdade: uma delas tem mais de dois mil anos.</p>
+              <ul className="covers">
+                {jokes.map((j) => (
+                  <li key={j.id}>
+                    <button onClick={() => openJoke(j.id)}>
+                      <Cover premise={j.cover} />
+                      <strong className="said" lang="zh-CN">{j.title}</strong>
+                      <span className="literal">{j.name}</span>
+                      <small>HSK 1, {j.origin.date}</small>
+                    </button>
                   </li>
                 ))}
               </ul>

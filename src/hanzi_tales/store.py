@@ -12,6 +12,7 @@ CREATE TABLE IF NOT EXISTS stories (
     premise TEXT NOT NULL,
     names TEXT NOT NULL,
     level INTEGER NOT NULL DEFAULT 1,
+    joke TEXT,  -- the id of the joke it tells, if it is one
     created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
 );
 CREATE TABLE IF NOT EXISTS chapters (
@@ -54,6 +55,9 @@ class Store:
                     db.execute(
                         f"ALTER TABLE {table} ADD COLUMN level INTEGER NOT NULL DEFAULT 1"
                     )
+            columns = [c["name"] for c in db.execute("PRAGMA table_info(stories)")]
+            if "joke" not in columns:  # databases from before jokes
+                db.execute("ALTER TABLE stories ADD COLUMN joke TEXT")
 
     @contextmanager
     def _db(self) -> Iterator[sqlite3.Connection]:
@@ -66,10 +70,12 @@ class Store:
             db.close()
 
     def stories(self) -> list[dict]:
+        """Everything but the jokes, which have their own shelf."""
         with self._db() as db:
             rows = db.execute(
                 "SELECT s.id, s.premise, s.level, COUNT(c.id) AS chapters FROM stories s "
-                "JOIN chapters c ON c.story_id = s.id GROUP BY s.id ORDER BY s.id DESC"
+                "JOIN chapters c ON c.story_id = s.id "
+                "WHERE s.joke IS NULL GROUP BY s.id ORDER BY s.id DESC"
             )
             return [dict(r) for r in rows]
 
@@ -88,6 +94,7 @@ class Store:
                 "premise": row["premise"],
                 "names": json.loads(row["names"]),
                 "level": row["level"],
+                "joke": row["joke"],
                 "chapters": [
                     {
                         "id": c["id"],
@@ -108,12 +115,13 @@ class Store:
         plan: dict | None = None,
         card: str | None = None,
         level: int = 1,
+        joke: str | None = None,
     ) -> int:
         """Saved only once its first chapter exists, so no story is ever empty."""
         with self._db() as db:
             story_id = db.execute(
-                "INSERT INTO stories (premise, names, level) VALUES (?, ?, ?)",
-                (premise, json.dumps(names, ensure_ascii=False), level),
+                "INSERT INTO stories (premise, names, level, joke) VALUES (?, ?, ?, ?)",
+                (premise, json.dumps(names, ensure_ascii=False), level, joke),
             ).lastrowid
             self._add_chapter(db, story_id, 1, chapter, new)
             if plan:
@@ -130,6 +138,14 @@ class Store:
                 "SELECT content, card FROM plans WHERE story_id = ?", (story_id,)
             ).fetchone()
         return (json.loads(row["content"]), row["card"]) if row else (None, None)
+
+    def joke(self, joke_id: str) -> int | None:
+        """The story id of a joke that was opened before."""
+        with self._db() as db:
+            row = db.execute(
+                "SELECT id FROM stories WHERE joke = ?", (joke_id,)
+            ).fetchone()
+            return row["id"] if row else None
 
     def continue_story(
         self, story_id: int, number: int, choice: int, chapter: dict, new: list[str]

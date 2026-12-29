@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
-import { plain, type Chapter, type Culture, type Level } from './api'
-import { Behind, Quiz, TheEnd } from './Culture'
+import { plain, type Chapter, type Culture, type Joke, type Level } from './api'
+import { Behind, JokeEnd, Quiz, TheEnd } from './Culture'
 import { Line, type Picked } from './Line'
 import { toBeats } from './scene'
 import { Stage } from './Stage'
@@ -17,6 +17,7 @@ interface Props {
   voice: boolean
   busy: boolean
   revealed: Culture['revealed']
+  joke: Joke | null
   isLast: boolean
   picked: Picked | null
   onPick: (p: Picked | null) => void
@@ -26,7 +27,7 @@ interface Props {
 
 /** The chapter as a visual novel: one line at a time, then the choices. */
 export function Theater(props: Props) {
-  const { chapter, premise, names, level, pinyin, translation, voice, busy, revealed, isLast, picked, onPick, onChoose, onNext } = props
+  const { chapter, premise, names, level, pinyin, translation, voice, busy, revealed, joke, isLast, picked, onPick, onChoose, onNext } = props
   const beats = useMemo(() => toBeats(chapter.sentences, premise, names), [chapter, premise, names])
   const [at, setAt] = useState(0)
   const { say, stop, speaking } = useVoice()
@@ -59,7 +60,7 @@ export function Theater(props: Props) {
 
   return (
     <main className="theater">
-      <div className="screen" onClick={() => !atEnd && (picked ? onPick(null) : move(1))}>
+      <div className="screen">
         <Stage {...beat} speaker={atEnd ? undefined : beat.actor} talking={speaking} />
         <div className="progress" aria-hidden="true">
           <span style={{ width: `${(Math.min(at + 1, beats.length) / beats.length) * 100}%` }} />
@@ -78,12 +79,12 @@ export function Theater(props: Props) {
             </p>
             {translation && <p className="translation">{translation[at]}</p>}
             <div className="controls">
-              <button disabled={at === 0} onClick={(e) => { e.stopPropagation(); move(-1) }}>Voltar</button>
+              <button disabled={at === 0} onClick={() => move(-1)}>Voltar</button>
               {hasVoice && (
-                <button onClick={(e) => { e.stopPropagation(); say(plain(beat.shown), beat.actor) }}>Ouvir</button>
+                <button onClick={() => say(plain(beat.shown), beat.actor)}>Ouvir</button>
               )}
               <span className="quiet">{at + 1} de {beats.length}</span>
-              <button className="primary" onClick={(e) => { e.stopPropagation(); move(1) }}>Continuar</button>
+              <button className="primary" onClick={() => move(1)}>Continuar</button>
             </div>
           </div>
         )}
@@ -95,7 +96,7 @@ export function Theater(props: Props) {
             ) : (
               <>
                 {isLast ? (
-                  revealed ? <Quiz card={revealed} /> : <TheEnd />
+                  joke ? <JokeEnd joke={joke} /> : revealed ? <Quiz card={revealed} /> : <TheEnd />
                 ) : (
                   <h2>{chapter.choice === null ? 'O que acontece agora?' : 'Você escolheu'}</h2>
                 )}

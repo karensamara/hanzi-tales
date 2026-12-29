@@ -70,6 +70,21 @@ export interface Culture {
   } | null
 }
 
+export interface JokeSummary {
+  id: string
+  title: string
+  name: string
+  cover: string
+  origin: { date: string }
+}
+
+/** An old joke: it closes by itself, so it has no choices. */
+export interface Joke {
+  title: string
+  original: string
+  origin: { work: string; date: string; url: string; translation: string }
+}
+
 export interface Story {
   id: number
   premise: string
@@ -77,6 +92,7 @@ export interface Story {
   level: Level
   finished: boolean
   culture: Culture | null
+  joke: Joke | null
   chapters: Chapter[]
 }
 
@@ -118,6 +134,8 @@ export const api = {
     call<Story>('/stories', { premise, level, names }),
   culture: () => call<CultureSummary[]>('/culture'),
   startCulture: (card: string, level: Level) => call<Story>('/culture', { card, level }),
+  jokes: () => call<JokeSummary[]>('/jokes'),
+  openJoke: (joke: string) => call<Story>('/jokes', { joke }),
   next: (id: number, chapter: number, choice: number) =>
     call<Story>(`/stories/${id}/next`, { chapter, choice }),
   translation: (chapterId: number) => call<string[]>(`/chapters/${chapterId}/translation`),

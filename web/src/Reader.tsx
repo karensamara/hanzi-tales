@@ -159,6 +159,7 @@ export function Reader({ story, onChange }: { story: Story; onChange: (s: Story)
             voice={voice}
             busy={busy}
             revealed={revealed}
+            joke={story.joke}
             isLast={isLast}
             picked={picked}
             onPick={setPicked}

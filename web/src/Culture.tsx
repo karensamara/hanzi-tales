@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react'
-import type { Culture } from './api'
+import type { Culture, Joke } from './api'
 
 type Card = NonNullable<Culture['revealed']>
 
@@ -69,6 +69,26 @@ export function TheEnd() {
       <p>
         Você leu a história inteira. <a className="again" href="#">Começar outra</a>
       </p>
+    </>
+  )
+}
+
+/** 完 closes old Chinese books and films. */
+export function JokeEnd({ joke }: { joke: Joke }) {
+  const { origin } = joke
+  return (
+    <>
+      <h2>
+        <span lang="zh-CN">完</span> (wán, fim)
+      </h2>
+      <details className="behind">
+        <summary>Ver a piada original</summary>
+        <blockquote lang="zh-CN">{joke.original}</blockquote>
+        <p>{origin.translation}</p>
+        <p className="quiet">
+          Fonte: <a href={origin.url} target="_blank" rel="noreferrer">{origin.work}</a>, {origin.date}
+        </p>
+      </details>
     </>
   )
 }
